@@ -29,8 +29,23 @@ pre{margin:0;background:#f5f5f3;padding:.8rem;font-size:.78rem;line-height:1.5;o
 ol li,ul li{margin:.35rem 0} input,textarea{width:100%;font:inherit;padding:.5rem;box-sizing:border-box}
 table{border-collapse:collapse;width:100%;font-size:.92rem} td,th{border-bottom:1px solid #eee;padding:.4rem;text-align:left;vertical-align:top}
 .bad{color:#a40000} .ok{color:#1b6e3a} code{font-size:.85rem} mark{background:#ffe08a}
-select{font:inherit;padding:.3rem;max-width:100%} input[type=range]{width:100%;margin:1rem 0 .3rem}
-#bb input{width:5rem} #bb div{margin:.3rem 0} #bq textarea{margin-bottom:.5rem} #bout pre{margin:.6rem 0 .2rem}
+a{color:#2a6f97;text-underline-offset:2px} a:hover{color:#1d1d1f}
+input,textarea,select{font:inherit;border:1px solid #c8c8c8;border-radius:6px;background:#fff;color:inherit}
+input:focus,textarea:focus,select:focus{outline:2px solid #2a6f97;outline-offset:1px;border-color:#2a6f97}
+select{padding:.45rem .6rem;width:100%;margin-bottom:.3rem} textarea{resize:vertical}
+input[type=range]{width:100%;margin:1.2rem 0 .4rem;accent-color:#a40000;border:0}
+.toy{background:#fafaf8;border:1px solid #e4e4e0;border-radius:10px;padding:1.2rem 1.4rem;margin-top:1rem}
+.toy .f{border-top:0;padding:.4rem 0 0} .toy svg{display:block;margin-top:.4rem}
+#verdict{margin:.8rem 0 0;font-size:1.05rem}
+#bq textarea{margin-bottom:.6rem;font-size:.95rem}
+#bb div{display:grid;grid-template-columns:minmax(7rem,1fr) 4.5rem auto 4.5rem auto;align-items:center;gap:.4rem;margin:.35rem 0;font-size:.95rem}
+#bb input{width:100%;padding:.3rem .4rem}
+#bout{margin-top:.6rem} #bout pre{margin:.7rem 0 .3rem}
+.ok,.bad{display:inline-block;padding:.15rem .55rem;border-radius:5px;font-size:.95rem}
+.ok{color:#1b6e3a;background:#e6f4ea} .bad{color:#a40000;background:#fbe9e9}
+#out .bad,#verdict .bad{padding:0 .3rem}
+#q{padding:.6rem .8rem} #t tr:hover td{background:#fafaf8} th{font-size:.85rem;color:#555;font-weight:600}
+#copies .f:first-child{border-top:0}
 @media(max-width:700px){.f{grid-template-columns:1fr}}
 </style></head><body>
 <h1>Charak Check</h1>
@@ -49,22 +64,26 @@ __FINDINGS__
 <h2>Drag a weight</h2>
 <p>Pick one of the tables above and move the weight. A band lights up when the weight is in it. A filled dot is an end
 the band includes, a hollow dot an end it leaves out.</p>
+<div class="toy">
 <select id="pick"></select> <span class="muted" id="src"></span>
 <input type="range" id="w" min="0" step="100">
 <div id="ruler"></div>
 <p id="verdict"></p>
+</div>
 
 <h2>Try to break a proof</h2>
 <p>These are the facts Lean proves for the table you picked. Change one letter of a quote, or move a band edge, and see
 whether the proof would still go through. This is the mutation test the project runs on every proof.</p>
+<div class="toy">
 <div class="f"><div><div class="label">The quotes</div><div id="bq"></div></div>
 <div><div class="label">The bands</div><div id="bb"></div></div></div>
 <div id="bout"></div>
+</div>
 
 <h2>Copy against copy</h2>
 <p>The same workflow is published as its own PDF and again inside larger PDFs. Where the copies disagree, the
 quantities are marked.</p>
-<div id="copies"></div>
+<div class="toy" id="copies"></div>
 
 <h2>Smaller gaps: bands that skip the fraction between two whole kilograms</h2>
 <p class="muted">Bands such as "25-34" then "35-49" leave out weights like 34.5 kg. This matters only where a weight is
