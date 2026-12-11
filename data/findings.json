@@ -1388,7 +1388,7 @@
  {
   "kind": "band_overlap",
   "table": "e5564734ae99_p2_phenoxymethyl penicillin_acute rheumatic fever primary prophylaxis eradicate streptococcus_ng",
-  "w": 0,
+  "w": 26000,
   "bands": [
    {
     "lo": null,

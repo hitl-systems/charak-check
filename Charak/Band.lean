@@ -35,9 +35,12 @@ def Band.least (b : Band) : Nat :=
 /-- Weight `w` is in no band of the table. -/
 def unclaimed (t : List Band) (w : Nat) : Bool := t.all fun b => !b.mem w
 
-/-- Two bands of a table overlap at their larger least weight, if they overlap anywhere: the witness to prove. -/
+/-- Two bands of a table overlap at their larger least weight, if they overlap anywhere: the witness to prove. When
+neither band has a lower end that weight would be 0 kg, so the last whole kilogram below both upper ends is used. -/
 def overlapAt (a b : Band) : Option Nat :=
-  let w := max a.least b.least
+  let w := match a.lo, b.lo, a.hi, b.hi with
+    | none, none, some x, some y => (min x y - 1) / 1000 * 1000
+    | _, _, _, _ => max a.least b.least
   if a.mem w && b.mem w then some w else none
 
 /-- Between `a` and the next band `b` (ordered by least weight), a weight neither claims, if any: a whole kilogram when

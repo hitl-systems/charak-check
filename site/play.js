@@ -143,8 +143,10 @@ function check() {
   lines.forEach((l, i) => { if (!bs[i]) out.push(`Cannot read "${esc(l)}".`); });
   const ok = bs.map((b, i) => [b, lines[i]]).filter(x => x[0]);
   for (let i = 0; i < ok.length; i++) for (let j = i + 1; j < ok.length; j++) {
-    const w = Math.max(least(ok[i][0]), least(ok[j][0]));
-    if (mem(ok[i][0], w) && mem(ok[j][0], w)) out.push(`<span class="bad">Overlap:</span> ${kg(w)} is in both "${esc(ok[i][1])}" and "${esc(ok[j][1])}".`);
+    const a = ok[i][0], b = ok[j][0];  // same weight as overlapAt in Charak/Band.lean
+    const w = a.lo === null && b.lo === null && a.hi !== null && b.hi !== null
+      ? Math.floor(Math.max(Math.min(a.hi, b.hi) - 1, 0) / 1000) * 1000 : Math.max(least(a), least(b));
+    if (mem(a, w) && mem(b, w)) out.push(`<span class="bad">Overlap:</span> ${kg(w)} is in both "${esc(ok[i][1])}" and "${esc(ok[j][1])}".`);
   }
   const order = [...ok].sort((a, b) => least(a[0]) - least(b[0]));
   for (let k = 0; k + 1 < order.length; k++) {

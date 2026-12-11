@@ -10,7 +10,7 @@ python3 tools/extract.py
 python3 tools/collate.py
 python3 tools/lists.py
 python3 tools/agree.py
-lake build
+lake build Charak charak
 python3 tools/check.py
 python3 tools/report.py
 git diff --exit-code -- data/registry.json docs/sources.md data/lists data/records.jsonl data/findings.json docs/findings.md \

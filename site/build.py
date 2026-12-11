@@ -277,7 +277,7 @@ def main() -> int:
         if f["kind"] == "copy_differs":
             text = (f'the single PDF has {", ".join(f["only_in_topic"]) or "nothing extra"}, where '
                     f'"{f["copy"]}" has {", ".join(f["only_in_copy"]) or "nothing extra"}.')
-        pg = "the page" if len(pages) == 1 else "their pages"
+        pg = "the page" if len(pages) == 1 else "its page"
         plain = {"band_gap": f'{f.get("w", 0) / 1000:g} kg is in none of the {len(f.get("bands", []))} weight bands of this table.',
                  "band_overlap": f'{f.get("w", 0) / 1000:g} kg is in two bands at once.'}.get(f["kind"], "")
         plain = f'<p>In plain words: {plain + " " if plain else ""}Each quote on the left is on {pg}, letter for letter.</p>'
@@ -335,7 +335,7 @@ def main() -> int:
     tiles = [(len(reg), "official documents, each fingerprinted"),
              (len(list((ROOT / "data/readings/a").glob("*.json"))), "pages with doses, each read by two AI models separately"),
              (f"{agree.get('agreed', 0):,}", "doses both models read the same way"),
-             (len(blocks) + len(rows), "findings"),
+             (len(listed), "findings"),
              (len(re.findall(r"(?m)^theorem ", lean)), "quote and band facts checked by Lean"),
              (killed, f"of {mutants} proofs we broke on purpose were rejected by Lean")]
     kinds = [k for k, _ in blocks]
