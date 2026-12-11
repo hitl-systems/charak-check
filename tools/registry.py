@@ -98,6 +98,8 @@ def main() -> int:
             doc.title = doc.listed_titles[0]
 
     for doc in by_sha.values():
+        if doc.kind.startswith("stw"):
+            doc.current = any(u in listing for u in doc.urls)
         if doc.kind == "stw_volume":
             doc.title = f"STWs Volume {doc.volume}"
     docs = sorted(by_sha.values(), key=lambda d: (d.kind, d.volume or "", d.specialty or "", d.title))

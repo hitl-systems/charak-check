@@ -1,0 +1,2627 @@
+[
+ {
+  "name": "Acetyl Salicylic Acid + Ethoheptazine",
+  "ingredients": [
+   "aspirin",
+   "ethoheptazine"
+  ],
+  "notice": "Gazette, June 2026",
+  "kind": "combination",
+  "sha256": "235a68b44ed574f0043e70bb0983985be0d9275d532f2825fdc21cac5d09ce04",
+  "page": 3,
+  "quote": "fixed dose combination of Acetyl Salicylic Acid + Ethoheptazine for human use, with immediate effect"
+ },
+ {
+  "name": "Aloe vera + Jojoba oil + Wheat germ oil + Tea tree oil",
+  "ingredients": [
+   "aloe vera",
+   "jojoba oil",
+   "tea tree oil",
+   "wheat germ oil"
+  ],
+  "notice": "Gazette, June 2026",
+  "kind": "combination",
+  "sha256": "235a68b44ed574f0043e70bb0983985be0d9275d532f2825fdc21cac5d09ce04",
+  "page": 4,
+  "quote": "fixed dose combination of Aloe vera + Jojoba oil + Wheat germ oil + Tea tree oil for human use, with immediate effect"
+ },
+ {
+  "name": "Amoxicillin + Serratiopeptidase + Lactobacillus Sporogenes",
+  "ingredients": [
+   "amoxicillin",
+   "lactobacillus",
+   "serratiopeptidase"
+  ],
+  "notice": "Gazette, June 2026",
+  "kind": "combination",
+  "sha256": "235a68b44ed574f0043e70bb0983985be0d9275d532f2825fdc21cac5d09ce04",
+  "page": 6,
+  "quote": "fixed dose combination of Amoxicillin + Serratiopeptidase + Lactobacillus Sporogenes for human use, with immediate effect"
+ },
+ {
+  "name": "Dicyclomine + Paracetamol + Clidinium Bromide + Chlordiazepoxide",
+  "ingredients": [
+   "chlordiazepoxide",
+   "clidinium",
+   "dicyclomine",
+   "paracetamol"
+  ],
+  "notice": "Gazette, June 2026",
+  "kind": "combination",
+  "sha256": "235a68b44ed574f0043e70bb0983985be0d9275d532f2825fdc21cac5d09ce04",
+  "page": 8,
+  "quote": "fixed dose combination of Dicyclomine + Paracetamol + Clidinium Bromide + Chlordiazepoxide for human use, with immediate effect"
+ },
+ {
+  "name": "Amoxicillin + Serratiopeptidase",
+  "ingredients": [
+   "amoxicillin",
+   "serratiopeptidase"
+  ],
+  "notice": "Gazette, June 2026",
+  "kind": "combination",
+  "sha256": "235a68b44ed574f0043e70bb0983985be0d9275d532f2825fdc21cac5d09ce04",
+  "page": 9,
+  "quote": "fixed dose combination of Amoxicillin + Serratiopeptidase for human use, with immediate effect"
+ },
+ {
+  "name": "Aloe Extract + Allantoin + Alphatocopherol Acetate + D-Penthenol + Vitamin A",
+  "ingredients": [
+   "allantoin",
+   "aloe extract",
+   "d-panthenol",
+   "tocopherol",
+   "vitamin a"
+  ],
+  "notice": "Gazette, June 2026",
+  "kind": "combination",
+  "sha256": "235a68b44ed574f0043e70bb0983985be0d9275d532f2825fdc21cac5d09ce04",
+  "page": 11,
+  "quote": "fixed dose combination of Aloe Extract + Allantoin + Alphatocopherol Acetate + D-Penthenol + Vitamin A for human use, with immediate effect"
+ },
+ {
+  "name": "Aloe Extract + Vitamin E + Dimethicone + Glycerine",
+  "ingredients": [
+   "aloe extract",
+   "dimethicone",
+   "glycerine",
+   "tocopherol"
+  ],
+  "notice": "Gazette, June 2026",
+  "kind": "combination",
+  "sha256": "235a68b44ed574f0043e70bb0983985be0d9275d532f2825fdc21cac5d09ce04",
+  "page": 12,
+  "quote": "fixed dose combination of Aloe Extract + Vitamin E + Dimethicone + Glycerine for human use, with immediate effect"
+ },
+ {
+  "name": "Aloe Vera + Jojoba Oil + Vitamin E",
+  "ingredients": [
+   "aloe vera",
+   "jojoba oil",
+   "tocopherol"
+  ],
+  "notice": "Gazette, June 2026",
+  "kind": "combination",
+  "sha256": "235a68b44ed574f0043e70bb0983985be0d9275d532f2825fdc21cac5d09ce04",
+  "page": 14,
+  "quote": "fixed dose combination of Aloe Vera + Jojoba Oil + Vitamin E for human use, with immediate effect"
+ },
+ {
+  "name": "Aloe vera + Orange oil",
+  "ingredients": [
+   "aloe vera",
+   "orange oil"
+  ],
+  "notice": "Gazette, June 2026",
+  "kind": "combination",
+  "sha256": "235a68b44ed574f0043e70bb0983985be0d9275d532f2825fdc21cac5d09ce04",
+  "page": 15,
+  "quote": "fixed dose combination of Aloe vera + Orange oil for human use, with immediate effect"
+ },
+ {
+  "name": "Aloe vera + Vitamin E + Herbal",
+  "ingredients": [
+   "aloe vera",
+   "herbal",
+   "tocopherol"
+  ],
+  "notice": "Gazette, June 2026",
+  "kind": "combination",
+  "sha256": "235a68b44ed574f0043e70bb0983985be0d9275d532f2825fdc21cac5d09ce04",
+  "page": 17,
+  "quote": "fixed dose combination of Aloe vera + Vitamin E + Herbal for human use, with immediate effect"
+ },
+ {
+  "name": "Dicyclomine + Paracetamol + Clidinium Bromide",
+  "ingredients": [
+   "clidinium",
+   "dicyclomine",
+   "paracetamol"
+  ],
+  "notice": "Gazette, June 2026",
+  "kind": "combination",
+  "sha256": "235a68b44ed574f0043e70bb0983985be0d9275d532f2825fdc21cac5d09ce04",
+  "page": 18,
+  "quote": "fixed dose combination of Dicyclomine + Paracetamol + Clidinium Bromide for human use, with immediate effect"
+ },
+ {
+  "name": "Paracetamol + Lignocaine",
+  "ingredients": [
+   "lidocaine",
+   "paracetamol"
+  ],
+  "notice": "Gazette, June 2026",
+  "kind": "combination",
+  "sha256": "235a68b44ed574f0043e70bb0983985be0d9275d532f2825fdc21cac5d09ce04",
+  "page": 20,
+  "quote": "fixed dose combination of Paracetamol + Lignocaine for human use, with immediate effect"
+ },
+ {
+  "name": "Gliclazide + Chromium Picolinate",
+  "ingredients": [
+   "chromium picolinate",
+   "gliclazide"
+  ],
+  "notice": "Gazette, June 2026",
+  "kind": "combination",
+  "sha256": "235a68b44ed574f0043e70bb0983985be0d9275d532f2825fdc21cac5d09ce04",
+  "page": 22,
+  "quote": "fixed dose combination of Gliclazide + Chromium Picolinate for human use, with immediate effect"
+ },
+ {
+  "name": "Amoxicillin + Cloxacillin + Lactic acid bacillus + Serratiopeptidase",
+  "ingredients": [
+   "amoxicillin",
+   "cloxacillin",
+   "lactobacillus",
+   "serratiopeptidase"
+  ],
+  "notice": "Gazette, June 2026",
+  "kind": "combination",
+  "sha256": "235a68b44ed574f0043e70bb0983985be0d9275d532f2825fdc21cac5d09ce04",
+  "page": 23,
+  "quote": "fixed dose combination of Amoxicillin + Cloxacillin + Lactic acid bacillus + Serratiopeptidase for human use, with immediate effect"
+ },
+ {
+  "name": "Cefadroxyl + Probenecid",
+  "ingredients": [
+   "cefadroxil",
+   "probenecid"
+  ],
+  "notice": "Gazette, June 2026",
+  "kind": "combination",
+  "sha256": "235a68b44ed574f0043e70bb0983985be0d9275d532f2825fdc21cac5d09ce04",
+  "page": 25,
+  "quote": "fixed dose combination of Cefadroxyl + Probenecid for human use, with immediate effect"
+ },
+ {
+  "name": "Cefuroxime + Serratiopeptidase",
+  "ingredients": [
+   "cefuroxime",
+   "serratiopeptidase"
+  ],
+  "notice": "Gazette, June 2026",
+  "kind": "combination",
+  "sha256": "235a68b44ed574f0043e70bb0983985be0d9275d532f2825fdc21cac5d09ce04",
+  "page": 26,
+  "quote": "fixed dose combination of Cefuroxime + Serratiopeptidase for human use, with immediate effect"
+ },
+ {
+  "name": "Nimesulide + Paracetamol dispersible tablets",
+  "ingredients": [
+   "nimesulide",
+   "paracetamol"
+  ],
+  "notice": "Gazette, 2 June 2023",
+  "kind": "combination",
+  "sha256": "3569ba3befad20a7dc88f72b47252329d9467bd3ca790caebdbe9587743d2803",
+  "page": 2,
+  "quote": "hereby prohibits the manufacture for sale, sale or distribution for human use of drug fixed dose combination of Nimesulide + Paracetamol dispersible tablets with immediate effect"
+ },
+ {
+  "name": "Amoxicillin+ Bromhexine",
+  "ingredients": [
+   "amoxicillin",
+   "bromhexine"
+  ],
+  "notice": "Gazette, 2 June 2023",
+  "kind": "combination",
+  "sha256": "3569ba3befad20a7dc88f72b47252329d9467bd3ca790caebdbe9587743d2803",
+  "page": 4,
+  "quote": "hereby prohibits the manufacture for sale, sale or distribution for human use of drug fixed dose combination of Amoxicillin+ Bromhexine with immediate effect"
+ },
+ {
+  "name": "Pholcodine + Promethazine",
+  "ingredients": [
+   "pholcodine",
+   "promethazine"
+  ],
+  "notice": "Gazette, 2 June 2023",
+  "kind": "combination",
+  "sha256": "3569ba3befad20a7dc88f72b47252329d9467bd3ca790caebdbe9587743d2803",
+  "page": 5,
+  "quote": "hereby prohibits the manufacture for sale, sale or distribution for human use of drug fixed dose combination of Pholcodine + Promethazine with immediate effect"
+ },
+ {
+  "name": "Chlorpheniramine maleate + Dextromethorphan + Guaiphenesin + Ammonium Chloride + Menthol",
+  "ingredients": [
+   "ammonium chloride",
+   "chlorpheniramine",
+   "dextromethorphan",
+   "guaiphenesin",
+   "menthol"
+  ],
+  "notice": "Gazette, 2 June 2023",
+  "kind": "combination",
+  "sha256": "3569ba3befad20a7dc88f72b47252329d9467bd3ca790caebdbe9587743d2803",
+  "page": 6,
+  "quote": "hereby prohibits the manufacture for sale, sale or distribution for human use of drug fixed dose combination of Chlorpheniramine maleate + Dextromethorphan + Guaiphenesin + Ammonium Chloride + Menthol with immediate effect"
+ },
+ {
+  "name": "Chlopheniramine Maleate + Codeine Syrup",
+  "ingredients": [
+   "chlorpheniramine",
+   "codeine"
+  ],
+  "notice": "Gazette, 2 June 2023",
+  "kind": "combination",
+  "sha256": "3569ba3befad20a7dc88f72b47252329d9467bd3ca790caebdbe9587743d2803",
+  "page": 8,
+  "quote": "hereby prohibits the manufacture for sale, sale or distribution for human use of drug fixed dose combination of Chlopheniramine Maleate + Codeine Syrup with immediate effect"
+ },
+ {
+  "name": "Ammomium Chloride + Bromhexine + Dextromethorphan",
+  "ingredients": [
+   "ammonium chloride",
+   "bromhexine",
+   "dextromethorphan"
+  ],
+  "notice": "Gazette, 2 June 2023",
+  "kind": "combination",
+  "sha256": "3569ba3befad20a7dc88f72b47252329d9467bd3ca790caebdbe9587743d2803",
+  "page": 9,
+  "quote": "hereby prohibits the manufacture for sale, sale or distribution for human use of drug fixed dose combination of Ammomium Chloride + Bromhexine + Dextromethorphan with immediate effect"
+ },
+ {
+  "name": "Bromhexine + Dextromethorphan + Ammonium Chloride + Menthol",
+  "ingredients": [
+   "ammonium chloride",
+   "bromhexine",
+   "dextromethorphan",
+   "menthol"
+  ],
+  "notice": "Gazette, 2 June 2023",
+  "kind": "combination",
+  "sha256": "3569ba3befad20a7dc88f72b47252329d9467bd3ca790caebdbe9587743d2803",
+  "page": 11,
+  "quote": "hereby prohibits the manufacture for sale, sale or distribution for human use of drug fixed dose combination of Bromhexine + Dextromethorphan + Ammonium Chloride + Menthol with immediate effect"
+ },
+ {
+  "name": "Dextromethorphan + Chlorpheniramine + Guaiphenesin + Ammonium Chloride",
+  "ingredients": [
+   "ammonium chloride",
+   "chlorpheniramine",
+   "dextromethorphan",
+   "guaiphenesin"
+  ],
+  "notice": "Gazette, 2 June 2023",
+  "kind": "combination",
+  "sha256": "3569ba3befad20a7dc88f72b47252329d9467bd3ca790caebdbe9587743d2803",
+  "page": 12,
+  "quote": "hereby prohibits the manufacture for sale, sale or distribution for human use of drug fixed dose combination of Dextromethorphan + Chlorpheniramine + Guaiphenesin + Ammonium Chloride with immediate effect"
+ },
+ {
+  "name": "Paracetamol + Bromhexine+ Phenylephrine + Chlorpheniramine + Guaiphenesin",
+  "ingredients": [
+   "bromhexine",
+   "chlorpheniramine",
+   "guaiphenesin",
+   "paracetamol",
+   "phenylephrine"
+  ],
+  "notice": "Gazette, 2 June 2023",
+  "kind": "combination",
+  "sha256": "3569ba3befad20a7dc88f72b47252329d9467bd3ca790caebdbe9587743d2803",
+  "page": 13,
+  "quote": "hereby prohibits the manufacture for sale, sale or distribution for human use of drug fixed dose combination of Paracetamol + Bromhexine+ Phenylephrine + Chlorpheniramine + Guaiphenesin with immediate effect"
+ },
+ {
+  "name": "Salbutamol + Bromhexine",
+  "ingredients": [
+   "bromhexine",
+   "salbutamol"
+  ],
+  "notice": "Gazette, 2 June 2023",
+  "kind": "combination",
+  "sha256": "3569ba3befad20a7dc88f72b47252329d9467bd3ca790caebdbe9587743d2803",
+  "page": 15,
+  "quote": "hereby prohibits the manufacture for sale, sale or distribution for human use of drug fixed dose combination of Salbutamol + Bromhexine with immediate effect"
+ },
+ {
+  "name": "Chlorpheniramine + Codeine Phosphate + Menthol Syrup",
+  "ingredients": [
+   "chlorpheniramine",
+   "codeine",
+   "menthol"
+  ],
+  "notice": "Gazette, 2 June 2023",
+  "kind": "combination",
+  "sha256": "3569ba3befad20a7dc88f72b47252329d9467bd3ca790caebdbe9587743d2803",
+  "page": 16,
+  "quote": "hereby prohibits the manufacture for sale, sale or distribution for human use of drug fixed dose combination of Chlorpheniramine + Codeine Phosphate + Menthol Syrup with immediate effect"
+ },
+ {
+  "name": "Phenytoin + Phenobarbitone sodium",
+  "ingredients": [
+   "phenobarbital",
+   "phenytoin"
+  ],
+  "notice": "Gazette, 2 June 2023",
+  "kind": "combination",
+  "sha256": "3569ba3befad20a7dc88f72b47252329d9467bd3ca790caebdbe9587743d2803",
+  "page": 17,
+  "quote": "hereby prohibits the manufacture for sale, sale or distribution for human use of drug fixed dose combination of Phenytoin + Phenobarbitone sodium with immediate effect"
+ },
+ {
+  "name": "Salbutamol + Hydroxyethyltheophylline (Etofylline) + Bromhexine",
+  "ingredients": [
+   "bromhexine",
+   "hydroxyethyltheophylline",
+   "salbutamol"
+  ],
+  "notice": "Gazette, 2 June 2023",
+  "kind": "combination",
+  "sha256": "3569ba3befad20a7dc88f72b47252329d9467bd3ca790caebdbe9587743d2803",
+  "page": 20,
+  "quote": "hereby prohibits the manufacture for sale, sale or distribution for human use of drug fixed dose combination of Salbutamol + Hydroxyethyltheophylline (Etofylline) + Bromhexine with immediate effect"
+ },
+ {
+  "name": "Antimony Potassium Tartrate + Dried Ferrous Sulphate",
+  "ingredients": [
+   "antimony potassium tartrate",
+   "ferrous sulphate"
+  ],
+  "notice": "S.O.3286 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 1,
+  "quote": "2. Antimony Potassium Tartrate + Dried Ferrous Sulphate S.O.3286 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Benfotiamine + Silymarin + L-Ornithine L-aspartate + Sodium Selenite + Folic acid + Pyridoxine hydrochloride",
+  "ingredients": [
+   "benfotiamine",
+   "folic acid",
+   "l-ornithine l-aspartate",
+   "pyridoxine",
+   "selenite",
+   "silymarin"
+  ],
+  "notice": "S.O.3287 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 1,
+  "quote": "3. Benfotiamine + Silymarin + L-Ornithine L-aspartate + Sodium Selenite + Folic acid + Pyridoxine hydrochloride S.O.3287 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Bismuth Ammonium Citrate + Papain",
+  "ingredients": [
+   "bismuth ammonium",
+   "papain"
+  ],
+  "notice": "S.O.3288 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 1,
+  "quote": "4. Bismuth Ammonium Citrate + Papain S.O.3288 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Cyproheptadine HCl + Thiamine HCl + Riboflavine + Pyridoxine HCl + Niacinamide",
+  "ingredients": [
+   "cyproheptadine",
+   "niacinamide",
+   "pyridoxine",
+   "riboflavine",
+   "thiamine"
+  ],
+  "notice": "S.O.3290 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 1,
+  "quote": "5. Cyproheptadine HCl + Thiamine HCl + Riboflavine + Pyridoxine HCl + Niacinamide S.O.3290 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Rabeprazole Sodium (As enteric coated tablet) + Clidinium Bromide + Dicyclomine HCl + Chlordiazepoxide",
+  "ingredients": [
+   "chlordiazepoxide",
+   "clidinium",
+   "dicyclomine",
+   "rabeprazole"
+  ],
+  "notice": "S.O.3291 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 1,
+  "quote": "7. Rabeprazole Sodium (As enteric coated tablet) + Clidinium Bromide + Dicyclomine HCl + Chlordiazepoxide S.O.3291 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Fungal Diastase + Papain + Nux vomica Tincture + Cardamom Tincture + Casein Hydrolysed + Alcohol",
+  "ingredients": [
+   "alcohol",
+   "cardamom tincture",
+   "casein hydrolysed",
+   "fungal diastase",
+   "nux vomica tincture",
+   "papain"
+  ],
+  "notice": "S.O.3295 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 1,
+  "quote": "8. Fungal Diastase + Papain + Nux vomica Tincture + Cardamom Tincture + Casein Hydrolysed + Alcohol S.O.3295 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Mefenamic Acid + Paracetamol Injection",
+  "ingredients": [
+   "mefenamic acid",
+   "paracetamol injection"
+  ],
+  "notice": "S.O.3293 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 1,
+  "quote": "9. Mefenamic Acid + Paracetamol Injection S.O.3293 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Omeprazole Magnesium + Dicyclomine HCl",
+  "ingredients": [
+   "dicyclomine",
+   "omeprazole"
+  ],
+  "notice": "S.O.3294 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 1,
+  "quote": "10. Omeprazole Magnesium + Dicyclomine HCl S.O.3294 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Silymarin + Pyridoxine HCl + Cyanocobalamin + Niacinamide + Folic Acid",
+  "ingredients": [
+   "cyanocobalamin",
+   "folic acid",
+   "niacinamide",
+   "pyridoxine",
+   "silymarin"
+  ],
+  "notice": "S.O.3297 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 1,
+  "quote": "13. Silymarin + Pyridoxine HCl + Cyanocobalamin + Niacinamide + Folic Acid S.O.3297 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Silymarin + Vitamin B6 + Vitamin B12 + Niacinamide + Folic acid + Tricholine Citrate",
+  "ingredients": [
+   "folic acid",
+   "niacinamide",
+   "silymarin",
+   "tricholine",
+   "vitamin b12",
+   "vitamin b6"
+  ],
+  "notice": "S.O.3299 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 1,
+  "quote": "14. Silymarin + Vitamin B6 + Vitamin B12 + Niacinamide + Folic acid + Tricholine Citrate S.O.3299 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Sodium Citrate + Citric Acid Monohydrate Flavored with Cardamom Oil, Caraway Oil, Cinnamon Oil, Clove Oil, Ginger Oil + Alcohol",
+  "ingredients": [
+   "alcohol",
+   "citric acid flavored with cardamom oil, caraway oil, cinnamon oil, clove oil, ginger oil",
+   "sodium citrate"
+  ],
+  "notice": "S.O.3303 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 1,
+  "quote": "15. Sodium Citrate + Citric Acid Monohydrate Flavored with Cardamom Oil, Caraway Oil, Cinnamon Oil, Clove Oil, Ginger Oil + Alcohol S.O.3303 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Sucralfate + Acelofenac",
+  "ingredients": [
+   "acelofenac",
+   "sucralfate"
+  ],
+  "notice": "S.O.3300 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 1,
+  "quote": "16. Sucralfate + Acelofenac S.O.3300 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Sucralfate + Domperidone + Dimethicone",
+  "ingredients": [
+   "dimethicone",
+   "domperidone",
+   "sucralfate"
+  ],
+  "notice": "S.O.3301 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 1,
+  "quote": "17. Sucralfate + Domperidone + Dimethicone S.O.3301 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Sucralfate + Domperidone",
+  "ingredients": [
+   "domperidone",
+   "sucralfate"
+  ],
+  "notice": "S.O.3302 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 1,
+  "quote": "18. Sucralfate + Domperidone S.O.3302 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Tincture Ipecacuanha + Tincture Urgenia + Camphorated Opium Tincture + Aromatic Spirit of Ammonia + Chloroform + Alcohol",
+  "ingredients": [
+   "alcohol",
+   "aromatic spirit of ammonia",
+   "camphorated opium tincture",
+   "chloroform",
+   "tincture ipecacuanha",
+   "tincture urgenia"
+  ],
+  "notice": "S.O.3305(E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 1,
+  "quote": "19. Tincture Ipecacuanha + Tincture Urgenia + Camphorated Opium Tincture + Aromatic Spirit of Ammonia + Chloroform + Alcohol S.O.3305(E) Dated 02.08.2024"
+ },
+ {
+  "name": "Ursodeoxycholic Acid + Metformin HCl",
+  "ingredients": [
+   "metformin",
+   "ursodeoxycholic acid"
+  ],
+  "notice": "S.O.3304 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 1,
+  "quote": "20. Ursodeoxycholic Acid + Metformin HCl S.O.3304 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Sucralfate + Pantoprazole Sodium + Zinc Gluconate + Light Magnesium Carbonate",
+  "ingredients": [
+   "light carbonate",
+   "pantoprazole",
+   "sucralfate",
+   "zinc gluconate"
+  ],
+  "notice": "S.O.3309 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "22. Sucralfate + Pantoprazole Sodium + Zinc Gluconate + Light Magnesium Carbonate S.O.3309 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Aloe + Vitamin E Soap",
+  "ingredients": [
+   "aloe",
+   "vitamin e soap"
+  ],
+  "notice": "S.O.3307 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "23. Aloe + Vitamin E Soap S.O.3307 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Povidone Iodine+ Metronidazole + Aloe",
+  "ingredients": [
+   "aloe",
+   "metronidazole",
+   "povidone iodine"
+  ],
+  "notice": "S.O.3308 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "24. Povidone Iodine+ Metronidazole + Aloe S.O.3308 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Azithromycin + Adapalene",
+  "ingredients": [
+   "adapalene",
+   "azithromycin"
+  ],
+  "notice": "S.O.3310 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "26. Azithromycin + Adapalene S.O.3310 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Calamine + Aloes + Allantoin",
+  "ingredients": [
+   "allantoin",
+   "aloes",
+   "calamine"
+  ],
+  "notice": "S.O.3311 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "27. Calamine + Aloes + Allantoin S.O.3311 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Calamine + Diphenhydramine Hydrochloride + Aloe + Glycerine + Camphor",
+  "ingredients": [
+   "aloe",
+   "calamine",
+   "camphor",
+   "diphenhydramine",
+   "glycerine"
+  ],
+  "notice": "S.O.3312 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "28. Calamine + Diphenhydramine Hydrochloride + Aloe + Glycerine + Camphor S.O.3312 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Chlorphenesin + Zinc oxide + Starch",
+  "ingredients": [
+   "chlorphenesin",
+   "starch",
+   "zinc oxide"
+  ],
+  "notice": "S.O.3313 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "29. Chlorphenesin + Zinc oxide + Starch S.O.3313 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Clindamycin Phosphate + Zinc acetate",
+  "ingredients": [
+   "clindamycin",
+   "zinc acetate"
+  ],
+  "notice": "S.O.3314 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "30. Clindamycin Phosphate + Zinc acetate S.O.3314 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Gamma Benzene Hexachloride + Benzocaine",
+  "ingredients": [
+   "benzocaine",
+   "gamma benzene hexachloride"
+  ],
+  "notice": "S.O.3315 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "31. Gamma Benzene Hexachloride + Benzocaine S.O.3315 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Glucosamine hydrochloride + Diacerein + Menthol + Camphor + Capsaicin",
+  "ingredients": [
+   "camphor",
+   "capsaicin",
+   "diacerein",
+   "glucosamine",
+   "menthol"
+  ],
+  "notice": "S.O.3316 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "32. Glucosamine hydrochloride + Diacerein + Menthol + Camphor + Capsaicin S.O.3316 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Ketoconazole +Zinc Pyrithione +D-Panthenol +Tea Tree Oil +Aloes",
+  "ingredients": [
+   "aloes",
+   "d-panthenol",
+   "ketoconazole",
+   "tea tree oil",
+   "zinc pyrithione"
+  ],
+  "notice": "S.O.3318 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "34. Ketoconazole +Zinc Pyrithione +D-Panthenol +Tea Tree Oil +Aloes S.O.3318 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Ketoconazole +Aloe vera+ Vitamin A Acetate",
+  "ingredients": [
+   "aloe vera",
+   "ketoconazole",
+   "vitamin a"
+  ],
+  "notice": "S.O.3319 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "35. Ketoconazole +Aloe vera+ Vitamin A Acetate S.O.3319 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Ketoconazole +Aloes + ZPTO",
+  "ingredients": [
+   "aloes",
+   "ketoconazole",
+   "zpto"
+  ],
+  "notice": "S.O.3320 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "36. Ketoconazole +Aloes + ZPTO S.O.3320 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Kojic Acid +Arbutin +Octinoxate +Vitamin E + Mulberry",
+  "ingredients": [
+   "arbutin",
+   "kojic acid",
+   "mulberry",
+   "octinoxate",
+   "tocopherol"
+  ],
+  "notice": "S.O.3321 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "37. Kojic Acid +Arbutin +Octinoxate +Vitamin E + Mulberry S.O.3321 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Lornoxicam +capsaicin +menthol+ camphor",
+  "ingredients": [
+   "camphor",
+   "capsaicin",
+   "lornoxicam",
+   "menthol"
+  ],
+  "notice": "S.O.3322 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "38. Lornoxicam +capsaicin +menthol+ camphor S.O.3322 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Lornoxicam + Thiocolchicoside +Oleum Lini +Menthol + Methyl salicylate",
+  "ingredients": [
+   "lornoxicam",
+   "menthol",
+   "methyl salicylate",
+   "oleum lini",
+   "thiocolchicoside"
+  ],
+  "notice": "S.O.3323 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "39. Lornoxicam + Thiocolchicoside +Oleum Lini +Menthol + Methyl salicylate S.O.3323 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Menthol + Aloe vera Topical Spray",
+  "ingredients": [
+   "aloe vera topical spray",
+   "menthol"
+  ],
+  "notice": "S.O.3324 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "40. Menthol + Aloe vera Topical Spray S.O.3324 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Menthol +Lignocaine HCl +Aloe vera gel +Clotrimazole +Diphenhydramine",
+  "ingredients": [
+   "aloe vera gel",
+   "clotrimazole",
+   "diphenhydramine",
+   "lidocaine",
+   "menthol"
+  ],
+  "notice": "S.O.3325 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "41. Menthol +Lignocaine HCl +Aloe vera gel +Clotrimazole +Diphenhydramine S.O.3325 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Miconazole nitrate + Gentamicin + Fluocinolone Acetonide +Zinc Sulphate",
+  "ingredients": [
+   "fluocinolone acetonide",
+   "gentamicin",
+   "miconazole nitrate",
+   "zinc sulphate"
+  ],
+  "notice": "S.O.3326 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "42. Miconazole nitrate + Gentamicin + Fluocinolone Acetonide +Zinc Sulphate S.O.3326 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Miconazole +Tinidazole",
+  "ingredients": [
+   "miconazole",
+   "tinidazole"
+  ],
+  "notice": "S.O.3327 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "43. Miconazole +Tinidazole S.O.3327 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Minoxidil +Aminexil+ Alcohol",
+  "ingredients": [
+   "alcohol",
+   "aminexil",
+   "minoxidil"
+  ],
+  "notice": "S.O.3328 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "44. Minoxidil +Aminexil+ Alcohol S.O.3328 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Minoxidil +Azelaic acid + saw palmetto",
+  "ingredients": [
+   "azelaic acid",
+   "minoxidil",
+   "saw palmetto"
+  ],
+  "notice": "S.O.3329 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "45. Minoxidil +Azelaic acid + saw palmetto S.O.3329 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Minoxidil +Aminexil",
+  "ingredients": [
+   "aminexil",
+   "minoxidil"
+  ],
+  "notice": "S.O.3330 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "46. Minoxidil +Aminexil S.O.3330 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Pine Bark extract+ Kojic acid +Sodium Ascorbyl Phosphate",
+  "ingredients": [
+   "ascorbyl",
+   "kojic acid",
+   "pine bark extract"
+  ],
+  "notice": "S.O.3331 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 2,
+  "quote": "47. Pine Bark extract+ Kojic acid +Sodium Ascorbyl Phosphate S.O.3331 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Povidone Iodine +Tinidazole +Zinc sulphate",
+  "ingredients": [
+   "povidone iodine",
+   "tinidazole",
+   "zinc sulphate"
+  ],
+  "notice": "S.O.3332 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "48. Povidone Iodine +Tinidazole +Zinc sulphate S.O.3332 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Povidone Iodine + Ornidazole + Dexpanthenol",
+  "ingredients": [
+   "d-panthenol",
+   "ornidazole",
+   "povidone iodine"
+  ],
+  "notice": "S.O.3333 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "49. Povidone Iodine + Ornidazole + Dexpanthenol S.O.3333 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Salicyclic acid +Aloe vera+ Allantoin +D-Panthenol",
+  "ingredients": [
+   "allantoin",
+   "aloe vera",
+   "d-panthenol",
+   "salicylic acid"
+  ],
+  "notice": "S.O.3334 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "50. Salicyclic acid +Aloe vera+ Allantoin +D-Panthenol S.O.3334 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Silver sulphadiazine +Chlorhexidine Gluconate solution +Allantoin + Aloe vera gel +Vitamin E acetate",
+  "ingredients": [
+   "allantoin",
+   "aloe vera gel",
+   "chlorhexidine gluconate solution",
+   "silver sulphadiazine",
+   "tocopherol"
+  ],
+  "notice": "S.O.3335 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "51. Silver sulphadiazine +Chlorhexidine Gluconate solution +Allantoin + Aloe vera gel +Vitamin E acetate S.O.3335 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Sodium salicylate + Zinc gluconate + Pyridoxine HCl",
+  "ingredients": [
+   "pyridoxine",
+   "salicylate",
+   "zinc gluconate"
+  ],
+  "notice": "S.O.3336 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "52. Sodium salicylate + Zinc gluconate + Pyridoxine HCl S.O.3336 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Tetracycline + Colistin Sulphate",
+  "ingredients": [
+   "colistin",
+   "tetracycline"
+  ],
+  "notice": "S.O.3337 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "53. Tetracycline + Colistin Sulphate S.O.3337 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Clomiphene +Ubidecarenone",
+  "ingredients": [
+   "clomiphene",
+   "ubidecarenone"
+  ],
+  "notice": "S.O.3338 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "54. Clomiphene +Ubidecarenone S.O.3338 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Combikit of Clomiphene Citrate + Estradiol Valerate",
+  "ingredients": [
+   "combikit of clomiphene",
+   "estradiol valerate"
+  ],
+  "notice": "S.O.3339 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "55. Combikit of Clomiphene Citrate + Estradiol Valerate S.O.3339 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Flavoxate HCl +Ofloxacin",
+  "ingredients": [
+   "flavoxate",
+   "ofloxacin"
+  ],
+  "notice": "S.O.3340 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "56. Flavoxate HCl +Ofloxacin S.O.3340 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Clomiphene Citrate +N-Acetylcysteine",
+  "ingredients": [
+   "clomiphene",
+   "n-acetylcysteine"
+  ],
+  "notice": "S.O.3341 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "57. Clomiphene Citrate +N-Acetylcysteine S.O.3341 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Primerose Oil +Cod liver oil",
+  "ingredients": [
+   "cod liver oil",
+   "primerose oil"
+  ],
+  "notice": "S.O.3342 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "58. Primerose Oil +Cod liver oil S.O.3342 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Sildenafil Citrate +Papaverine +L-Arginine",
+  "ingredients": [
+   "l-arginine",
+   "papaverine",
+   "sildenafil"
+  ],
+  "notice": "S.O.3343 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "59. Sildenafil Citrate +Papaverine +L-Arginine S.O.3343 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Tranexamic acid +Mefenamic acid + Vitamin K1",
+  "ingredients": [
+   "mefenamic acid",
+   "tranexamic acid",
+   "vitamin k1"
+  ],
+  "notice": "S.O.3344 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "60. Tranexamic acid +Mefenamic acid + Vitamin K1 S.O.3344 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Divalproex Sodium +Oxcarbazepine",
+  "ingredients": [
+   "divalproex",
+   "oxcarbazepine"
+  ],
+  "notice": "S.O.3345 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "61. Divalproex Sodium +Oxcarbazepine S.O.3345 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Divalproex Sodium + Levetiracitam",
+  "ingredients": [
+   "divalproex",
+   "levetiracitam"
+  ],
+  "notice": "S.O.3346 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "62. Divalproex Sodium + Levetiracitam S.O.3346 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Ergotamine tartrate +Caffeine + Paracetamol +Prochlorperazine maleate",
+  "ingredients": [
+   "caffeine",
+   "ergotamine",
+   "paracetamol",
+   "prochlorperazine"
+  ],
+  "notice": "S.O.3347 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "63. Ergotamine tartrate +Caffeine + Paracetamol +Prochlorperazine maleate S.O.3347 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Piracetam + Ginkgo biloba extracts + Vinpocetin",
+  "ingredients": [
+   "ginkgo biloba extracts",
+   "piracetam",
+   "vinpocetin"
+  ],
+  "notice": "S.O.3348 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "64. Piracetam + Ginkgo biloba extracts + Vinpocetin S.O.3348 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Ginkgo biloba + methylcobalamin",
+  "ingredients": [
+   "ginkgo biloba",
+   "methylcobalamin"
+  ],
+  "notice": "S.O.3349 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "65. Ginkgo biloba + methylcobalamin S.O.3349 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Ginkgo biloba + methylcobalamin + Alpha lipoic acid +Pyridoxine HCl",
+  "ingredients": [
+   "alpha lipoic acid",
+   "ginkgo biloba",
+   "methylcobalamin",
+   "pyridoxine"
+  ],
+  "notice": "S.O.3350 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "66. Ginkgo biloba + methylcobalamin + Alpha lipoic acid +Pyridoxine HCl S.O.3350 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Ginseng Extract +Dried extract of Ginkgo Biloba",
+  "ingredients": [
+   "extract of ginkgo biloba",
+   "ginseng extract"
+  ],
+  "notice": "S.O.3351 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "67. Ginseng Extract +Dried extract of Ginkgo Biloba S.O.3351 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Meclizine HCl+ Paracetamol + Caffeine",
+  "ingredients": [
+   "caffeine",
+   "meclizine",
+   "paracetamol"
+  ],
+  "notice": "S.O.3352 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "68. Meclizine HCl+ Paracetamol + Caffeine S.O.3352 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Nicergoline + Vinpocetine",
+  "ingredients": [
+   "nicergoline",
+   "vinpocetine"
+  ],
+  "notice": "S.O.3353 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "69. Nicergoline + Vinpocetine S.O.3353 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Gamma Linolenic Acid + Methylcobalamin",
+  "ingredients": [
+   "gamma linolenic acid",
+   "methylcobalamin"
+  ],
+  "notice": "S.O.3354 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "70. Gamma Linolenic Acid + Methylcobalamin S.O.3354 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Beclomethasone Dipropionate + Neomycin Sulphate + Clotrimazole + Lignocaine HCl",
+  "ingredients": [
+   "beclomethasone dipropionate",
+   "clotrimazole",
+   "lidocaine",
+   "neomycin"
+  ],
+  "notice": "S.O.3355 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "71. Beclomethasone Dipropionate + Neomycin Sulphate + Clotrimazole + Lignocaine HCl S.O.3355 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Boric acid+ Phenylephrine HCl + Naphazoline Nitrate + Menthol + Camphor",
+  "ingredients": [
+   "boric acid",
+   "camphor",
+   "menthol",
+   "naphazoline nitrate",
+   "phenylephrine"
+  ],
+  "notice": "S.O.3356 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "72. Boric acid+ Phenylephrine HCl + Naphazoline Nitrate + Menthol + Camphor S.O.3356 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Naphazoline HCl + Chlorpheniramine Maleate + Zinc Sulphate + Hydroxy Propyl Methyl Cellulose",
+  "ingredients": [
+   "chlorpheniramine",
+   "hydroxy propyl methyl cellulose",
+   "naphazoline",
+   "zinc sulphate"
+  ],
+  "notice": "S.O.3357 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 3,
+  "quote": "73. Naphazoline HCl + Chlorpheniramine Maleate + Zinc Sulphate + Hydroxy Propyl Methyl Cellulose S.O.3357 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Chlorpheniramine Maleate + Naphazoline HCl + Hydroxy Propyl Methyl Cellulose",
+  "ingredients": [
+   "chlorpheniramine",
+   "hydroxy propyl methyl cellulose",
+   "naphazoline"
+  ],
+  "notice": "S.O.3359 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 4,
+  "quote": "75. Chlorpheniramine Maleate + Naphazoline HCl + Hydroxy Propyl Methyl Cellulose S.O.3359 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Chlorpheniramine Maleate + Sodium Chloride + Boric Acid + Tetrahydrozoline HCl",
+  "ingredients": [
+   "boric acid",
+   "chlorpheniramine",
+   "sodium chloride",
+   "tetrahydrozoline"
+  ],
+  "notice": "S.O.3360 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 4,
+  "quote": "76. Chlorpheniramine Maleate + Sodium Chloride + Boric Acid + Tetrahydrozoline HCl S.O.3360 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Chlorpheniramine Maleate + Phenylephrine HCl + Antipyrine",
+  "ingredients": [
+   "antipyrine",
+   "chlorpheniramine",
+   "phenylephrine"
+  ],
+  "notice": "S.O.3362 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 4,
+  "quote": "77. Chlorpheniramine Maleate + Phenylephrine HCl + Antipyrine S.O.3362 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Ketorolac Tromethamine + Flurometholone",
+  "ingredients": [
+   "flurometholone",
+   "ketorolac tromethamine"
+  ],
+  "notice": "S.O.3363 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 4,
+  "quote": "79. Ketorolac Tromethamine + Flurometholone S.O.3363 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Naphazoline HCl + Zinc Sulphate + Boric Acid + Sodium Chloride+ Chlorpheniramine Maleate",
+  "ingredients": [
+   "boric acid",
+   "chlorpheniramine",
+   "naphazoline",
+   "sodium chloride",
+   "zinc sulphate"
+  ],
+  "notice": "S.O.3364 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 4,
+  "quote": "80. Naphazoline HCl + Zinc Sulphate + Boric Acid + Sodium Chloride+ Chlorpheniramine Maleate S.O.3364 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Naphazoline HCl + Hydroxy Propyl Methyl Cellulose + Boric Acid + Borax + Menthol + Camphor",
+  "ingredients": [
+   "borax",
+   "boric acid",
+   "camphor",
+   "hydroxy propyl methyl cellulose",
+   "menthol",
+   "naphazoline"
+  ],
+  "notice": "S.O.3366 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 4,
+  "quote": "81. Naphazoline HCl + Hydroxy Propyl Methyl Cellulose + Boric Acid + Borax + Menthol + Camphor S.O.3366 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Naphazoline HCl + Hydroxy Propyl Methyl Cellulose + Chlorpheniramine Maleate +Boric Acid",
+  "ingredients": [
+   "boric acid",
+   "chlorpheniramine",
+   "hydroxy propyl methyl cellulose",
+   "naphazoline"
+  ],
+  "notice": "S.O.3367 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 4,
+  "quote": "83. Naphazoline HCl + Hydroxy Propyl Methyl Cellulose + Chlorpheniramine Maleate +Boric Acid S.O.3367 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Naphazoline HCl + Chlorpheniramine Maleate + Methyl Cellulose",
+  "ingredients": [
+   "chlorpheniramine",
+   "methyl cellulose",
+   "naphazoline"
+  ],
+  "notice": "S.O.3368 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 4,
+  "quote": "84. Naphazoline HCl + Chlorpheniramine Maleate + Methyl Cellulose S.O.3368 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Naphazoline HCl + Hydroxy Methyl Cellulose + Boric Acid + Menthol + Camphor",
+  "ingredients": [
+   "boric acid",
+   "camphor",
+   "hydroxy methyl cellulose",
+   "menthol",
+   "naphazoline"
+  ],
+  "notice": "S.O.3370(E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 4,
+  "quote": "85. Naphazoline HCl + Hydroxy Methyl Cellulose + Boric Acid + Menthol + Camphor S.O.3370(E) Dated 02.08.2024"
+ },
+ {
+  "name": "Naphazoline HCl + Phenylephrine HCl+ HPMC + Chlorpheniramine Maleate + Menthol+ Camphor",
+  "ingredients": [
+   "camphor",
+   "chlorpheniramine",
+   "hpmc",
+   "menthol",
+   "naphazoline",
+   "phenylephrine"
+  ],
+  "notice": "S.O.3372 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 4,
+  "quote": "87. Naphazoline HCl + Phenylephrine HCl+ HPMC + Chlorpheniramine Maleate + Menthol+ Camphor S.O.3372 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Naphazoline HCl + Hydroxy Propyl Methyl Cellulose + Chlorpheniramine Maleate + Boric Acid +Zinc Sulphate",
+  "ingredients": [
+   "boric acid",
+   "chlorpheniramine",
+   "hydroxy propyl methyl cellulose",
+   "naphazoline",
+   "zinc sulphate"
+  ],
+  "notice": "S.O.3374 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 4,
+  "quote": "89. Naphazoline HCl + Hydroxy Propyl Methyl Cellulose + Chlorpheniramine Maleate + Boric Acid +Zinc Sulphate S.O.3374 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Naphazoline HCl + Sodium Carboxy Methyl Cellulose + Menthol + Camphor + Stabilized Oxychloro complex",
+  "ingredients": [
+   "camphor",
+   "carboxy methyl cellulose",
+   "menthol",
+   "naphazoline",
+   "stabilized oxychloro complex"
+  ],
+  "notice": "S.O.3376 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 4,
+  "quote": "91. Naphazoline HCl + Sodium Carboxy Methyl Cellulose + Menthol + Camphor + Stabilized Oxychloro complex S.O.3376 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Naphazoline Nitrate + Chlorpheniramine Maleate + Zinc Sulphate + Boric Acid + Sodium Chloride",
+  "ingredients": [
+   "boric acid",
+   "chlorpheniramine",
+   "naphazoline nitrate",
+   "sodium chloride",
+   "zinc sulphate"
+  ],
+  "notice": "S.O.3377 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 4,
+  "quote": "93. Naphazoline Nitrate + Chlorpheniramine Maleate + Zinc Sulphate + Boric Acid + Sodium Chloride S.O.3377 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Norfloxacin + Tinidazole (with Betacyclodextrin) Eye ointment",
+  "ingredients": [
+   "norfloxacin",
+   "tinidazole eye ointment"
+  ],
+  "notice": "S.O.3378 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 4,
+  "quote": "94. Norfloxacin + Tinidazole (with Betacyclodextrin) Eye ointment S.O.3378 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Ofloxacin + Beclomethasone Dipropionate + Lignocaine HCl",
+  "ingredients": [
+   "beclomethasone dipropionate",
+   "lidocaine",
+   "ofloxacin"
+  ],
+  "notice": "S.O.3379 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 4,
+  "quote": "95. Ofloxacin + Beclomethasone Dipropionate + Lignocaine HCl S.O.3379 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Naphazoline HCl + Chlorpheniramine Maleate + Phenylephrine HCl + Menthol + Camphor",
+  "ingredients": [
+   "camphor",
+   "chlorpheniramine",
+   "menthol",
+   "naphazoline",
+   "phenylephrine"
+  ],
+  "notice": "S.O.3380 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 4,
+  "quote": "96. Naphazoline HCl + Chlorpheniramine Maleate + Phenylephrine HCl + Menthol + Camphor S.O.3380 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Phenylephrine HCl + Naphazoline HCl +Menthol+ Camphor + Hydroxy Propyl Methyl Cellulose",
+  "ingredients": [
+   "camphor",
+   "hydroxy propyl methyl cellulose",
+   "menthol",
+   "naphazoline",
+   "phenylephrine"
+  ],
+  "notice": "S.O.3381 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "97. Phenylephrine HCl + Naphazoline HCl +Menthol+ Camphor + Hydroxy Propyl Methyl Cellulose S.O.3381 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Phenylephrine HCl + Naphazoline HCl + Menthol + Camphor",
+  "ingredients": [
+   "camphor",
+   "menthol",
+   "naphazoline",
+   "phenylephrine"
+  ],
+  "notice": "S.O.3382 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "98. Phenylephrine HCl + Naphazoline HCl + Menthol + Camphor S.O.3382 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Sulphacetamide Sodium + Zinc Sulphate + Chlorpheniramine Maleate + Boric acid + Sodium Chloride",
+  "ingredients": [
+   "boric acid",
+   "chlorpheniramine",
+   "sodium chloride",
+   "sulphacetamide",
+   "zinc sulphate"
+  ],
+  "notice": "S.O.3383 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "99. Sulphacetamide Sodium + Zinc Sulphate + Chlorpheniramine Maleate + Boric acid + Sodium Chloride S.O.3383 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Zinc Sulphate + Boric acid + Naphazoline HCl + Sodium Chloride + Phenyl Ethyl Alcohol",
+  "ingredients": [
+   "boric acid",
+   "naphazoline",
+   "phenyl ethyl alcohol",
+   "sodium chloride",
+   "zinc sulphate"
+  ],
+  "notice": "S.O.3384 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "100. Zinc Sulphate + Boric acid + Naphazoline HCl + Sodium Chloride + Phenyl Ethyl Alcohol S.O.3384 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Cetirizine HCl + Paracetamol + Phenylephrine HCl",
+  "ingredients": [
+   "cetirizine",
+   "paracetamol",
+   "phenylephrine"
+  ],
+  "notice": "S.O.3385 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "101. Cetirizine HCl + Paracetamol + Phenylephrine HCl S.O.3385 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Cetirizine HCl + Phenylephrine HCl",
+  "ingredients": [
+   "cetirizine",
+   "phenylephrine"
+  ],
+  "notice": "S.O.3386 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "102. Cetirizine HCl + Phenylephrine HCl S.O.3386 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Levocetirizine + Phenylephrine HCl",
+  "ingredients": [
+   "levocetirizine",
+   "phenylephrine"
+  ],
+  "notice": "S.O.3387 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "103. Levocetirizine + Phenylephrine HCl S.O.3387 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Levocetirizine + Phenylephrine HCl + Paracetamol",
+  "ingredients": [
+   "levocetirizine",
+   "paracetamol",
+   "phenylephrine"
+  ],
+  "notice": "S.O.3388 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "104. Levocetirizine + Phenylephrine HCl + Paracetamol S.O.3388 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Phenylephrine HCl + Paracetamol + Levocetirizine HCl + Menthol",
+  "ingredients": [
+   "levocetirizine",
+   "menthol",
+   "paracetamol",
+   "phenylephrine"
+  ],
+  "notice": "S.O.3389 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "105. Phenylephrine HCl + Paracetamol + Levocetirizine HCl + Menthol S.O.3389 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Levocetirizine HCl + Ambroxol HCl + Paracetamol",
+  "ingredients": [
+   "ambroxol",
+   "levocetirizine",
+   "paracetamol"
+  ],
+  "notice": "S.O.3390 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "106. Levocetirizine HCl + Ambroxol HCl + Paracetamol S.O.3390 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Levocetirizine HCl + Ambroxol HCl + Phenylephrine HCl",
+  "ingredients": [
+   "ambroxol",
+   "levocetirizine",
+   "phenylephrine"
+  ],
+  "notice": "S.O.3391 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "107. Levocetirizine HCl + Ambroxol HCl + Phenylephrine HCl S.O.3391 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Diethylcarbamazine Citrate + Chlorpheniramine maleate",
+  "ingredients": [
+   "chlorpheniramine",
+   "diethylcarbamazine"
+  ],
+  "notice": "S.O.3392 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "108. Diethylcarbamazine Citrate + Chlorpheniramine maleate S.O.3392 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Diethylcarbamazine Citrate + Levocetirizine HCl",
+  "ingredients": [
+   "diethylcarbamazine",
+   "levocetirizine"
+  ],
+  "notice": "S.O.3393 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "109. Diethylcarbamazine Citrate + Levocetirizine HCl S.O.3393 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Ambroxol HCl + Phenylephrine HCl + Guaiphenesin",
+  "ingredients": [
+   "ambroxol",
+   "guaiphenesin",
+   "phenylephrine"
+  ],
+  "notice": "S.O.3394 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "110. Ambroxol HCl + Phenylephrine HCl + Guaiphenesin S.O.3394 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Bromhexine HCl + Phenylephrine HCl",
+  "ingredients": [
+   "bromhexine",
+   "phenylephrine"
+  ],
+  "notice": "S.O.3395 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "111. Bromhexine HCl + Phenylephrine HCl S.O.3395 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Ambroxol HCl + Terbutaline Sulphate + Ammonium Chloride + Guaiphenesin + Menthol",
+  "ingredients": [
+   "ambroxol",
+   "ammonium chloride",
+   "guaiphenesin",
+   "menthol",
+   "terbutaline"
+  ],
+  "notice": "S.O.3398 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "114. Ambroxol HCl + Terbutaline Sulphate + Ammonium Chloride + Guaiphenesin + Menthol S.O.3398 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Ambroxol HCl + Salbutamol Sulphate + Ammonium Chloride + Guaiphenesin + Menthol",
+  "ingredients": [
+   "ambroxol",
+   "ammonium chloride",
+   "guaiphenesin",
+   "menthol",
+   "salbutamol"
+  ],
+  "notice": "S.O.3399 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "115. Ambroxol HCl + Salbutamol Sulphate + Ammonium Chloride + Guaiphenesin + Menthol S.O.3399 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Cetirizine HCl + Terbutaline Sulphate + Ambroxol HCl + Guaiphenesin",
+  "ingredients": [
+   "ambroxol",
+   "cetirizine",
+   "guaiphenesin",
+   "terbutaline"
+  ],
+  "notice": "S.O.3401 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "116. Cetirizine HCl + Terbutaline Sulphate + Ambroxol HCl + Guaiphenesin S.O.3401 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Salbutamol Sulphate + Bromhexine HCl + Guaiphenesin + Ammonium Chloride + Menthol",
+  "ingredients": [
+   "ammonium chloride",
+   "bromhexine",
+   "guaiphenesin",
+   "menthol",
+   "salbutamol"
+  ],
+  "notice": "S.O.3402 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "118. Salbutamol Sulphate + Bromhexine HCl + Guaiphenesin + Ammonium Chloride + Menthol S.O.3402 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Terbutaline Sulphate + Bromhexine HCl + Chlorpheniramine Maleate",
+  "ingredients": [
+   "bromhexine",
+   "chlorpheniramine",
+   "terbutaline"
+  ],
+  "notice": "S.O.3403 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "119. Terbutaline Sulphate + Bromhexine HCl + Chlorpheniramine Maleate S.O.3403 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Aminophylline + Ammonium Chloride + Sodium Citrate",
+  "ingredients": [
+   "aminophylline",
+   "ammonium chloride",
+   "sodium citrate"
+  ],
+  "notice": "S.O.3405 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "121. Aminophylline + Ammonium Chloride + Sodium Citrate S.O.3405 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Paracetamol + Chlorpheniramine Maleate + Phenyl Propanolamine",
+  "ingredients": [
+   "chlorpheniramine",
+   "paracetamol",
+   "phenyl propanolamine"
+  ],
+  "notice": "S.O.3406 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 5,
+  "quote": "122. Paracetamol + Chlorpheniramine Maleate + Phenyl Propanolamine S.O.3406 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Trithioparamethoxyphenyl Propene + Chlorpheniramine Maleate",
+  "ingredients": [
+   "chlorpheniramine",
+   "trithioparamethoxyphenyl propene"
+  ],
+  "notice": "S.O.3407 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 6,
+  "quote": "123. Trithioparamethoxyphenyl Propene + Chlorpheniramine Maleate S.O.3407 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Aceclofenac 50mg + Paracetamol 125mg oral liquid",
+  "ingredients": [
+   "aceclofenac",
+   "paracetamol"
+  ],
+  "notice": "S.O.3408 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 6,
+  "quote": "124. Aceclofenac 50mg + Paracetamol 125mg oral liquid S.O.3408 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Aceclofenac 50mg + Paracetamol 125mg tablet",
+  "ingredients": [
+   "aceclofenac",
+   "paracetamol"
+  ],
+  "notice": "S.O.3409 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 6,
+  "quote": "125. Aceclofenac 50mg + Paracetamol 125mg tablet S.O.3409 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Adenosine triphosphate diphosphate + Magnesium Orotate",
+  "ingredients": [
+   "adenosine triphosphate diphosphate",
+   "orotate"
+  ],
+  "notice": "S.O.3410 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 6,
+  "quote": "126. Adenosine triphosphate diphosphate + Magnesium Orotate S.O.3410 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Amoxicillin Trihydrate + Dicloxacillin Sodium + Lactobacillus",
+  "ingredients": [
+   "amoxicillin",
+   "dicloxacillin",
+   "lactobacillus"
+  ],
+  "notice": "S.O.3411 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 6,
+  "quote": "127. Amoxicillin Trihydrate + Dicloxacillin Sodium + Lactobacillus S.O.3411 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Camylofin Dihydrochloride 25 mg + Paracetamol 300mg",
+  "ingredients": [
+   "camylofin dihydrochloride",
+   "paracetamol"
+  ],
+  "notice": "S.O.3412 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 6,
+  "quote": "128. Camylofin Dihydrochloride 25 mg + Paracetamol 300mg S.O.3412 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Cefixime+ Acetyl Cysteine",
+  "ingredients": [
+   "acetyl cysteine",
+   "cefixime"
+  ],
+  "notice": "S.O.3413 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 6,
+  "quote": "129. Cefixime+ Acetyl Cysteine S.O.3413 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Cephalexin Monohydrate + Serratiopeptidase",
+  "ingredients": [
+   "cephalexin",
+   "serratiopeptidase"
+  ],
+  "notice": "S.O.3414 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 6,
+  "quote": "130. Cephalexin Monohydrate + Serratiopeptidase S.O.3414 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Cetyl Myristoleate + glucosamine Sulphate Potassium +Methyl Sulfonyl methane",
+  "ingredients": [
+   "cetyl myristoleate",
+   "glucosamine",
+   "methyl sulfonyl methane"
+  ],
+  "notice": "S.O.3416 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 6,
+  "quote": "131. Cetyl Myristoleate + glucosamine Sulphate Potassium +Methyl Sulfonyl methane S.O.3416 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Paracetamol+ Diclofenac Potassium + Caffeine Anhydrous",
+  "ingredients": [
+   "caffeine anhydrous",
+   "diclofenac",
+   "paracetamol"
+  ],
+  "notice": "S.O.3417 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 6,
+  "quote": "133. Paracetamol+ Diclofenac Potassium + Caffeine Anhydrous S.O.3417 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Diclofenac sodium + Thiocolchicoside Injection",
+  "ingredients": [
+   "diclofenac",
+   "thiocolchicoside injection"
+  ],
+  "notice": "S.O.3418 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 6,
+  "quote": "134. Diclofenac sodium + Thiocolchicoside Injection S.O.3418 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Doxycycline + Ornidazole + Bromelain + Lactobacillus Rhamnosus + Lactobacillus Reuteri RC",
+  "ingredients": [
+   "bromelain",
+   "doxycycline",
+   "lactobacillus reuteri rc",
+   "lactobacillus rhamnosus",
+   "ornidazole"
+  ],
+  "notice": "S.O.3419 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 6,
+  "quote": "135. Doxycycline + Ornidazole + Bromelain + Lactobacillus Rhamnosus + Lactobacillus Reuteri RC S.O.3419 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Doxycycline HCl + Betacyclodextrin + Serratiopeptidase",
+  "ingredients": [
+   "betacyclodextrin",
+   "doxycycline",
+   "serratiopeptidase"
+  ],
+  "notice": "S.O.3420 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 6,
+  "quote": "136. Doxycycline HCl + Betacyclodextrin + Serratiopeptidase S.O.3420 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Etodolac + Paracetamol +Serratiopeptidase",
+  "ingredients": [
+   "etodolac",
+   "paracetamol",
+   "serratiopeptidase"
+  ],
+  "notice": "S.O.3422 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 6,
+  "quote": "138. Etodolac + Paracetamol +Serratiopeptidase S.O.3422 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Flupirtine Maleate 400 mg + Paracetamol 325 mg tablet",
+  "ingredients": [
+   "flupirtine",
+   "paracetamol"
+  ],
+  "notice": "S.O.3423 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 6,
+  "quote": "139. Flupirtine Maleate 400 mg + Paracetamol 325 mg tablet S.O.3423 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Glucosamine sulphate potassium chloride 410 mg + Chondroitin Sulphate 100 mg",
+  "ingredients": [
+   "chondroitin",
+   "glucosamine sulphate potassium chloride"
+  ],
+  "notice": "S.O.3425 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 6,
+  "quote": "140. Glucosamine sulphate potassium chloride 410 mg + Chondroitin Sulphate 100 mg S.O.3425 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Glucosamine Sulphate + Sodium chloride+ Manganese +Boron + Zinc + Copper",
+  "ingredients": [
+   "boron",
+   "copper",
+   "glucosamine",
+   "manganese",
+   "sodium chloride",
+   "zinc"
+  ],
+  "notice": "S.O.3427 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 6,
+  "quote": "142. Glucosamine Sulphate + Sodium chloride+ Manganese +Boron + Zinc + Copper S.O.3427 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Glucosamine sulphate + Chondroitin sulphate + Methylsulfonylmethane +Vitamin D3 + Vitamin E + Vitamin C + Selenium +Elemental Zinc +Elemental Manganese + Elemental Chromium + Elemental Copper +Elemental Boron",
+  "ingredients": [
+   "chondroitin",
+   "elemental boron",
+   "elemental chromium",
+   "elemental copper",
+   "elemental manganese",
+   "elemental zinc",
+   "glucosamine",
+   "methylsulfonylmethane",
+   "selenium",
+   "tocopherol",
+   "vitamin c",
+   "vitamin d3"
+  ],
+  "notice": "S.O.3428 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 6,
+  "quote": "143. Glucosamine sulphate + Chondroitin sulphate + Methylsulfonylmethane +Vitamin D3 + Vitamin E + Vitamin C + Selenium +Elemental Zinc +Elemental Manganese + Elemental Chromium + Elemental Copper +Elemental Boron S.O.3428 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Glucosamine Sulphate + Vitamin E acetate + Calcium Pantothenate + Vitamin D3",
+  "ingredients": [
+   "glucosamine",
+   "pantothenate",
+   "tocopherol",
+   "vitamin d3"
+  ],
+  "notice": "S.O.3429 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 6,
+  "quote": "145. Glucosamine Sulphate + Vitamin E acetate + Calcium Pantothenate + Vitamin D3 S.O.3429 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Cetyl Myristoleate + Glucosamine Sulphate Potassium chloride + Methyl sulfonyl methane",
+  "ingredients": [
+   "cetyl myristoleate",
+   "glucosamine sulphate potassium chloride",
+   "methyl sulfonyl methane"
+  ],
+  "notice": "S.O.3432 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 7,
+  "quote": "147. Cetyl Myristoleate + Glucosamine Sulphate Potassium chloride + Methyl sulfonyl methane S.O.3432 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Glucosamine Sulphate Potassium chloride + Calcium carbonate + Methyl sulfonyl methane +Vit D3",
+  "ingredients": [
+   "carbonate",
+   "glucosamine sulphate potassium chloride",
+   "methyl sulfonyl methane",
+   "vit d3"
+  ],
+  "notice": "S.O.3434 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 7,
+  "quote": "149. Glucosamine Sulphate Potassium chloride + Calcium carbonate + Methyl sulfonyl methane +Vit D3 S.O.3434 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Methocarbamol + Diclofenac Sodium Injection",
+  "ingredients": [
+   "diclofenac injection",
+   "methocarbamol"
+  ],
+  "notice": "S.O.3435 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 7,
+  "quote": "151. Methocarbamol + Diclofenac Sodium Injection S.O.3435 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Paracetamol + Pentazocin",
+  "ingredients": [
+   "paracetamol",
+   "pentazocin"
+  ],
+  "notice": "S.O.3436 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 7,
+  "quote": "152. Paracetamol + Pentazocin S.O.3436 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Sucralfate +Domperidone+ Simethicone",
+  "ingredients": [
+   "domperidone",
+   "simethicone",
+   "sucralfate"
+  ],
+  "notice": "S.O.3437 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 7,
+  "quote": "153. Sucralfate +Domperidone+ Simethicone S.O.3437 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Sulfaquinoxaline +Diaveridine HCl+ Vitamin K",
+  "ingredients": [
+   "diaveridine",
+   "sulfaquinoxaline",
+   "vitamin k"
+  ],
+  "notice": "S.O.3438 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 7,
+  "quote": "154. Sulfaquinoxaline +Diaveridine HCl+ Vitamin K S.O.3438 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Tramadol HCl +Dicyclomine HCl + Domperidone",
+  "ingredients": [
+   "dicyclomine",
+   "domperidone",
+   "tramadol"
+  ],
+  "notice": "S.O.3439 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 7,
+  "quote": "155. Tramadol HCl +Dicyclomine HCl + Domperidone S.O.3439 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Tramadol HCl +Paracetamol +Caffeine +Taurine",
+  "ingredients": [
+   "caffeine",
+   "paracetamol",
+   "taurine",
+   "tramadol"
+  ],
+  "notice": "S.O.3440 (E) dated 02.08.2024",
+  "kind": "combination",
+  "sha256": "dc4da65a878fa54e3570190fba8c8a4e803d12e6b1f7a09ebe37e75eec514375",
+  "page": 7,
+  "quote": "156. Tramadol HCl +Paracetamol +Caffeine +Taurine S.O.3440 (E) Dated 02.08.2024"
+ },
+ {
+  "name": "Amidopyrine.",
+  "ingredients": [
+   "amidopyrine"
+  ],
+  "notice": "GSR NO. 578(E) Dated 23.07.1983 2",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 1,
+  "quote": "1. Amidopyrine. GSR NO. 578(E) Dated 23.07.1983 2"
+ },
+ {
+  "name": "Fixed dose combinations of Atropine in Analgesics and Antipyretics.",
+  "ingredients": [],
+  "notice": "GSR NO. 578(E) Dated 23.07.1983 4",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 1,
+  "quote": "3. Fixed dose combinations of Atropine in Analgesics and Antipyretics. GSR NO. 578(E) Dated 23.07.1983 4"
+ },
+ {
+  "name": "Fixed dose combinations of Yohimbine and Strychnine with Testosterone and Vitamins.",
+  "ingredients": [],
+  "notice": "GSR NO. 578(E) Dated 23.07.1983 6",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 1,
+  "quote": "5. Fixed dose combinations of Yohimbine and Strychnine with Testosterone and Vitamins. GSR NO. 578(E) Dated 23.07.1983 6"
+ },
+ {
+  "name": "Fixed dose combinations of Sodium Bromide/chloral hydrate with other drugs.",
+  "ingredients": [],
+  "notice": "GSR NO.578(E) Dated 23.07.1983 8",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 1,
+  "quote": "7. Fixed dose combinations of Sodium Bromide/chloral hydrate with other drugs. GSR NO.578(E) Dated 23.07.1983 8"
+ },
+ {
+  "name": "Fixed dose combinations of antihistaminic with anti-diarrhoeals.",
+  "ingredients": [],
+  "notice": "GSR NO.578(E) Dated 23.07.1983 1",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 1,
+  "quote": "9. Fixed dose combinations of antihistaminic with anti-diarrhoeals. GSR NO.578(E) Dated 23.07.1983 1"
+ },
+ {
+  "name": "Fixed dose combinations of Vitamins with Analgesics.",
+  "ingredients": [],
+  "notice": "GSR NO. 578(E) Dated 23.07.1983 1",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 1,
+  "quote": "11. Fixed dose combinations of Vitamins with Analgesics. GSR NO. 578(E) Dated 23.07.1983 1"
+ },
+ {
+  "name": "Fixed dose combinations of Hydroxyquinoline group of drugs with any other drug except for preparations meant for external use. Substituted vide",
+  "ingredients": [],
+  "notice": "GSR NO. 793(E) Dated 13.12.1995 1",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 2,
+  "quote": "13. Fixed dose combinations of Hydroxyquinoline group of drugs with any other drug except for preparations meant for external use. Substituted vide GSR NO. 793(E) Dated 13.12.1995 1"
+ },
+ {
+  "name": "Fixed dose combinations of crude Ergot preparations except those containing Ergotamine, Caffeine, analgesics, antihistamines for the treatment of migraine, headache. Substituted vide",
+  "ingredients": [],
+  "notice": "GSR NO. 304 (E) Dated 07.06.1991 ",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 2,
+  "quote": "15. Fixed dose combinations of crude Ergot preparations except those containing Ergotamine, Caffeine, analgesics, antihistamines for the treatment of migraine, headache. Substituted vide GSR NO. 304 (E) Dated 07.06.1991 "
+ },
+ {
+  "name": "Fixed dose combinations of Vitamins with Anti TB drugs Except combination of Isoniazid with Pyridoxine Hydrochloride (Vitamin B6). Substituted vide",
+  "ingredients": [],
+  "notice": "GSRNO. 743 (E) Dated 10.08.1989 1",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 2,
+  "quote": "16. Fixed dose combinations of Vitamins with Anti TB drugs Except combination of Isoniazid with Pyridoxine Hydrochloride (Vitamin B6). Substituted vide GSRNO. 743 (E) Dated 10.08.1989 1"
+ },
+ {
+  "name": "Tetracycline Liquid Oral preparations.",
+  "ingredients": [
+   "tetracycline liquid oral preparations"
+  ],
+  "notice": "GSR NO. 578 (E) Dated 23.07.1983 1",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 2,
+  "quote": "18. Tetracycline Liquid Oral preparations. GSR NO. 578 (E) Dated 23.07.1983 1"
+ },
+ {
+  "name": "Practolol.",
+  "ingredients": [
+   "practolol"
+  ],
+  "notice": "GSR NO. 578 (E) Dated 23.07.1983 2",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 2,
+  "quote": "20. Practolol. GSR NO. 578 (E) Dated 23.07.1983 2"
+ },
+ {
+  "name": "Methaqualone.",
+  "ingredients": [
+   "methaqualone"
+  ],
+  "notice": "GSR NO. 49 (E) Dated 31.01.1984 2",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 2,
+  "quote": "22. Methaqualone. GSR NO. 49 (E) Dated 31.01.1984 2"
+ },
+ {
+  "name": "Demeclocycline Liquid Oral preparations.",
+  "ingredients": [
+   "demeclocycline liquid oral preparations"
+  ],
+  "notice": "GSR NO. 322 (E) Dated 03.05.1984 2",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 2,
+  "quote": "24. Demeclocycline Liquid Oral preparations. GSR NO. 322 (E) Dated 03.05.1984 2"
+ },
+ {
+  "name": "Fixed dose combination of Sedatives/hypnotics/anxiolytics with analgesics-antipyretics.",
+  "ingredients": [],
+  "notice": "GSR NO. 999(E)Dated26. 12.1990 ",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 3,
+  "quote": "27. Fixed dose combination of Sedatives/hypnotics/anxiolytics with analgesics-antipyretics. GSR NO. 999(E)Dated26. 12.1990 "
+ },
+ {
+  "name": "Fixed dose combination of Rifampicin, isoniazid and Pyrazinamide, except those which Provide daily adult dose given below: Substituted vide",
+  "ingredients": [],
+  "notice": "GSR NO.100(E) Dated 11.02.2003 ",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 3,
+  "quote": "28. Fixed dose combination of Rifampicin, isoniazid and Pyrazinamide, except those which Provide daily adult dose given below: Substituted vide GSR NO.100(E) Dated 11.02.2003 "
+ },
+ {
+  "name": "Fixed dose combination of Histamine H-2 receptor antagonists with antacids except for those combinations approved by Drugs Controller, India.",
+  "ingredients": [],
+  "notice": "GSR NO. 999 (E) Dated 26.12.1990 ",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 3,
+  "quote": "29. Fixed dose combination of Histamine H-2 receptor antagonists with antacids except for those combinations approved by Drugs Controller, India. GSR NO. 999 (E) Dated 26.12.1990 "
+ },
+ {
+  "name": "All Pharmaceutical preparations containing Chloroform exceeding 0.5%w/w or v/v whichever is appropriate.",
+  "ingredients": [
+   "all pharmaceutical preparations containing chloroform exceeding"
+  ],
+  "notice": "GSR NO. 69(E)Dated 11.02.1991 ",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 3,
+  "quote": "31. All Pharmaceutical preparations containing Chloroform exceeding 0.5%w/w or v/v whichever is appropriate. GSR NO. 69(E)Dated 11.02.1991 "
+ },
+ {
+  "name": "Fixed dose combination containing more than one antihistamine.",
+  "ingredients": [],
+  "notice": "GSR NO. 69(E)Dated 11.02.1991 3",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 3,
+  "quote": "33. Fixed dose combination containing more than one antihistamine. GSR NO. 69(E)Dated 11.02.1991 3"
+ },
+ {
+  "name": "Fixed dose combination of Salbutamol or any other bronchodilator with centrally acting anti-tussive and/or antihistamine. Substituted vide",
+  "ingredients": [],
+  "notice": "GSR NO. 290(E)Dated1 6.04.2008 ",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 3,
+  "quote": "35. Fixed dose combination of Salbutamol or any other bronchodilator with centrally acting anti-tussive and/or antihistamine. Substituted vide GSR NO. 290(E)Dated1 6.04.2008 "
+ },
+ {
+  "name": "Fixed dose combination of laxatives and/or anti-spasmodic drugs in enzyme preparations.",
+  "ingredients": [],
+  "notice": "GSR NO. 69(E)Dated 11.02.1991 3",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 3,
+  "quote": "36. Fixed dose combination of laxatives and/or anti-spasmodic drugs in enzyme preparations. GSR NO. 69(E)Dated 11.02.1991 3"
+ },
+ {
+  "name": "Fixed dose combination of centrally acting, antitussive with antihistamine, having high atropine like activity in expectorants.",
+  "ingredients": [],
+  "notice": "GSR NO. 395(E)Dated 19.05.1999 3",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 3,
+  "quote": "38. Fixed dose combination of centrally acting, antitussive with antihistamine, having high atropine like activity in expectorants. GSR NO. 395(E)Dated 19.05.1999 3"
+ },
+ {
+  "name": "Liquid oral tonic preparations containing glycerophosphates and/or other phosphates and/or central nervous system stimulant and such preparations containing alcohol more than 20% proof.",
+  "ingredients": [
+   "liquid oral tonic preparations containing glycerophosphates and/or other phosphates and/or central nervous system stimulant",
+   "such preparations containing alcohol more than 20% proof"
+  ],
+  "notice": "GSR NO. 395(E)Dated 19.05.1999 4",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 4,
+  "quote": "40. Liquid oral tonic preparations containing glycerophosphates and/or other phosphates and/or central nervous system stimulant and such preparations containing alcohol more than 20% proof. GSR NO. 395(E)Dated 19.05.1999 4"
+ },
+ {
+  "name": "Chloral Hydrate as a drug.",
+  "ingredients": [
+   "chloral hydrate as a drug"
+  ],
+  "notice": "GSR NO. 304(E)Dated 07.06.1991 4",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 4,
+  "quote": "42. Chloral Hydrate as a drug. GSR NO. 304(E)Dated 07.06.1991 4"
+ },
+ {
+  "name": "Dover's Powder Tablets I.P.",
+  "ingredients": [
+   "dover's powder tablets i.p"
+  ],
+  "notice": "GSR NO. 612(E)Dated0 9.08.1994 ",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 4,
+  "quote": "44. Dover's Powder Tablets I.P. GSR NO. 612(E)Dated0 9.08.1994 "
+ },
+ {
+  "name": "Antidiarrhoeal formulations containing Kaolin or Pectin or Attapulgite or Activated Charcoal.",
+  "ingredients": [
+   "antidiarrhoeal formulations containing kaolin or pectin or attapulgite or activated charcoal"
+  ],
+  "notice": "GSR NO. 731(E)Dated3 0.09.1994 ",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 4,
+  "quote": "45. Antidiarrhoeal formulations containing Kaolin or Pectin or Attapulgite or Activated Charcoal. GSR NO. 731(E)Dated3 0.09.1994 "
+ },
+ {
+  "name": "Antidiarrhoeal formulations containing Phthalyl Sulphathiazole or Sulphaguanidine or Succinyl Sulphathiazole.",
+  "ingredients": [
+   "antidiarrhoeal formulations containing phthalyl sulphathiazole or sulphaguanidine or succinyl sulphathiazole"
+  ],
+  "notice": "GSR NO. 731(E)Dated3 0.09.1994 ",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 4,
+  "quote": "46. Antidiarrhoeal formulations containing Phthalyl Sulphathiazole or Sulphaguanidine or Succinyl Sulphathiazole. GSR NO. 731(E)Dated3 0.09.1994 "
+ },
+ {
+  "name": "Antidiarrhoeal formulations containing Neomycin or Streptomycin or Dihydrostreptomycin including their respective salts or esters.",
+  "ingredients": [
+   "antidiarrhoeal formulations containing neomycin or streptomycin or dihydrostreptomycin including their respective salts or esters"
+  ],
+  "notice": "GSR NO. 731(E)Dated3 0.09.1994 ",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 4,
+  "quote": "47. Antidiarrhoeal formulations containing Neomycin or Streptomycin or Dihydrostreptomycin including their respective salts or esters. GSR NO. 731(E)Dated3 0.09.1994 "
+ },
+ {
+  "name": "Liquid Oral antidiarrhoeals or any other dosage form for pediatric use containing halogenated hydroxyquinolines.",
+  "ingredients": [],
+  "notice": "GSR NO. 731(E)Dated3 0.09.1994 ",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 4,
+  "quote": "49. Liquid Oral antidiarrhoeals or any other dosage form for pediatric use containing halogenated hydroxyquinolines. GSR NO. 731(E)Dated3 0.09.1994 "
+ },
+ {
+  "name": "Fixed dose combination of antidiarrhoeals with electrolytes.",
+  "ingredients": [],
+  "notice": "GSR NO. 731(E)Dated 30.09.1994 5",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 4,
+  "quote": "50. Fixed dose combination of antidiarrhoeals with electrolytes. GSR NO. 731(E)Dated 30.09.1994 5"
+ },
+ {
+  "name": "Fixed dose combination of Oxyphenbutazone or Phenyl butazone with any other drug.",
+  "ingredients": [],
+  "notice": "GSR NO. 633(E)Dated1 3.09.1995 ",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 5,
+  "quote": "52. Fixed dose combination of Oxyphenbutazone or Phenyl butazone with any other drug. GSR NO. 633(E)Dated1 3.09.1995 "
+ },
+ {
+  "name": "Fixed dose combination of Analgin with any other drug.",
+  "ingredients": [],
+  "notice": "GSR NO. 405 (E) Dated 03.06.1996 5",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 5,
+  "quote": "53. Fixed dose combination of Analgin with any other drug. GSR NO. 405 (E) Dated 03.06.1996 5"
+ },
+ {
+  "name": "Mepacrine Hydrochloride (Quinacrine and its salts) in any dosage form for use for female sterilization or contraception.",
+  "ingredients": [
+   "its salts) in any dosage form for use for female sterilization or contraception",
+   "mepacrine (quinacrine"
+  ],
+  "notice": "GSR NO. 499 (E) Dated 14.08.1998 5",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 5,
+  "quote": "56. Mepacrine Hydrochloride (Quinacrine and its salts) in any dosage form for use for female sterilization or contraception. GSR NO. 499 (E) Dated 14.08.1998 5"
+ },
+ {
+  "name": "Dexfenfluramine.",
+  "ingredients": [
+   "dexfenfluramine"
+  ],
+  "notice": "GSR NO. 499 (E) Dated 14.08.1998 5",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 5,
+  "quote": "58. Dexfenfluramine. GSR NO. 499 (E) Dated 14.08.1998 5"
+ },
+ {
+  "name": "Cosmetics Licensed as toothpaste/tooth powder containing tobacco.",
+  "ingredients": [
+   "cosmetics licensed as toothpaste/tooth powder containing tobacco"
+  ],
+  "notice": "GSR NO. 444 (E) Dated 30.04.1992 6",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 5,
+  "quote": "60. Cosmetics Licensed as toothpaste/tooth powder containing tobacco. GSR NO. 444 (E) Dated 30.04.1992 6"
+ },
+ {
+  "name": "Fixed dose combination of Vitamin B1 Vitamin B6 and Vitamin B12 for human use",
+  "ingredients": [],
+  "notice": "GSR NO. 702 (E) Dated 14.10.1999 6",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 5,
+  "quote": "62. Fixed dose combination of Vitamin B1 Vitamin B6 and Vitamin B12 for human use GSR NO. 702 (E) Dated 14.10.1999 6"
+ },
+ {
+  "name": "Fixed dose combination of Nitrofurantoin and trimethoprim.",
+  "ingredients": [],
+  "notice": "GSR NO. 170 (E) Dated 12.03.2001",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 5,
+  "quote": "65. Fixed dose combination of Nitrofurantoin and trimethoprim. GSR NO. 170 (E) Dated 12.03.2001"
+ },
+ {
+  "name": "Fixed dose combination of Phenobarbitone with any anti- asthmatic drugs.",
+  "ingredients": [],
+  "notice": "GSR NO. 170(E)Dated 12.03.2001 6",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 6,
+  "quote": "66. Fixed dose combination of Phenobarbitone with any anti- asthmatic drugs. GSR NO. 170(E)Dated 12.03.2001 6"
+ },
+ {
+  "name": "Fixed dose combination of Phenobarbitone with Ergotamine and/or Belladona",
+  "ingredients": [],
+  "notice": "GSR NO. 170(E)Dated 12.03.2001 6",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 6,
+  "quote": "68. Fixed dose combination of Phenobarbitone with Ergotamine and/or Belladona GSR NO. 170(E)Dated 12.03.2001 6"
+ },
+ {
+  "name": "Fixed dose combination of Nalidixic Acid with any anti-amoebic including Metronidazole.",
+  "ingredients": [],
+  "notice": "GSR NO. 170(E)Dated 12.03.2001 7",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 6,
+  "quote": "70. Fixed dose combination of Nalidixic Acid with any anti-amoebic including Metronidazole. GSR NO. 170(E)Dated 12.03.2001 7"
+ },
+ {
+  "name": "Fixed dose combination of Cyproheptadine with Lysine or Peptone.",
+  "ingredients": [],
+  "notice": "GSR NO. 170(E)Dated 12.03.2001 7",
+  "kind": "class",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 6,
+  "quote": "72. Fixed dose combination of Cyproheptadine with Lysine or Peptone. GSR NO. 170(E)Dated 12.03.2001 7"
+ },
+ {
+  "name": "Terfinadine",
+  "ingredients": [
+   "terfinadine"
+  ],
+  "notice": "GSR NO. 191(E)Dated 05.03.2003 7",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 6,
+  "quote": "74. Terfinadine GSR NO. 191(E)Dated 05.03.2003 7"
+ },
+ {
+  "name": "Rofecoxib and its formulations",
+  "ingredients": [
+   "its formulations",
+   "rofecoxib"
+  ],
+  "notice": "GSR NO. 810(E)Dated 13.12.2004 7",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 6,
+  "quote": "76. Rofecoxib and its formulations GSR NO. 810(E)Dated 13.12.2004 7"
+ },
+ {
+  "name": "Diclofenac and its formulations (for animal use)",
+  "ingredients": [
+   "diclofenac",
+   "its formulations"
+  ],
+  "notice": "GSR NO. 499(E)Dated 04.07.2008 7",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 6,
+  "quote": "78. Diclofenac and its formulations (for animal use) GSR NO. 499(E)Dated 04.07.2008 7"
+ },
+ {
+  "name": "Rosiglitazone",
+  "ingredients": [
+   "rosiglitazone"
+  ],
+  "notice": "GSR NO. 910 (E) Dated 12.11.2010 8",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 6,
+  "quote": "80. Rosiglitazone GSR NO. 910 (E) Dated 12.11.2010 8"
+ },
+ {
+  "name": "Cisapride and its formulations for human use.",
+  "ingredients": [
+   "cisapride",
+   "its formulations for human use"
+  ],
+  "notice": "GSR NO. 82 (E) Dated 10.02.2011 8",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 6,
+  "quote": "82. Cisapride and its formulations for human use. GSR NO. 82 (E) Dated 10.02.2011 8"
+ },
+ {
+  "name": "Sibutramine and its formulations for human use.",
+  "ingredients": [
+   "its formulations for human use",
+   "sibutramine"
+  ],
+  "notice": "GSR NO. 82(E) Dated 10.02.2011 8",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 7,
+  "quote": "85. Sibutramine and its formulations for human use. GSR NO. 82(E) Dated 10.02.2011 8"
+ },
+ {
+  "name": "\"Gatifloxacin formulation for systemic use in human by any route including oral and injectable\".",
+  "ingredients": [
+   "\"gatifloxacin formulation for systemic use in human by any route including oral",
+   "injectable\""
+  ],
+  "notice": "GSR NO. 218(E) Dated 16.03.2011 8",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 7,
+  "quote": "87. \"Gatifloxacin formulation for systemic use in human by any route including oral and injectable\". GSR NO. 218(E) Dated 16.03.2011 8"
+ },
+ {
+  "name": "Letrozole for induction of ovulation in anovulatory infertility.",
+  "ingredients": [
+   "letrozole for induction of ovulation in anovulatory infertility"
+  ],
+  "notice": "GSR NO. 752(E) Dated 12.10.2011 9",
+  "kind": "single",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 7,
+  "quote": "89. Letrozole for induction of ovulation in anovulatory infertility. GSR NO. 752(E) Dated 12.10.2011 9"
+ },
+ {
+  "name": "Hydrochlorothiazide + Ramipril +Losartan Potassium S.O.259 (E) 11.01.2019 Substituted vide",
+  "ingredients": [
+   "hydrochlorothiazide",
+   "losartan s.o.259 11.01.2019 substituted vide",
+   "ramipril"
+  ],
+  "notice": "GSR NO. 255(E) Dated 07.04.2021 5",
+  "kind": "combination",
+  "sha256": "1d86a2dc96025d62b5e657be834d04bcf8342923e82d356bb6d8c4d86d2f0438",
+  "page": 32,
+  "quote": "517. Hydrochlorothiazide + Ramipril +Losartan Potassium S.O.259 (E) 11.01.2019 Substituted vide GSR NO. 255(E) Dated 07.04.2021 5"
+ }
+]

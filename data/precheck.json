@@ -1,0 +1,242 @@
+{
+ "f94c52ee8ee": {
+  "verdict": "true",
+  "reason": "Table 4.4 on the page gives benzathine penicillin bands of \"<27 kg\" and \"> 27 kg\" only, so as extracted, a weight of exactly 27 kg falls in neither band.",
+  "model": "sonnet"
+ },
+ "f6e5b32bb42": {
+  "verdict": "true",
+  "reason": "Table 4.4 on the page gives the oseltamivir pediatric bands as \"<15 kg\", \"16-34 kg\", \"35-44 kg\" and \"45 kg and more\". As extracted, exactly 15 kg falls in none of them, since \"<15\" excludes it and the next band starts at 16.",
+  "model": "sonnet"
+ },
+ "fa9eee61d84": {
+  "verdict": "true",
+  "reason": "The oseltamivir paediatric bands on the page are <15 kg, 16-34 kg, 35-44 kg and 45 kg and more, so 34.5 kg falls between 34 and 35 and is in no band, and no whole-kilogram weight lies in that particular gap.",
+  "model": "sonnet"
+ },
+ "f1142bbe088": {
+  "verdict": "true",
+  "reason": "Table 4.4 on page 47 gives benzathine penicillin bands only as \"<27 kg\" (6,00,000 units) and \"> 27 kg\" (1.2 million units), both strict inequalities, so exactly 27 kg falls in neither band as extracted.",
+  "model": "sonnet"
+ },
+ "fb1ad256ec3": {
+  "verdict": "true",
+  "reason": "The oseltamivir entry in Table 4.4 lists the bands \"<15 kg\", \"16-34 kg\", \"35 -44 kg\" and \"45 kg and more\", so a weight of exactly 15 kg falls in none of them as written.",
+  "model": "sonnet"
+ },
+ "f8cdaaa3dc5": {
+  "verdict": "true",
+  "reason": "The oseltamivir paediatric bands on the page read \"16-34 kg\" then \"35 -44 kg\", so a weight of 34.5 kg falls in neither, and no whole-kilogram weight lies between 34 and 35.",
+  "model": "sonnet"
+ },
+ "fca92d1f743": {
+  "verdict": "false",
+  "reason": "Both pages give the same quantities, including Cloxacillin 200 mg/kg divided 6 hourly and Amoxicillin-Clavulanic acid 30 mg/kg/dose 8 hourly. The apparent difference is only extraction order: on the single PDF, the \"Repeat bolus\" box text falls between \"30\" and \"mg/kg/dose 8hrly\".",
+  "model": "sonnet"
+ },
+ "f678a51bcaf": {
+  "verdict": "false",
+  "reason": "Both pages give the same quantities (Vitamin A: >12 months 2 lac IU, 6-12 months 1 lac IU, <6 months 0.5 lac IU, plus identical other doses). The only difference is extraction order: on p13, \"6-12\" is split from \"months: 1 lac iu\" by interleaved text from neighbouring columns.",
+  "model": "sonnet"
+ },
+ "f1aabbbb0a7": {
+  "verdict": "false",
+  "reason": "Both pages give the same Vitamin A quantities (>12 months 2 lac IU, 6-12 months 1 lac IU, <6 months 0.5 lac IU). The apparent difference is only text order: in the Volume I extraction, \"6-12\" is separated from \"months: 1 lac iu\" by text from neighbouring columns.",
+  "model": "sonnet"
+ },
+ "f26a79694a4": {
+  "verdict": "false",
+  "reason": "Both pages give the same doses and durations, including at least 2 weeks for diagnosis and 6 to 9 months of treatment before tapering. The cited quotes differ only in extracted text order, and the visible wording differences (such as the reference list and \"like Hypothyroidism\") are not quantities.",
+  "model": "sonnet"
+ },
+ "f06ef693c16": {
+  "verdict": "false",
+  "reason": "Both pages give the same doses, durations and thresholds, including at least 2 weeks for diagnosis and continuing SSRI for 6 to 9 months before tapering. The cited quotes differ only in extraction order; the other differences seen (an added yoga/meditation line in Volume I and a shorter reference list there) are not differing quantities.",
+  "model": "sonnet"
+ },
+ "f198c625378": {
+  "verdict": "true",
+  "reason": "The Dermatology (All) page 10 lists \"Minocycine 200 mg BD\" among the oral MRSA antibiotics, while the single Bacterial Skin Infections PDF says \"Minocycline 100 mg BD\". The 100 mg line is displaced in the extracted text but sits with Linezolid 600 mg BD from the same list, so this is a real quantity difference, although the cited quotes do not show the 100 mg figure.",
+  "model": "sonnet"
+ },
+ "f0a26eed75f": {
+  "verdict": "true",
+  "reason": "The Volume III page (p11) lists \"Minocycine 200 mg BD\" among the oral antibiotics for MRSA, while the single PDF lists \"Minocycline 100 mg BD\". The single PDF's entry is displaced in the extracted text, but it is the only minocycline dose on that page, so the difference is not just text order.",
+  "model": "sonnet"
+ },
+ "fadf731dff5": {
+  "verdict": "false",
+  "reason": "Both pages give the same folic acid quantities (2.5 mg daily under 1 year, then 5 mg daily) and the same penicillin doses. The only difference in the quoted line is that the \">\" before \"1 year of age, 5 mg\" is missing from the extracted text of the p8 version, which is not a different quantity.",
+  "model": "sonnet"
+ },
+ "fe6ce4a64d2": {
+  "verdict": "false",
+  "reason": "Both pages give the same folic acid doses: 2.5 mg daily under 1 year of age and 5 mg daily for the older group. The only difference in the extracted text is that Volume III p42 lacks the \">\" before \"1 year of age\", which does not show a different quantity, though the text alone cannot tell whether the sign is missing in print or was lost in extraction.",
+  "model": "sonnet"
+ },
+ "f687316a927": {
+  "verdict": "false",
+  "reason": "Both pages give the same drugs, numbers and dosing intervals; the only difference in the cited lines is that \"μg\" is extracted as \"׊g\" in one copy, which looks like a font-encoding artifact (the same copy also shows \"Eɴtremely\" for \"Extremely\").",
+  "model": "sonnet"
+ },
+ "f38d29bd277": {
+  "verdict": "false",
+  "reason": "Both pages give the same drugs, numbers and dosing intervals. The only difference in the cited lines is that the micro sign (μ) in the single PDF was extracted as an odd character (׊) in Volume IV, which looks like a font encoding artefact rather than a different quantity.",
+  "model": "sonnet"
+ },
+ "fd9b110b82e": {
+  "verdict": "true",
+  "reason": "The varicella treatment section gives only \"Adults/children >40kg\" and \"Children <40kg\" for oral acyclovir, so as written a weight of exactly 40 kg falls in neither band.",
+  "model": "sonnet"
+ },
+ "f0ba846d26f": {
+  "verdict": "true",
+  "reason": "Table 12.2 on the page lists the bands \"25 - 34\" and then \"35 - 49\", so a weight of 34.5 kg is in neither as written, while every whole-kilogram weight at that boundary is covered. The page gives no rounding rule.",
+  "model": "sonnet"
+ },
+ "fbc8423ed22": {
+  "verdict": "true",
+  "reason": "Table 12.2 lists the bands as 25-34, 35-49, 50-64, 65-75 and >75 kg, so as printed 49.5 kg falls in no band, while every whole-kilogram weight between 35 and 64 is covered. The page text shown gives no rounding rule.",
+  "model": "sonnet"
+ },
+ "f2e4a38546b": {
+  "verdict": "true",
+  "reason": "Table 12.2 lists the adult bands as 25-34, 35-49, 50-64, 65-75 and >75 kg, so 64.5 kg falls in none of them as written, and no whole-kilogram weight lies between 64 and 65. The page gives no rounding rule for such weights.",
+  "model": "sonnet"
+ },
+ "ff8a79fab95": {
+  "verdict": "true",
+  "reason": "Table 12.2 lists the bands \"25 - 34\" and then \"35 - 49\", so as printed 34.5 kg falls in neither. No whole-kilogram weight lies in that gap, and the page gives no rounding rule.",
+  "model": "sonnet"
+ },
+ "f465ca8ee27": {
+  "verdict": "true",
+  "reason": "Table 12.2 lists the adult bands as 25-34, 35-49, 50-64, 65-75 and >75 kg, so 49.5 kg falls between two bands as printed, while every whole-kilogram weight in that range is covered. The page gives no rounding rule.",
+  "model": "sonnet"
+ },
+ "f73283d2d62": {
+  "verdict": "true",
+  "reason": "Table 12.2 lists the adult bands as 25-34, 35-49, 50-64, 65-75 and >75 kg, so 64.5 kg falls between two bands as printed, while every whole-kilogram weight in that range is covered. The page shows no rounding rule for fractional weights.",
+  "model": "sonnet"
+ },
+ "fe43c691d01": {
+  "verdict": "true",
+  "reason": "The page's PAS 80% w/v footnote gives bands of 16-29 Kg, 30-45 Kg, 46-70 Kg and >70 Kg, so 29.5 kg falls in none of them as written. As the finding says, this only matters for weights not rounded to whole kilograms.",
+  "model": "sonnet"
+ },
+ "f2ff8ffd200": {
+  "verdict": "true",
+  "reason": "The footnote on page 86 gives PAS 80% w/v bands of 16-29, 30-45, 46-70 and >70 Kg, so as printed 45.5 kg falls in none of them, and only non-whole weights fall between 45 and 46. This rests on the footnote's bands, as the main table's own column headings are not in the extracted text.",
+  "model": "sonnet"
+ },
+ "f644398b715": {
+  "verdict": "true",
+  "reason": "Table 4.4 on p47 gives benzathine penicillin bands only as \"<27 kg\" and \"> 27 kg\", so as written exactly 27 kg falls in neither. This relies on the extracted symbols; an underlined ≤ or ≥ lost in PDF extraction could not be detected from the text.",
+  "model": "sonnet"
+ },
+ "f5bb8ce1f62": {
+  "verdict": "true",
+  "reason": "The oseltamivir paediatric bands on the page read \"<15 kg\", \"16-34 kg\", \"35-44 kg\" and \"45 kg and more\". As written, \"<15 kg\" excludes 15 kg and the next band starts at 16 kg, so 15 kg falls in no band.",
+  "model": "sonnet"
+ },
+ "f09a7b14f27": {
+  "verdict": "true",
+  "reason": "The oseltamivir paediatric bands on the page read \"16-34 kg\" and then \"35 -44 kg\", so 34.5 kg falls in neither, and no whole-kilogram weight lies between 34 and 35. Separately, the same bands (\"<15 kg\", then \"16-34 kg\") also leave out exactly 15 kg, which this finding does not mention.",
+  "model": "sonnet"
+ },
+ "fc56a4edcbb": {
+  "verdict": "true",
+  "reason": "The oseltamivir entry on p47 lists \"35 -44 kg\" and then \"45 kg and more\", so 44.5 kg falls in neither band, and no whole-kilogram weight lies between 44 and 45.",
+  "model": "sonnet"
+ },
+ "faff0691d6d": {
+  "verdict": "true",
+  "reason": "The page gives the pyridoxine weight bands as \"16-29kg\" (50mg) and \">30 kg\" (100mg), so exactly 30 kg falls in neither band as written. Nothing else on the page assigns a dose to 30 kg.",
+  "model": "sonnet"
+ },
+ "f0493c1c3ef": {
+  "verdict": "false",
+  "reason": "The \"< 10 kg: 3.2 mg/kg/dose\" band is for IV busulfan, while \"< 12 kg: 480 mg/m2\" is the total dose for the alternative oral busulfan tablets (16 divided doses). These are separate regimens joined by \"Or\", so the overlapping weight bands do not give conflicting doses for the same route.",
+  "model": "sonnet"
+ },
+ "f5cfa60fcad": {
+  "verdict": "true",
+  "reason": "The page gives Melphalan bands only as \"> 12 Kg\" and \"< 12 kg\" (the oral Busulfan bands are the same), so a weight of exactly 12 kg falls in neither.",
+  "model": "sonnet"
+ },
+ "f7936f6d52c": {
+  "verdict": "true",
+  "reason": "The page gives artesunate as 3mg/kg for a child \"<20 kg\" and 2.4mg/kg for a child \"> 20kg\", so as written neither band includes exactly 20 kg. The extracted text shows no other band or note on this page that covers it.",
+  "model": "sonnet"
+ },
+ "f632cd6a9f3": {
+  "verdict": "true",
+  "reason": "The diazepam table on the page pairs \"5 - 7 kg\" (2 up to 6 months) with 0.5 ml and \"7 - <10 kg\" (6 up to 12 months) with 1.0 ml, so as written both weight bands include 7 kg. The age ranges beside them do not overlap, but the weight ranges do.",
+  "model": "sonnet"
+ },
+ "f5c402ad61b": {
+  "verdict": "false",
+  "reason": "The same cefixime table has a middle row, \"12 months up to 3 years (10- <14 kg)\" (extracted as \"<1 4kg\"), which includes 10 kg. The finding skipped that row when comparing the first and third bands.",
+  "model": "sonnet"
+ },
+ "fdc3406cd38": {
+  "verdict": "true",
+  "reason": "The ACT-AL table on the page gives weight bands of 5-14 kg and 15-24 kg, and no other band shown covers 14.5 kg. Each row also gives an age range, and those ranges are continuous at 3 years, so the gap is only in the weight bands.",
+  "model": "sonnet"
+ },
+ "fd245cef1fe": {
+  "verdict": "true",
+  "reason": "Table 4 on the page lists the bands 5-14 kg, 15-24 kg, 25-34 kg and >34 kg, so as written 14.5 kg falls in none of them. No whole-kilogram weight lies between 14 and 15 kg, as the finding says.",
+  "model": "sonnet"
+ },
+ "fba026a9bfe": {
+  "verdict": "true",
+  "reason": "Table 4 on the cited page lists the bands 5-14 kg, 15-24 kg, 25-34 kg and >34 kg, so 24.5 kg falls in none of them as written. No whole-kilogram weight lies between 24 and 25 kg.",
+  "model": "sonnet"
+ },
+ "f1e086f4c66": {
+  "verdict": "true",
+  "reason": "The page's primary prophylaxis table gives Phenoxymethyl penicillin as \"<=27kg 250mg/dose\" and then \"<27kg 500mg/dose\", so the two bands overlap with different doses. The neighbouring Benzathine penicillin row uses \"<=27kg\" and \">27kg\", and nothing suggests the second band was read from another drug or table.",
+  "model": "sonnet"
+ },
+ "fcac00a14ad": {
+  "verdict": "false",
+  "reason": "The page does support the first half: it lists Trihexyphenidyl 2mg with risperidone for starting treatment at PHC level. No facility-wise essential drug list page was provided, so the claim that the list lacks it at that level is unsupported by the cited pages, though not disproven.",
+  "model": "sonnet"
+ },
+ "f2ea0289574": {
+  "verdict": "false",
+  "reason": "The page does give trihexyphenidyl at PHC level (2 mg in the morning, range 2-6 mg/day), but no facility-wise essential drug list page was provided, so the claim that the list omits it at that level is unsupported. This does not show that the list actually includes it.",
+  "model": "sonnet"
+ },
+ "f925584060f": {
+  "verdict": "false",
+  "reason": "The cited page does list IV 25% dextrose under 'At primary care level', but no page from a facility-wise essential drug list was provided, so the claim that the list omits dextrose at that level is unsupported. This does not show the claim is wrong, only that it cannot be confirmed from the cited page.",
+  "model": "sonnet"
+ },
+ "f608d60f292": {
+  "verdict": "unclear",
+  "reason": "The cited page does give DEC 100 mg at PHC/CHC level (chronic epididymo-orchitis and filarial elephantiasis), but no page from the facility-wise essential drug list was provided, so the claim that the list lacks DEC at PHC level cannot be checked.",
+  "model": "sonnet"
+ },
+ "f63417f99aa": {
+  "verdict": "false",
+  "reason": "The same amoxicillin table has a row \"4 months upto 12 months (6 - <10 kg)\", which includes 6 kg. The finding skipped this row, which sits between the two quoted bands.",
+  "model": "sonnet"
+ },
+ "fb42070e29c": {
+  "verdict": "false",
+  "reason": "The same amoxicillin table has a band \"12 months upto 3 years (10 - <14 kg)\" (7.5 ml), which lies between the two quoted rows and includes 10 kg. The apparent gap comes from skipping that row.",
+  "model": "sonnet"
+ },
+ "f16949a40f5": {
+  "verdict": "false",
+  "reason": "The same cefixime table has a middle band, \"12 months up to 3 years (10- <14 kg)\" (extracted as \"10- <1 4kg\"), which includes 10 kg. The finding skipped this row.",
+  "model": "sonnet"
+ },
+ "f83b95b239b": {
+  "verdict": "true",
+  "reason": "The Penicillin V row under primary prophylaxis reads \"<=27kg 250mg/dose\" and then \"<27kg 500mg/dose\", so the two bands overlap for all weights below 27 kg with different doses. The \">27kg\" bands elsewhere on the page extracted correctly, so this does not look like a text-order or extraction artefact.",
+  "model": "sonnet"
+ }
+}

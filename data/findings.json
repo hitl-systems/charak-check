@@ -1,0 +1,1417 @@
+[
+ {
+  "kind": "band_gap_between_whole_kg",
+  "table": "3513048daa40_p188_ethambutol+isoniazid+pyrazinamide+rifampicin_first line therapy ip 4fdc_tablet",
+  "w": 34500,
+  "bands": [
+   {
+    "lo": 25000,
+    "loClosed": true,
+    "hi": 34000,
+    "hiClosed": true
+   },
+   {
+    "lo": 35000,
+    "loClosed": true,
+    "hi": 49000,
+    "hiClosed": true
+   },
+   {
+    "lo": 50000,
+    "loClosed": true,
+    "hi": 64000,
+    "hiClosed": true
+   },
+   {
+    "lo": 65000,
+    "loClosed": true,
+    "hi": 75000,
+    "hiClosed": true
+   },
+   {
+    "lo": 75000,
+    "loClosed": false,
+    "hi": null,
+    "hiClosed": false
+   }
+  ],
+  "i": 0,
+  "j": 1,
+  "drug": "ethambutol + isoniazid + pyrazinamide + rifampicin",
+  "text": "A weight of 34.5 kg is in no band of this table: it falls between \"25 - 34\" and \"35 - 49\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
+  "cites": [
+   {
+    "record": "r2f810868f6",
+    "sha256": "3513048daa406b28c28dd67a45d964dac0cd5aebecc77f6d0a4a12e158e687a3",
+    "page": 188,
+    "quote": "25 - 34 2 2"
+   },
+   {
+    "record": "r0f591f5160",
+    "sha256": "3513048daa406b28c28dd67a45d964dac0cd5aebecc77f6d0a4a12e158e687a3",
+    "page": 188,
+    "quote": "35 - 49 3 3"
+   }
+  ],
+  "id": "f0ba846d26f"
+ },
+ {
+  "kind": "band_gap_between_whole_kg",
+  "table": "3513048daa40_p188_ethambutol+isoniazid+pyrazinamide+rifampicin_first line therapy ip 4fdc_tablet",
+  "w": 49500,
+  "bands": [
+   {
+    "lo": 25000,
+    "loClosed": true,
+    "hi": 34000,
+    "hiClosed": true
+   },
+   {
+    "lo": 35000,
+    "loClosed": true,
+    "hi": 49000,
+    "hiClosed": true
+   },
+   {
+    "lo": 50000,
+    "loClosed": true,
+    "hi": 64000,
+    "hiClosed": true
+   },
+   {
+    "lo": 65000,
+    "loClosed": true,
+    "hi": 75000,
+    "hiClosed": true
+   },
+   {
+    "lo": 75000,
+    "loClosed": false,
+    "hi": null,
+    "hiClosed": false
+   }
+  ],
+  "i": 1,
+  "j": 2,
+  "drug": "ethambutol + isoniazid + pyrazinamide + rifampicin",
+  "text": "A weight of 49.5 kg is in no band of this table: it falls between \"35 - 49\" and \"50 - 64\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
+  "cites": [
+   {
+    "record": "r0f591f5160",
+    "sha256": "3513048daa406b28c28dd67a45d964dac0cd5aebecc77f6d0a4a12e158e687a3",
+    "page": 188,
+    "quote": "35 - 49 3 3"
+   },
+   {
+    "record": "re12d7c9a47",
+    "sha256": "3513048daa406b28c28dd67a45d964dac0cd5aebecc77f6d0a4a12e158e687a3",
+    "page": 188,
+    "quote": "50 - 64 4 4"
+   }
+  ],
+  "id": "fbc8423ed22"
+ },
+ {
+  "kind": "band_gap_between_whole_kg",
+  "table": "3513048daa40_p188_ethambutol+isoniazid+pyrazinamide+rifampicin_first line therapy ip 4fdc_tablet",
+  "w": 64500,
+  "bands": [
+   {
+    "lo": 25000,
+    "loClosed": true,
+    "hi": 34000,
+    "hiClosed": true
+   },
+   {
+    "lo": 35000,
+    "loClosed": true,
+    "hi": 49000,
+    "hiClosed": true
+   },
+   {
+    "lo": 50000,
+    "loClosed": true,
+    "hi": 64000,
+    "hiClosed": true
+   },
+   {
+    "lo": 65000,
+    "loClosed": true,
+    "hi": 75000,
+    "hiClosed": true
+   },
+   {
+    "lo": 75000,
+    "loClosed": false,
+    "hi": null,
+    "hiClosed": false
+   }
+  ],
+  "i": 2,
+  "j": 3,
+  "drug": "ethambutol + isoniazid + pyrazinamide + rifampicin",
+  "text": "A weight of 64.5 kg is in no band of this table: it falls between \"50 - 64\" and \"65 - 75\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
+  "cites": [
+   {
+    "record": "re12d7c9a47",
+    "sha256": "3513048daa406b28c28dd67a45d964dac0cd5aebecc77f6d0a4a12e158e687a3",
+    "page": 188,
+    "quote": "50 - 64 4 4"
+   },
+   {
+    "record": "r8ee42a4299",
+    "sha256": "3513048daa406b28c28dd67a45d964dac0cd5aebecc77f6d0a4a12e158e687a3",
+    "page": 188,
+    "quote": "65 - 75 5 5"
+   }
+  ],
+  "id": "f2e4a38546b"
+ },
+ {
+  "kind": "band_gap_between_whole_kg",
+  "table": "3513048daa40_p188_ethambutol+isoniazid+rifampicin_first line therapy cp 3fdc_tablet",
+  "w": 34500,
+  "bands": [
+   {
+    "lo": 25000,
+    "loClosed": true,
+    "hi": 34000,
+    "hiClosed": true
+   },
+   {
+    "lo": 35000,
+    "loClosed": true,
+    "hi": 49000,
+    "hiClosed": true
+   },
+   {
+    "lo": 50000,
+    "loClosed": true,
+    "hi": 64000,
+    "hiClosed": true
+   },
+   {
+    "lo": 65000,
+    "loClosed": true,
+    "hi": 75000,
+    "hiClosed": true
+   },
+   {
+    "lo": 75000,
+    "loClosed": false,
+    "hi": null,
+    "hiClosed": false
+   }
+  ],
+  "i": 0,
+  "j": 1,
+  "drug": "ethambutol + isoniazid + rifampicin",
+  "text": "A weight of 34.5 kg is in no band of this table: it falls between \"25 - 34\" and \"35 - 49\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
+  "cites": [
+   {
+    "record": "re68ce3fe23",
+    "sha256": "3513048daa406b28c28dd67a45d964dac0cd5aebecc77f6d0a4a12e158e687a3",
+    "page": 188,
+    "quote": "25 - 34 2 2"
+   },
+   {
+    "record": "rf8ba5adce8",
+    "sha256": "3513048daa406b28c28dd67a45d964dac0cd5aebecc77f6d0a4a12e158e687a3",
+    "page": 188,
+    "quote": "35 - 49 3 3"
+   }
+  ],
+  "id": "ff8a79fab95"
+ },
+ {
+  "kind": "band_gap_between_whole_kg",
+  "table": "3513048daa40_p188_ethambutol+isoniazid+rifampicin_first line therapy cp 3fdc_tablet",
+  "w": 49500,
+  "bands": [
+   {
+    "lo": 25000,
+    "loClosed": true,
+    "hi": 34000,
+    "hiClosed": true
+   },
+   {
+    "lo": 35000,
+    "loClosed": true,
+    "hi": 49000,
+    "hiClosed": true
+   },
+   {
+    "lo": 50000,
+    "loClosed": true,
+    "hi": 64000,
+    "hiClosed": true
+   },
+   {
+    "lo": 65000,
+    "loClosed": true,
+    "hi": 75000,
+    "hiClosed": true
+   },
+   {
+    "lo": 75000,
+    "loClosed": false,
+    "hi": null,
+    "hiClosed": false
+   }
+  ],
+  "i": 1,
+  "j": 2,
+  "drug": "ethambutol + isoniazid + rifampicin",
+  "text": "A weight of 49.5 kg is in no band of this table: it falls between \"35 - 49\" and \"50 - 64\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
+  "cites": [
+   {
+    "record": "rf8ba5adce8",
+    "sha256": "3513048daa406b28c28dd67a45d964dac0cd5aebecc77f6d0a4a12e158e687a3",
+    "page": 188,
+    "quote": "35 - 49 3 3"
+   },
+   {
+    "record": "r53865697f9",
+    "sha256": "3513048daa406b28c28dd67a45d964dac0cd5aebecc77f6d0a4a12e158e687a3",
+    "page": 188,
+    "quote": "50 - 64 4 4"
+   }
+  ],
+  "id": "f465ca8ee27"
+ },
+ {
+  "kind": "band_gap_between_whole_kg",
+  "table": "3513048daa40_p188_ethambutol+isoniazid+rifampicin_first line therapy cp 3fdc_tablet",
+  "w": 64500,
+  "bands": [
+   {
+    "lo": 25000,
+    "loClosed": true,
+    "hi": 34000,
+    "hiClosed": true
+   },
+   {
+    "lo": 35000,
+    "loClosed": true,
+    "hi": 49000,
+    "hiClosed": true
+   },
+   {
+    "lo": 50000,
+    "loClosed": true,
+    "hi": 64000,
+    "hiClosed": true
+   },
+   {
+    "lo": 65000,
+    "loClosed": true,
+    "hi": 75000,
+    "hiClosed": true
+   },
+   {
+    "lo": 75000,
+    "loClosed": false,
+    "hi": null,
+    "hiClosed": false
+   }
+  ],
+  "i": 2,
+  "j": 3,
+  "drug": "ethambutol + isoniazid + rifampicin",
+  "text": "A weight of 64.5 kg is in no band of this table: it falls between \"50 - 64\" and \"65 - 75\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
+  "cites": [
+   {
+    "record": "r53865697f9",
+    "sha256": "3513048daa406b28c28dd67a45d964dac0cd5aebecc77f6d0a4a12e158e687a3",
+    "page": 188,
+    "quote": "50 - 64 4 4"
+   },
+   {
+    "record": "r7b13cc8fb7",
+    "sha256": "3513048daa406b28c28dd67a45d964dac0cd5aebecc77f6d0a4a12e158e687a3",
+    "page": 188,
+    "quote": "65 - 75 5 5"
+   }
+  ],
+  "id": "f73283d2d62"
+ },
+ {
+  "kind": "band_gap_between_whole_kg",
+  "table": "63b3da59475b_p86_para-aminosalicylic acid_dr tb_ng",
+  "w": 29500,
+  "bands": [
+   {
+    "lo": 16000,
+    "loClosed": true,
+    "hi": 29000,
+    "hiClosed": true
+   },
+   {
+    "lo": 30000,
+    "loClosed": true,
+    "hi": 45000,
+    "hiClosed": true
+   },
+   {
+    "lo": 46000,
+    "loClosed": true,
+    "hi": 70000,
+    "hiClosed": true
+   },
+   {
+    "lo": 70000,
+    "loClosed": false,
+    "hi": null,
+    "hiClosed": false
+   }
+  ],
+  "i": 0,
+  "j": 1,
+  "drug": "para-aminosalicylic acid",
+  "text": "A weight of 29.5 kg is in no band of this table: it falls between \"16-29Kg\" and \"30-45 Kg\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
+  "cites": [
+   {
+    "record": "rc6e749e4d5",
+    "sha256": "63b3da59475b2dbea45618964e4b1c2a21fe38cd652a6e82b3573c6a29399a1e",
+    "page": 86,
+    "quote": "PAS with 80% weight/volume the dose will be changed to 7.5gm (16-29Kg)"
+   },
+   {
+    "record": "rb0ada8f53c",
+    "sha256": "63b3da59475b2dbea45618964e4b1c2a21fe38cd652a6e82b3573c6a29399a1e",
+    "page": 86,
+    "quote": "PAS with 80% weight/volume the dose will be changed to 7.5gm (16-29Kg); 10 gm (30-45 Kg)"
+   }
+  ],
+  "id": "fe43c691d01"
+ },
+ {
+  "kind": "band_gap_between_whole_kg",
+  "table": "63b3da59475b_p86_para-aminosalicylic acid_dr tb_ng",
+  "w": 45500,
+  "bands": [
+   {
+    "lo": 16000,
+    "loClosed": true,
+    "hi": 29000,
+    "hiClosed": true
+   },
+   {
+    "lo": 30000,
+    "loClosed": true,
+    "hi": 45000,
+    "hiClosed": true
+   },
+   {
+    "lo": 46000,
+    "loClosed": true,
+    "hi": 70000,
+    "hiClosed": true
+   },
+   {
+    "lo": 70000,
+    "loClosed": false,
+    "hi": null,
+    "hiClosed": false
+   }
+  ],
+  "i": 1,
+  "j": 2,
+  "drug": "para-aminosalicylic acid",
+  "text": "A weight of 45.5 kg is in no band of this table: it falls between \"30-45 Kg\" and \"46-70 Kg\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
+  "cites": [
+   {
+    "record": "rb0ada8f53c",
+    "sha256": "63b3da59475b2dbea45618964e4b1c2a21fe38cd652a6e82b3573c6a29399a1e",
+    "page": 86,
+    "quote": "PAS with 80% weight/volume the dose will be changed to 7.5gm (16-29Kg); 10 gm (30-45 Kg)"
+   },
+   {
+    "record": "r5d6911d532",
+    "sha256": "63b3da59475b2dbea45618964e4b1c2a21fe38cd652a6e82b3573c6a29399a1e",
+    "page": 86,
+    "quote": "PAS with 80% weight/volume the dose will be changed to 7.5gm (16-29Kg); 10 gm (30-45 Kg); 12 gm (46-70 Kg)"
+   }
+  ],
+  "id": "f2ff8ffd200"
+ },
+ {
+  "kind": "band_gap",
+  "table": "74e988ffe060_p47_benzathine penicillin_drug doses duration and route_?",
+  "w": 27000,
+  "bands": [
+   {
+    "lo": null,
+    "loClosed": false,
+    "hi": 27000,
+    "hiClosed": false
+   },
+   {
+    "lo": 27000,
+    "loClosed": false,
+    "hi": null,
+    "hiClosed": false
+   }
+  ],
+  "i": 0,
+  "j": 1,
+  "drug": "benzathine penicillin",
+  "text": "A weight of 27 kg is in no band of this table: it falls between \"<27 kg\" and \"> 27 kg\".",
+  "cites": [
+   {
+    "record": "rfc75374368",
+    "sha256": "74e988ffe0603263ce131d043a187302d5845fbc4ff30aa74f9190ce99ff5016",
+    "page": 47,
+    "quote": "Benzathine penicillin <27 kg 6,00,000 units IM single dose"
+   },
+   {
+    "record": "re3e308bb8f",
+    "sha256": "74e988ffe0603263ce131d043a187302d5845fbc4ff30aa74f9190ce99ff5016",
+    "page": 47,
+    "quote": "> 27 kg 1.2 million units IM single dose"
+   }
+  ],
+  "id": "f644398b715"
+ },
+ {
+  "kind": "band_gap",
+  "table": "74e988ffe060_p47_oseltamivir_suspected influenza_ng",
+  "w": 15000,
+  "bands": [
+   {
+    "lo": null,
+    "loClosed": false,
+    "hi": 15000,
+    "hiClosed": false
+   },
+   {
+    "lo": 16000,
+    "loClosed": true,
+    "hi": 34000,
+    "hiClosed": true
+   },
+   {
+    "lo": 35000,
+    "loClosed": true,
+    "hi": 44000,
+    "hiClosed": true
+   },
+   {
+    "lo": 45000,
+    "loClosed": true,
+    "hi": null,
+    "hiClosed": false
+   }
+  ],
+  "i": 0,
+  "j": 1,
+  "drug": "oseltamivir",
+  "text": "A weight of 15 kg is in no band of this table: it falls between \"<15 kg\" and \"16-34 kg\".",
+  "cites": [
+   {
+    "record": "r545f25e5d6",
+    "sha256": "74e988ffe0603263ce131d043a187302d5845fbc4ff30aa74f9190ce99ff5016",
+    "page": 47,
+    "quote": "<15 kg 30 mg twice daily"
+   },
+   {
+    "record": "r0086b640bb",
+    "sha256": "74e988ffe0603263ce131d043a187302d5845fbc4ff30aa74f9190ce99ff5016",
+    "page": 47,
+    "quote": "16-34 kg 45 mg twice daily"
+   }
+  ],
+  "id": "f5bb8ce1f62"
+ },
+ {
+  "kind": "band_gap_between_whole_kg",
+  "table": "74e988ffe060_p47_oseltamivir_suspected influenza_ng",
+  "w": 34500,
+  "bands": [
+   {
+    "lo": null,
+    "loClosed": false,
+    "hi": 15000,
+    "hiClosed": false
+   },
+   {
+    "lo": 16000,
+    "loClosed": true,
+    "hi": 34000,
+    "hiClosed": true
+   },
+   {
+    "lo": 35000,
+    "loClosed": true,
+    "hi": 44000,
+    "hiClosed": true
+   },
+   {
+    "lo": 45000,
+    "loClosed": true,
+    "hi": null,
+    "hiClosed": false
+   }
+  ],
+  "i": 1,
+  "j": 2,
+  "drug": "oseltamivir",
+  "text": "A weight of 34.5 kg is in no band of this table: it falls between \"16-34 kg\" and \"35 -44 kg\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
+  "cites": [
+   {
+    "record": "r0086b640bb",
+    "sha256": "74e988ffe0603263ce131d043a187302d5845fbc4ff30aa74f9190ce99ff5016",
+    "page": 47,
+    "quote": "16-34 kg 45 mg twice daily"
+   },
+   {
+    "record": "rbda39637b2",
+    "sha256": "74e988ffe0603263ce131d043a187302d5845fbc4ff30aa74f9190ce99ff5016",
+    "page": 47,
+    "quote": "35 -44 kg 60 mg twice daily"
+   }
+  ],
+  "id": "f09a7b14f27"
+ },
+ {
+  "kind": "band_gap_between_whole_kg",
+  "table": "74e988ffe060_p47_oseltamivir_suspected influenza_ng",
+  "w": 44500,
+  "bands": [
+   {
+    "lo": null,
+    "loClosed": false,
+    "hi": 15000,
+    "hiClosed": false
+   },
+   {
+    "lo": 16000,
+    "loClosed": true,
+    "hi": 34000,
+    "hiClosed": true
+   },
+   {
+    "lo": 35000,
+    "loClosed": true,
+    "hi": 44000,
+    "hiClosed": true
+   },
+   {
+    "lo": 45000,
+    "loClosed": true,
+    "hi": null,
+    "hiClosed": false
+   }
+  ],
+  "i": 2,
+  "j": 3,
+  "drug": "oseltamivir",
+  "text": "A weight of 44.5 kg is in no band of this table: it falls between \"35 -44 kg\" and \"45 kg and more\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
+  "cites": [
+   {
+    "record": "rbda39637b2",
+    "sha256": "74e988ffe0603263ce131d043a187302d5845fbc4ff30aa74f9190ce99ff5016",
+    "page": 47,
+    "quote": "35 -44 kg 60 mg twice daily"
+   },
+   {
+    "record": "r74e3858d02",
+    "sha256": "74e988ffe0603263ce131d043a187302d5845fbc4ff30aa74f9190ce99ff5016",
+    "page": 47,
+    "quote": "45 kg and more 75 mg twice daily"
+   }
+  ],
+  "id": "fc56a4edcbb"
+ },
+ {
+  "kind": "band_gap",
+  "table": "7c7ffb0f9897_p34_pyridoxine_mdr tb bpalm regimen_ng",
+  "w": 30000,
+  "bands": [
+   {
+    "lo": 16000,
+    "loClosed": true,
+    "hi": 29000,
+    "hiClosed": true
+   },
+   {
+    "lo": 30000,
+    "loClosed": false,
+    "hi": null,
+    "hiClosed": false
+   }
+  ],
+  "i": 0,
+  "j": 1,
+  "drug": "pyridoxine",
+  "text": "A weight of 30 kg is in no band of this table: it falls between \"16-29kg\" and \">30 kg\".",
+  "cites": [
+   {
+    "record": "rc4ee3ef58e",
+    "sha256": "7c7ffb0f9897c452cc44c59db9400f4074e5917df43b293d0365bc5ef60e183e",
+    "page": 34,
+    "quote": "Pyridoxine (Pdx) to be given as per weight band: Body weight 16-29kg >30 kg Dose 50mg 100mg"
+   },
+   {
+    "record": "r01d7f3d94d",
+    "sha256": "7c7ffb0f9897c452cc44c59db9400f4074e5917df43b293d0365bc5ef60e183e",
+    "page": 34,
+    "quote": "Pyridoxine (Pdx) to be given as per weight band: Body weight 16-29kg >30 kg Dose 50mg 100mg"
+   }
+  ],
+  "id": "faff0691d6d"
+ },
+ {
+  "kind": "band_gap",
+  "table": "8031d127c548_p128_melphalan_conditioning regimen for asct in nbl_ng/m2",
+  "w": 12000,
+  "bands": [
+   {
+    "lo": 12000,
+    "loClosed": false,
+    "hi": null,
+    "hiClosed": false
+   },
+   {
+    "lo": null,
+    "loClosed": false,
+    "hi": 12000,
+    "hiClosed": false
+   }
+  ],
+  "i": 1,
+  "j": 0,
+  "drug": "melphalan",
+  "text": "A weight of 12 kg is in no band of this table: it falls between \"< 12 kg\" and \"> 12 Kg\".",
+  "cites": [
+   {
+    "record": "r922ba6b66a",
+    "sha256": "8031d127c54847fe14af36d0eafb0115e0fdc050440dbb2940b20988b6d47573",
+    "page": 128,
+    "quote": "< 12 kg: 120 mg/m2 or 4 mg/ kg."
+   },
+   {
+    "record": "rc90c5bc75c",
+    "sha256": "8031d127c54847fe14af36d0eafb0115e0fdc050440dbb2940b20988b6d47573",
+    "page": 128,
+    "quote": "Injection Melphalan (50 mg/vial): > 12 Kg: Dose: 140 mg/m2."
+   }
+  ],
+  "id": "f5cfa60fcad"
+ },
+ {
+  "kind": "band_gap",
+  "table": "d500a73567eb_p1_artesunate_aes empirical treatment stop if smear and rdt negative_ng/kg",
+  "w": 20000,
+  "bands": [
+   {
+    "lo": null,
+    "loClosed": false,
+    "hi": 20000,
+    "hiClosed": false
+   },
+   {
+    "lo": 20000,
+    "loClosed": false,
+    "hi": null,
+    "hiClosed": false
+   }
+  ],
+  "i": 0,
+  "j": 1,
+  "drug": "artesunate",
+  "text": "A weight of 20 kg is in no band of this table: it falls between \"<20 kg\" and \"> 20kg\".",
+  "cites": [
+   {
+    "record": "r7f107867b3",
+    "sha256": "d500a73567eba521d0e84a69c029608eda9353810fa564bf2dde904cb8e60394",
+    "page": 1,
+    "quote": "3mg/kg in child <20 kg, and 2.4mg/kg in child > 20kg IV/IM at 0,12 and 24 hours, followed by once daily parental/oral X 3-7 days"
+   },
+   {
+    "record": "r3545c28281",
+    "sha256": "d500a73567eba521d0e84a69c029608eda9353810fa564bf2dde904cb8e60394",
+    "page": 1,
+    "quote": "3mg/kg in child <20 kg, and 2.4mg/kg in child > 20kg IV/IM at 0,12 and 24 hours, followed by once daily parental/oral X 3-7 days"
+   }
+  ],
+  "id": "f7936f6d52c"
+ },
+ {
+  "kind": "band_overlap",
+  "table": "d7a83a892788_p23_diazepam_convulsions_?",
+  "w": 7000,
+  "bands": [
+   {
+    "lo": 5000,
+    "loClosed": true,
+    "hi": 7000,
+    "hiClosed": true
+   },
+   {
+    "lo": 7000,
+    "loClosed": true,
+    "hi": 10000,
+    "hiClosed": false
+   },
+   {
+    "lo": 10000,
+    "loClosed": true,
+    "hi": 14000,
+    "hiClosed": false
+   }
+  ],
+  "i": 0,
+  "j": 1,
+  "drug": "diazepam",
+  "text": "The bands \"5 - 7 kg\" and \"7 - <10 kg\" both include 7 kg, with different doses: 0.5 ml and 1.0 ml.",
+  "cites": [
+   {
+    "record": "r2fcf0e73c2",
+    "sha256": "d7a83a89278886b45c4ef7d8fbab472159e358e4aa02d594ccf3f0b6b806e31a",
+    "page": 23,
+    "quote": "0.5 ml airway . 2 months upto 6 months (5 - 7 kg)"
+   },
+   {
+    "record": "r166e7a1fc9",
+    "sha256": "d7a83a89278886b45c4ef7d8fbab472159e358e4aa02d594ccf3f0b6b806e31a",
+    "page": 23,
+    "quote": "1.0 ml 6 months upto 12 months (7 - <10 kg)"
+   }
+  ],
+  "id": "f632cd6a9f3"
+ },
+ {
+  "kind": "band_gap",
+  "table": "d7a83a892788_p25_amoxicillin_pneumonia acute ear infection severe acute malnutrition without medical complications_?",
+  "w": 6000,
+  "bands": [
+   {
+    "lo": 4000,
+    "loClosed": true,
+    "hi": 6000,
+    "hiClosed": false
+   },
+   {
+    "lo": 10000,
+    "loClosed": true,
+    "hi": 14000,
+    "hiClosed": false
+   }
+  ],
+  "i": 0,
+  "j": 1,
+  "drug": "amoxicillin",
+  "text": "A weight of 6 kg is in no band of this table: it falls between \"4 - <6 kg\" and \"10 - <14 kg\".",
+  "cites": [
+   {
+    "record": "rfb252ac680",
+    "sha256": "d7a83a89278886b45c4ef7d8fbab472159e358e4aa02d594ccf3f0b6b806e31a",
+    "page": 25,
+    "quote": "2 months upto 4 months (4 - <6 kg) 2.5 ml 1⁄2"
+   },
+   {
+    "record": "rf081884cb9",
+    "sha256": "d7a83a89278886b45c4ef7d8fbab472159e358e4aa02d594ccf3f0b6b806e31a",
+    "page": 25,
+    "quote": "12 months upto 3 years (10 - <14 kg) 7.5 ml 1 1⁄2"
+   }
+  ],
+  "id": "f63417f99aa"
+ },
+ {
+  "kind": "band_gap",
+  "table": "d7a83a892788_p25_amoxicillin_pneumonia acute ear infection severe acute malnutrition without medical complications_ml",
+  "w": 10000,
+  "bands": [
+   {
+    "lo": 6000,
+    "loClosed": true,
+    "hi": 10000,
+    "hiClosed": false
+   },
+   {
+    "lo": 14000,
+    "loClosed": true,
+    "hi": 19000,
+    "hiClosed": true
+   }
+  ],
+  "i": 0,
+  "j": 1,
+  "drug": "amoxicillin",
+  "text": "A weight of 10 kg is in no band of this table: it falls between \"6 - <10 kg\" and \"14-19 kg\".",
+  "cites": [
+   {
+    "record": "rffc25f7342",
+    "sha256": "d7a83a89278886b45c4ef7d8fbab472159e358e4aa02d594ccf3f0b6b806e31a",
+    "page": 25,
+    "quote": "4 months upto 12 months (6 - <10 kg) 1 5 ml"
+   },
+   {
+    "record": "r26c148ba4f",
+    "sha256": "d7a83a89278886b45c4ef7d8fbab472159e358e4aa02d594ccf3f0b6b806e31a",
+    "page": 25,
+    "quote": "3 years upto 5 years (14-19 kg) 2 10 ml"
+   }
+  ],
+  "id": "fb42070e29c"
+ },
+ {
+  "kind": "band_gap",
+  "table": "d7a83a892788_p25_cefixime_dysentery_ml",
+  "w": 10000,
+  "bands": [
+   {
+    "lo": 4000,
+    "loClosed": true,
+    "hi": 10000,
+    "hiClosed": false
+   },
+   {
+    "lo": 15000,
+    "loClosed": true,
+    "hi": 20000,
+    "hiClosed": false
+   }
+  ],
+  "i": 0,
+  "j": 1,
+  "drug": "cefixime",
+  "text": "A weight of 10 kg is in no band of this table: it falls between \"4 - < 10 kg\" and \"15- <20 kg\".",
+  "cites": [
+   {
+    "record": "re84aaa5099",
+    "sha256": "d7a83a89278886b45c4ef7d8fbab472159e358e4aa02d594ccf3f0b6b806e31a",
+    "page": 25,
+    "quote": "2 months up to 12 months (4 - < 10 kg) 1⁄2 5 ml"
+   },
+   {
+    "record": "r100dc07ccf",
+    "sha256": "d7a83a89278886b45c4ef7d8fbab472159e358e4aa02d594ccf3f0b6b806e31a",
+    "page": 25,
+    "quote": "3 years up to 5 years (15- <20 kg) 10 ml 1"
+   }
+  ],
+  "id": "f16949a40f5"
+ },
+ {
+  "kind": "band_gap_between_whole_kg",
+  "table": "d7a83a892788_p27_artemether+lumefantrine_falciparum malaria ne states act al_tablet",
+  "w": 14500,
+  "bands": [
+   {
+    "lo": 5000,
+    "loClosed": true,
+    "hi": 14000,
+    "hiClosed": true
+   },
+   {
+    "lo": 15000,
+    "loClosed": true,
+    "hi": 24000,
+    "hiClosed": true
+   }
+  ],
+  "i": 0,
+  "j": 1,
+  "drug": "artemether + lumefantrine",
+  "text": "A weight of 14.5 kg is in no band of this table: it falls between \"5-14 kg\" and \"15-24 kg\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
+  "cites": [
+   {
+    "record": "r56080b01b7",
+    "sha256": "d7a83a89278886b45c4ef7d8fbab472159e358e4aa02d594ccf3f0b6b806e31a",
+    "page": 27,
+    "quote": "> 5 months to < 3 years (5-14 kg ) 1 tab (20 mg) Twice/day 3 120 mg"
+   },
+   {
+    "record": "rfe0d4a8552",
+    "sha256": "d7a83a89278886b45c4ef7d8fbab472159e358e4aa02d594ccf3f0b6b806e31a",
+    "page": 27,
+    "quote": ">= 3 years to < 8 years (15-24 kg) 2 tab (40 mg) Twice/day 3 240 mg"
+   }
+  ],
+  "id": "fdc3406cd38"
+ },
+ {
+  "kind": "band_gap_between_whole_kg",
+  "table": "ddb2b105f54f_p11_artemether+lumefantrine_malaria act uncomplicated p falciparum_tablet",
+  "w": 14500,
+  "bands": [
+   {
+    "lo": 5000,
+    "loClosed": true,
+    "hi": 14000,
+    "hiClosed": true
+   },
+   {
+    "lo": 15000,
+    "loClosed": true,
+    "hi": 24000,
+    "hiClosed": true
+   },
+   {
+    "lo": 25000,
+    "loClosed": true,
+    "hi": 34000,
+    "hiClosed": true
+   },
+   {
+    "lo": 34000,
+    "loClosed": false,
+    "hi": null,
+    "hiClosed": false
+   }
+  ],
+  "i": 0,
+  "j": 1,
+  "drug": "artemether + lumefantrine",
+  "text": "A weight of 14.5 kg is in no band of this table: it falls between \"5-14 kg\" and \"15-24 kg\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
+  "cites": [
+   {
+    "record": "r69217db33b",
+    "sha256": "ddb2b105f54fc6debb9878bb9f272af2fc29429206e1d3d855abb04076a7c81e",
+    "page": 11,
+    "quote": "5-14 kg 20 mg/120 mg 6 1 (>5 months to <3 years)"
+   },
+   {
+    "record": "r42e8c940a2",
+    "sha256": "ddb2b105f54fc6debb9878bb9f272af2fc29429206e1d3d855abb04076a7c81e",
+    "page": 11,
+    "quote": "15-24 kg 40 mg/240 mg 12 2 (>3 to <9 years)"
+   }
+  ],
+  "id": "fd245cef1fe"
+ },
+ {
+  "kind": "band_gap_between_whole_kg",
+  "table": "ddb2b105f54f_p11_artemether+lumefantrine_malaria act uncomplicated p falciparum_tablet",
+  "w": 24500,
+  "bands": [
+   {
+    "lo": 5000,
+    "loClosed": true,
+    "hi": 14000,
+    "hiClosed": true
+   },
+   {
+    "lo": 15000,
+    "loClosed": true,
+    "hi": 24000,
+    "hiClosed": true
+   },
+   {
+    "lo": 25000,
+    "loClosed": true,
+    "hi": 34000,
+    "hiClosed": true
+   },
+   {
+    "lo": 34000,
+    "loClosed": false,
+    "hi": null,
+    "hiClosed": false
+   }
+  ],
+  "i": 1,
+  "j": 2,
+  "drug": "artemether + lumefantrine",
+  "text": "A weight of 24.5 kg is in no band of this table: it falls between \"15-24 kg\" and \"25-34 kg\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
+  "cites": [
+   {
+    "record": "r42e8c940a2",
+    "sha256": "ddb2b105f54fc6debb9878bb9f272af2fc29429206e1d3d855abb04076a7c81e",
+    "page": 11,
+    "quote": "15-24 kg 40 mg/240 mg 12 2 (>3 to <9 years)"
+   },
+   {
+    "record": "r7d6302bb4c",
+    "sha256": "ddb2b105f54fc6debb9878bb9f272af2fc29429206e1d3d855abb04076a7c81e",
+    "page": 11,
+    "quote": "25-34 kg 60 mg/360 mg 18 3 (>9 to <14 years)"
+   }
+  ],
+  "id": "fba026a9bfe"
+ },
+ {
+  "kind": "band_overlap",
+  "table": "e5564734ae99_p2_phenoxymethyl penicillin_acute rheumatic fever primary prophylaxis eradicate streptococcus_ng",
+  "w": 0,
+  "bands": [
+   {
+    "lo": null,
+    "loClosed": false,
+    "hi": 27000,
+    "hiClosed": true
+   },
+   {
+    "lo": null,
+    "loClosed": false,
+    "hi": 27000,
+    "hiClosed": false
+   }
+  ],
+  "i": 0,
+  "j": 1,
+  "drug": "phenoxymethyl penicillin",
+  "text": "The bands \"<=27kg\" and \"<27kg\" both include every weight below 27 kg, with different doses: 250mg/dose and 500mg/dose.",
+  "cites": [
+   {
+    "record": "r4085d18272",
+    "sha256": "e5564734ae99152ebaf459812c9a81db8fc48cd9b945e2233c8f59da52d15640",
+    "page": 2,
+    "quote": "Phenoxymethyl penicillin(Penicillin V) <=27kg 250mg/dose 10 days"
+   },
+   {
+    "record": "r4a3c735cd3",
+    "sha256": "e5564734ae99152ebaf459812c9a81db8fc48cd9b945e2233c8f59da52d15640",
+    "page": 2,
+    "quote": "Phenoxymethyl penicillin(Penicillin V) <=27kg 250mg/dose 10 days <27kg 500mg/dose"
+   }
+  ],
+  "id": "f83b95b239b"
+ },
+ {
+  "kind": "phc_not_stocked",
+  "drug": "trihexyphenidyl",
+  "text": "The guidance gives trihexyphenidyl at PHC level; the facility-wise essential drug list does not have it at that level.",
+  "cites": [
+   {
+    "record": "r352542c07a",
+    "sha256": "e0183c36092fc3290dd8c1ad6c2f718ebf4796d3bb9369e9d6480912a420e08a",
+    "page": 1,
+    "quote": "Trihexyphenidyl (THP) 2mg(morning)"
+   }
+  ],
+  "id": "fcac00a14ad"
+ },
+ {
+  "kind": "phc_not_stocked",
+  "drug": "trihexyphenidyl",
+  "text": "The guidance gives trihexyphenidyl at PHC level; the facility-wise essential drug list does not have it at that level.",
+  "cites": [
+   {
+    "record": "r8cf80933f2",
+    "sha256": "e0183c36092fc3290dd8c1ad6c2f718ebf4796d3bb9369e9d6480912a420e08a",
+    "page": 1,
+    "quote": "THP (range 2 - 6 mg/day)"
+   }
+  ],
+  "id": "f2ea0289574"
+ },
+ {
+  "kind": "phc_not_stocked",
+  "drug": "dextrose",
+  "text": "The guidance gives dextrose at PHC level; the facility-wise essential drug list does not have it at that level.",
+  "cites": [
+   {
+    "record": "r89a7370791",
+    "sha256": "e68e49918d96aa3e6397fdf6d7ade65feee86a67f87b6172a86090d45bb0e3c0",
+    "page": 1,
+    "quote": "Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution"
+   }
+  ],
+  "id": "f925584060f"
+ },
+ {
+  "kind": "copy_differs",
+  "drug": null,
+  "topic": "Sepsis",
+  "copy": "STWs Volume I",
+  "only_in_topic": [],
+  "only_in_copy": [
+   "30mg/kg/dose"
+  ],
+  "text": "\"Sepsis\" as a single PDF and inside \"STWs Volume I\" (p51) state different quantities.",
+  "pages": [
+   [
+    "1583389fc8d0d342b3bfc9fd75c521a54aac8589dcc28ad1dd5829d18cf881cf",
+    1
+   ],
+   [
+    "f25fccbf8654cfdc9c55f56c240e248c47f7e289db945685faae70be22840169",
+    51
+   ]
+  ],
+  "cites": [
+   {
+    "sha256": "f25fccbf8654cfdc9c55f56c240e248c47f7e289db945685faae70be22840169",
+    "page": 51,
+    "quote": "6 hourly or Inj Amoxicillin- Clavulanic acid 30 mg/kg/dose 8hrly) If shock persists"
+   }
+  ],
+  "id": "fca92d1f743"
+ },
+ {
+  "kind": "copy_differs",
+  "drug": null,
+  "topic": "Severe Acute Malnutrition(SAM)",
+  "copy": "Paediatrics (All)",
+  "only_in_topic": [
+   "6-12months"
+  ],
+  "only_in_copy": [],
+  "text": "\"Severe Acute Malnutrition(SAM)\" as a single PDF and inside \"Paediatrics (All)\" (p13) state different quantities.",
+  "pages": [
+   [
+    "0d7bf610dd5ffc8004b0962842e434956fea428a51dafcd016f9c25221dac144",
+    1
+   ],
+   [
+    "f823e37bfa6bbe2477fceee1587108ecc3b32e828500d177c7e3a2669a60895b",
+    13
+   ]
+  ],
+  "cites": [
+   {
+    "sha256": "0d7bf610dd5ffc8004b0962842e434956fea428a51dafcd016f9c25221dac144",
+    "page": 1,
+    "quote": "for 6 weeks breastfeeding where ever possible 6-12 months: 1 lac iu, <6"
+   }
+  ],
+  "id": "f678a51bcaf"
+ },
+ {
+  "kind": "copy_differs",
+  "drug": null,
+  "topic": "Severe Acute Malnutrition(SAM)",
+  "copy": "STWs Volume I",
+  "only_in_topic": [
+   "6-12months"
+  ],
+  "only_in_copy": [],
+  "text": "\"Severe Acute Malnutrition(SAM)\" as a single PDF and inside \"STWs Volume I\" (p52) state different quantities.",
+  "pages": [
+   [
+    "0d7bf610dd5ffc8004b0962842e434956fea428a51dafcd016f9c25221dac144",
+    1
+   ],
+   [
+    "f25fccbf8654cfdc9c55f56c240e248c47f7e289db945685faae70be22840169",
+    52
+   ]
+  ],
+  "cites": [
+   {
+    "sha256": "0d7bf610dd5ffc8004b0962842e434956fea428a51dafcd016f9c25221dac144",
+    "page": 1,
+    "quote": "for 6 weeks breastfeeding where ever possible 6-12 months: 1 lac iu, <6"
+   }
+  ],
+  "id": "f1aabbbb0a7"
+ },
+ {
+  "kind": "copy_differs",
+  "drug": null,
+  "topic": "Depression",
+  "copy": "Psychiatry (All)",
+  "only_in_topic": [
+   "2weeks",
+   "9months"
+  ],
+  "only_in_copy": [],
+  "text": "\"Depression\" as a single PDF and inside \"Psychiatry (All)\" (p13) state different quantities.",
+  "pages": [
+   [
+    "418e755363ef868b02f4e9d4ac719a84d953c3bfda10e37115c68436ffabf952",
+    1
+   ],
+   [
+    "1ba5d623f54afa05a66b35968a00732bd16b8d9bd2a83bee6294b93659331332",
+    13
+   ]
+  ],
+  "cites": [
+   {
+    "sha256": "418e755363ef868b02f4e9d4ac719a84d953c3bfda10e37115c68436ffabf952",
+    "page": 1,
+    "quote": "depression, symptoms must present for at least 2 weeks. Severity of depression Core"
+   },
+   {
+    "sha256": "418e755363ef868b02f4e9d4ac719a84d953c3bfda10e37115c68436ffabf952",
+    "page": 1,
+    "quote": "Validate the problems and ensure frequent follow-up 9 months and taper and stop"
+   }
+  ],
+  "id": "f26a79694a4"
+ },
+ {
+  "kind": "copy_differs",
+  "drug": null,
+  "topic": "Depression",
+  "copy": "STWs Volume I",
+  "only_in_topic": [
+   "2weeks",
+   "9months"
+  ],
+  "only_in_copy": [],
+  "text": "\"Depression\" as a single PDF and inside \"STWs Volume I\" (p60) state different quantities.",
+  "pages": [
+   [
+    "418e755363ef868b02f4e9d4ac719a84d953c3bfda10e37115c68436ffabf952",
+    1
+   ],
+   [
+    "f25fccbf8654cfdc9c55f56c240e248c47f7e289db945685faae70be22840169",
+    60
+   ]
+  ],
+  "cites": [
+   {
+    "sha256": "418e755363ef868b02f4e9d4ac719a84d953c3bfda10e37115c68436ffabf952",
+    "page": 1,
+    "quote": "depression, symptoms must present for at least 2 weeks. Severity of depression Core"
+   },
+   {
+    "sha256": "418e755363ef868b02f4e9d4ac719a84d953c3bfda10e37115c68436ffabf952",
+    "page": 1,
+    "quote": "Validate the problems and ensure frequent follow-up 9 months and taper and stop"
+   }
+  ],
+  "id": "f06ef693c16"
+ },
+ {
+  "kind": "copy_differs",
+  "drug": null,
+  "topic": "Bacterial skin Infections",
+  "copy": "Dermatology (All)",
+  "only_in_topic": [
+   "100mg"
+  ],
+  "only_in_copy": [
+   "200mg"
+  ],
+  "text": "\"Bacterial skin Infections\" as a single PDF and inside \"Dermatology (All)\" (p10) state different quantities.",
+  "pages": [
+   [
+    "803af2c301ace485b7293930e51e039b87cedef96f138a2d73cf7605eab01a6d",
+    1
+   ],
+   [
+    "1f5c18ee6b71f19d9058ee707897d8bf31cf026baa3c8182f40acdf2932a2c2a",
+    10
+   ]
+  ],
+  "cites": [
+   {
+    "sha256": "803af2c301ace485b7293930e51e039b87cedef96f138a2d73cf7605eab01a6d",
+    "page": 1,
+    "quote": "INFECTION Cotrimoxazole 2 DS tablets BD Doxycycline 100 mg BD IV ANTIBIOTICS FOR"
+   },
+   {
+    "sha256": "1f5c18ee6b71f19d9058ee707897d8bf31cf026baa3c8182f40acdf2932a2c2a",
+    "page": 10,
+    "quote": "tablets BD Doxycycline 100 mg BD Minocycine 200 mg BD Linezolid 600 mg"
+   }
+  ],
+  "id": "f198c625378"
+ },
+ {
+  "kind": "copy_differs",
+  "drug": null,
+  "topic": "Bacterial skin Infections",
+  "copy": "STWs Volume III",
+  "only_in_topic": [
+   "100mg"
+  ],
+  "only_in_copy": [
+   "200mg"
+  ],
+  "text": "\"Bacterial skin Infections\" as a single PDF and inside \"STWs Volume III\" (p11) state different quantities.",
+  "pages": [
+   [
+    "803af2c301ace485b7293930e51e039b87cedef96f138a2d73cf7605eab01a6d",
+    1
+   ],
+   [
+    "38ae15831b78518cb2372785c363a7d061a8a6f5b42592ee2a0dd43cedae6c10",
+    11
+   ]
+  ],
+  "cites": [
+   {
+    "sha256": "803af2c301ace485b7293930e51e039b87cedef96f138a2d73cf7605eab01a6d",
+    "page": 1,
+    "quote": "INFECTION Cotrimoxazole 2 DS tablets BD Doxycycline 100 mg BD IV ANTIBIOTICS FOR"
+   },
+   {
+    "sha256": "38ae15831b78518cb2372785c363a7d061a8a6f5b42592ee2a0dd43cedae6c10",
+    "page": 11,
+    "quote": "tablets BD Doxycycline 100 mg BD Minocycine 200 mg BD Linezolid 600 mg"
+   }
+  ],
+  "id": "f0a26eed75f"
+ },
+ {
+  "kind": "copy_differs",
+  "drug": null,
+  "topic": "Sickle Cell Disease",
+  "copy": "Haemolytic Anaemia (All)",
+  "only_in_topic": [
+   ">1year"
+  ],
+  "only_in_copy": [
+   "1year"
+  ],
+  "text": "\"Sickle Cell Disease\" as a single PDF and inside \"Haemolytic Anaemia (All)\" (p8) state different quantities.",
+  "pages": [
+   [
+    "9a2f90bfa9857bb6da40856c659cdf01baa8c05596e8ef79834f5f9769acdc06",
+    1
+   ],
+   [
+    "7522f6b07838966b5c0b804b3b4749c4a59192f5c705e81fccdd5743443e2801",
+    8
+   ]
+  ],
+  "cites": [
+   {
+    "sha256": "9a2f90bfa9857bb6da40856c659cdf01baa8c05596e8ef79834f5f9769acdc06",
+    "page": 1,
+    "quote": "1 year of age, 2.5 mg daily > 1 year of age, 5 mg"
+   },
+   {
+    "sha256": "7522f6b07838966b5c0b804b3b4749c4a59192f5c705e81fccdd5743443e2801",
+    "page": 8,
+    "quote": "if post splenectomy Folic acid- less than 1 year of age, 2.5 mg"
+   }
+  ],
+  "id": "fadf731dff5"
+ },
+ {
+  "kind": "copy_differs",
+  "drug": null,
+  "topic": "Sickle Cell Disease",
+  "copy": "STWs Volume III",
+  "only_in_topic": [
+   ">1year"
+  ],
+  "only_in_copy": [
+   "1year"
+  ],
+  "text": "\"Sickle Cell Disease\" as a single PDF and inside \"STWs Volume III\" (p42) state different quantities.",
+  "pages": [
+   [
+    "9a2f90bfa9857bb6da40856c659cdf01baa8c05596e8ef79834f5f9769acdc06",
+    1
+   ],
+   [
+    "38ae15831b78518cb2372785c363a7d061a8a6f5b42592ee2a0dd43cedae6c10",
+    42
+   ]
+  ],
+  "cites": [
+   {
+    "sha256": "9a2f90bfa9857bb6da40856c659cdf01baa8c05596e8ef79834f5f9769acdc06",
+    "page": 1,
+    "quote": "1 year of age, 2.5 mg daily > 1 year of age, 5 mg"
+   },
+   {
+    "sha256": "38ae15831b78518cb2372785c363a7d061a8a6f5b42592ee2a0dd43cedae6c10",
+    "page": 42,
+    "quote": "if post splenectomy Folic acid- less than 1 year of age, 2.5 mg"
+   }
+  ],
+  "id": "fe6ce4a64d2"
+ }
+]

@@ -1,0 +1,18 @@
+{
+ "quote_byte": {
+  "mutants": 64,
+  "killed": 64
+ },
+ "position": {
+  "mutants": 64,
+  "killed": 64
+ },
+ "length": {
+  "mutants": 64,
+  "killed": 64
+ },
+ "band_edge": {
+  "mutants": 23,
+  "killed": 23
+ }
+}

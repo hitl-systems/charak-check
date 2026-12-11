@@ -2,7 +2,14 @@
 data/raw/
 data/text/
 # Page text in Lean is generated from the sources at build time
-Charak/Pages/
+Charak/Gen/
 .lake/
 __pycache__/
 *.egg-info/
+site/dist/
+dist/
+# Raw model answers per page (may hold rejected long quotes) and run logs; data/readings/{a,b}.jsonl are kept
+data/readings/a/
+data/readings/b/
+data/read_*.log
+data/tables.json

@@ -1,0 +1,4729 @@
+[
+ {
+  "number": "1.1.1",
+  "name": "Halothane",
+  "drug": "halothane",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 4,
+  "quote": "1.1.1 Halothane S,T"
+ },
+ {
+  "number": "1.1.2",
+  "name": "Isoflurane",
+  "drug": "isoflurane",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 4,
+  "quote": "1.1.2 Isoflurane S,T"
+ },
+ {
+  "number": "1.1.3",
+  "name": "Ketamine",
+  "drug": "ketamine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 4,
+  "quote": "1.1.3 Ketamine P,S,T"
+ },
+ {
+  "number": "1.1.4",
+  "name": "Nitrous oxide",
+  "drug": "nitrous oxide",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 4,
+  "quote": "1.1.4 Nitrous oxide P,S,T"
+ },
+ {
+  "number": "1.1.5",
+  "name": "Oxygen",
+  "drug": "oxygen",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 4,
+  "quote": "1.1.5 Oxygen* P,S,T"
+ },
+ {
+  "number": "1.1.6",
+  "name": "Propofol",
+  "drug": "propofol",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 4,
+  "quote": "1.1.6 Propofol P,S,T"
+ },
+ {
+  "number": "1.1.7",
+  "name": "Sevoflurane",
+  "drug": "sevoflurane",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 4,
+  "quote": "1.1.7 Sevoflurane S,T"
+ },
+ {
+  "number": "1.1.8",
+  "name": "Thiopentone",
+  "drug": "thiopentone",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 4,
+  "quote": "1.1.8 Thiopentone P,S,T"
+ },
+ {
+  "number": "1.2.1",
+  "name": "Bupivacaine",
+  "drug": "bupivacaine",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 5,
+  "quote": "1.2.1 Bupivacaine S,T"
+ },
+ {
+  "number": "1.2.2",
+  "name": "Lignocaine",
+  "drug": "lidocaine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 5,
+  "quote": "1.2.2 Lignocaine* P,S,T"
+ },
+ {
+  "number": "1.2.3",
+  "name": "Lignocaine (A) + Adrenaline (B)",
+  "drug": "lignocaine + adrenaline",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 5,
+  "quote": "1.2.3 Lignocaine (A) + Adrenaline (B) P,S,T"
+ },
+ {
+  "number": "1.3.1",
+  "name": "Atropine",
+  "drug": "atropine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 5,
+  "quote": "1.3.1 Atropine** P,S,T"
+ },
+ {
+  "number": "1.3.2",
+  "name": "Glycopyrrolate",
+  "drug": "glycopyrrolate",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 6,
+  "quote": "1.3.2 Glycopyrrolate S,T"
+ },
+ {
+  "number": "1.3.3",
+  "name": "Midazolam",
+  "drug": "midazolam",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 6,
+  "quote": "1.3.3 Midazolam* P,S,T"
+ },
+ {
+  "number": "1.3.4",
+  "name": "Morphine",
+  "drug": "morphine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 6,
+  "quote": "1.3.4 Morphine** P,S,T"
+ },
+ {
+  "number": "1.4.1",
+  "name": "Atracurium",
+  "drug": "atracurium",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 6,
+  "quote": "1.4.1 Atracurium S,T"
+ },
+ {
+  "number": "1.4.2",
+  "name": "Baclofen",
+  "drug": "baclofen",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 6,
+  "quote": "1.4.2 Baclofen S,T"
+ },
+ {
+  "number": "1.4.3",
+  "name": "Neostigmine",
+  "drug": "neostigmine",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 7,
+  "quote": "1.4.3 Neostigmine* S,T"
+ },
+ {
+  "number": "1.4.4",
+  "name": "Succinylcholine",
+  "drug": "succinylcholine",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 7,
+  "quote": "1.4.4 Succinylcholine S,T"
+ },
+ {
+  "number": "1.4.5",
+  "name": "Vecuronium",
+  "drug": "vecuronium",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 7,
+  "quote": "1.4.5 Vecuronium S,T"
+ },
+ {
+  "number": "2.1.1",
+  "name": "Acetylsalicylic acid",
+  "drug": "aspirin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 7,
+  "quote": "2.1.1 Acetylsalicylic acid** P,S,T"
+ },
+ {
+  "number": "2.1.2",
+  "name": "Diclofenac",
+  "drug": "diclofenac",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 8,
+  "quote": "2.1.2 Diclofenac P,S,T"
+ },
+ {
+  "number": "2.1.3",
+  "name": "Ibuprofen",
+  "drug": "ibuprofen",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 8,
+  "quote": "2.1.3 Ibuprofen* P,S,T"
+ },
+ {
+  "number": "2.1.4",
+  "name": "Mefenamic acid",
+  "drug": "mefenamic acid",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 8,
+  "quote": "2.1.4 Mefenamic acid P,S,T"
+ },
+ {
+  "number": "2.1.5",
+  "name": "Paracetamol",
+  "drug": "paracetamol",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 8,
+  "quote": "2.1.5 Paracetamol** P,S,T"
+ },
+ {
+  "number": "2.2.1",
+  "name": "Fentanyl",
+  "drug": "fentanyl",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 8,
+  "quote": "2.2.1 Fentanyl S,T"
+ },
+ {
+  "number": "2.2.2",
+  "name": "Morphine",
+  "drug": "morphine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 9,
+  "quote": "2.2.2 Morphine* P,S,T"
+ },
+ {
+  "number": "2.2.3",
+  "name": "Tramadol",
+  "drug": "tramadol",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 9,
+  "quote": "2.2.3 Tramadol** S,T"
+ },
+ {
+  "number": "2.3.1",
+  "name": "Allopurinol*",
+  "drug": "allopurinol",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 9,
+  "quote": "2.3.1 Allopurinol*** P,S,T"
+ },
+ {
+  "number": "2.3.2",
+  "name": "Colchicine",
+  "drug": "colchicine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 9,
+  "quote": "2.3.2 Colchicine P,S,T"
+ },
+ {
+  "number": "2.4.1",
+  "name": "Azathioprine",
+  "drug": "azathioprine",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 10,
+  "quote": "2.4.1 Azathioprine* S,T"
+ },
+ {
+  "number": "2.4.2",
+  "name": "Hydroxychloroquine",
+  "drug": "hydroxychloroquine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 10,
+  "quote": "2.4.2 Hydroxychloroquine P,S,T"
+ },
+ {
+  "number": "2.4.3",
+  "name": "Methotrexate",
+  "drug": "methotrexate",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 10,
+  "quote": "2.4.3 Methotrexate** P,S,T"
+ },
+ {
+  "number": "2.4.4",
+  "name": "Sulfasalazine",
+  "drug": "sulfasalazine",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 10,
+  "quote": "2.4.4 Sulfasalazine S,T"
+ },
+ {
+  "number": "3.1",
+  "name": "Adrenaline",
+  "drug": "adrenaline",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 10,
+  "quote": "3.1 Adrenaline P,S,T"
+ },
+ {
+  "number": "3.2",
+  "name": "Cetirizine",
+  "drug": "cetirizine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 10,
+  "quote": "3.2 Cetirizine P,S,T"
+ },
+ {
+  "number": "3.3",
+  "name": "Dexamethasone",
+  "drug": "dexamethasone",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 11,
+  "quote": "3.3 Dexamethasone* P,S,T"
+ },
+ {
+  "number": "3.4",
+  "name": "Hydrocortisone",
+  "drug": "hydrocortisone",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 11,
+  "quote": "3.4 Hydrocortisone** P,S,T"
+ },
+ {
+  "number": "3.5",
+  "name": "Pheniramine",
+  "drug": "pheniramine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 11,
+  "quote": "3.5 Pheniramine P,S,T"
+ },
+ {
+  "number": "3.6",
+  "name": "Prednisolone*",
+  "drug": "prednisolone",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 11,
+  "quote": "3.6 Prednisolone*** P,S,T"
+ },
+ {
+  "number": "4.1.1",
+  "name": "Activated Charcoal",
+  "drug": "activated charcoal",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 12,
+  "quote": "4.1.1 Activated Charcoal P,S,T"
+ },
+ {
+  "number": "4.2.1",
+  "name": "Atropine",
+  "drug": "atropine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 12,
+  "quote": "4.2.1 Atropine* P,S,T"
+ },
+ {
+  "number": "4.2.2",
+  "name": "Calcium gluconate",
+  "drug": "gluconate",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 12,
+  "quote": "4.2.2 Calcium gluconate** P,S,T"
+ },
+ {
+  "number": "4.2.3",
+  "name": "D- Penicillamine",
+  "drug": "d- penicillamine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 12,
+  "quote": "4.2.3 D- Penicillamine P,S,T"
+ },
+ {
+  "number": "4.2.4",
+  "name": "Desferrioxamine",
+  "drug": "desferrioxamine",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 12,
+  "quote": "4.2.4 Desferrioxamine S,T"
+ },
+ {
+  "number": "4.2.6",
+  "name": "N-acetylcysteine",
+  "drug": "n-acetylcysteine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 13,
+  "quote": "4.2.6 N-acetylcysteine P,S,T"
+ },
+ {
+  "number": "4.2.7",
+  "name": "Naloxone",
+  "drug": "naloxone",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 13,
+  "quote": "4.2.7 Naloxone P,S,T"
+ },
+ {
+  "number": "4.2.8",
+  "name": "Neostigmine",
+  "drug": "neostigmine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 13,
+  "quote": "4.2.8 Neostigmine* P,S,T"
+ },
+ {
+  "number": "4.2.9",
+  "name": "Pralidoxime chloride (2-PAM)",
+  "drug": "pralidoxime chloride",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 13,
+  "quote": "4.2.9 Pralidoxime chloride (2-PAM) P,S,T"
+ },
+ {
+  "number": "4.2.10",
+  "name": "Snake venom antiserum",
+  "drug": "snake venom antiserum",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 13,
+  "quote": "4.2.10 Snake venom antiserum** P,S,T"
+ },
+ {
+  "number": "4.2.11",
+  "name": "Sodium nitrite",
+  "drug": "nitrite",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 13,
+  "quote": "4.2.11 Sodium nitrite S,T"
+ },
+ {
+  "number": "4.2.12",
+  "name": "Sodium thiosulphate",
+  "drug": "thiosulphate",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 13,
+  "quote": "4.2.12 Sodium thiosulphate S,T"
+ },
+ {
+  "number": "5.1.1",
+  "name": "Carbamazepine",
+  "drug": "carbamazepine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 14,
+  "quote": "5.1.1 Carbamazepine* P,S,T"
+ },
+ {
+  "number": "5.1.2",
+  "name": "Clobazam",
+  "drug": "clobazam",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 14,
+  "quote": "5.1.2 Clobazam S,T"
+ },
+ {
+  "number": "5.1.3",
+  "name": "Diazepam",
+  "drug": "diazepam",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 14,
+  "quote": "5.1.3 Diazepam** P,S,T"
+ },
+ {
+  "number": "5.1.4",
+  "name": "Levetiracetam",
+  "drug": "levetiracetam",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 14,
+  "quote": "5.1.4 Levetiracetam S,T"
+ },
+ {
+  "number": "5.1.5",
+  "name": "Lorazepam",
+  "drug": "lorazepam",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 14,
+  "quote": "5.1.5 Lorazepam P,S,T"
+ },
+ {
+  "number": "5.1.6",
+  "name": "Magnesium sulphate",
+  "drug": "magnesium sulphate",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 15,
+  "quote": "5.1.6 Magnesium sulphate S,T"
+ },
+ {
+  "number": "5.1.7",
+  "name": "Midazolam",
+  "drug": "midazolam",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 15,
+  "quote": "5.1.7 Midazolam* P,S,T"
+ },
+ {
+  "number": "5.1.8",
+  "name": "Phenobarbitone",
+  "drug": "phenobarbital",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 15,
+  "quote": "5.1.8 Phenobarbitone S,T"
+ },
+ {
+  "number": "5.1.9",
+  "name": "Phenytoin",
+  "drug": "phenytoin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 15,
+  "quote": "5.1.9 Phenytoin P,S,T"
+ },
+ {
+  "number": "5.2.1",
+  "name": "Acetylsalicylic acid",
+  "drug": "aspirin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 16,
+  "quote": "5.2.1 Acetylsalicylic acid** P,S,T"
+ },
+ {
+  "number": "5.2.2",
+  "name": "Ibuprofen",
+  "drug": "ibuprofen",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 17,
+  "quote": "5.2.2 Ibuprofen* P,S,T"
+ },
+ {
+  "number": "5.2.3",
+  "name": "Paracetamol",
+  "drug": "paracetamol",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 17,
+  "quote": "5.2.3 Paracetamol** P,S,T"
+ },
+ {
+  "number": "5.2.4",
+  "name": "Sumatriptan",
+  "drug": "sumatriptan",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 17,
+  "quote": "5.2.4 Sumatriptan P,S,T"
+ },
+ {
+  "number": "5.3.1",
+  "name": "Levodopa (A) + Carbidopa (B)",
+  "drug": "levodopa + carbidopa",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 18,
+  "quote": "5.3.1 Levodopa (A) + Carbidopa (B) P,S,T"
+ },
+ {
+  "number": "5.3.2",
+  "name": "Trihexyphenidyl",
+  "drug": "trihexyphenidyl",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 18,
+  "quote": "5.3.2 Trihexyphenidyl P,S,T"
+ },
+ {
+  "number": "5.4.1",
+  "name": "Donepezil",
+  "drug": "donepezil",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 18,
+  "quote": "5.4.1 Donepezil S,T"
+ },
+ {
+  "number": "6.3.1",
+  "name": "Clofazimine",
+  "drug": "clofazimine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 25,
+  "quote": "6.3.1 Clofazimine* P,S,T"
+ },
+ {
+  "number": "6.3.2",
+  "name": "Dapsone",
+  "drug": "dapsone",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 25,
+  "quote": "6.3.2 Dapsone P,S,T"
+ },
+ {
+  "number": "6.3.3",
+  "name": "Rifampicin",
+  "drug": "rifampicin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 25,
+  "quote": "6.3.3 Rifampicin** P,S,T"
+ },
+ {
+  "number": "6.4.1",
+  "name": "Amikacin",
+  "drug": "amikacin",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 25,
+  "quote": "6.4.1 Amikacin S,T"
+ },
+ {
+  "number": "6.4.2",
+  "name": "Bedaquiline",
+  "drug": "bedaquiline",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 25,
+  "quote": "6.4.2 Bedaquiline T"
+ },
+ {
+  "number": "6.4.3",
+  "name": "Clarithromycin*",
+  "drug": "clarithromycin",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 25,
+  "quote": "6.4.3 Clarithromycin*** S,T"
+ },
+ {
+  "number": "6.4.4",
+  "name": "Clofazimine",
+  "drug": "clofazimine",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 26,
+  "quote": "6.4.4 Clofazimine* S,T"
+ },
+ {
+  "number": "6.4.5",
+  "name": "Cycloserine",
+  "drug": "cycloserine",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 26,
+  "quote": "6.4.5 Cycloserine S,T"
+ },
+ {
+  "number": "6.4.6",
+  "name": "Delamanid",
+  "drug": "delamanid",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 26,
+  "quote": "6.4.6 Delamanid T"
+ },
+ {
+  "number": "6.4.7",
+  "name": "Ethambutol",
+  "drug": "ethambutol",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 26,
+  "quote": "6.4.7 Ethambutol P,S,T"
+ },
+ {
+  "number": "6.4.8",
+  "name": "Ethionamide",
+  "drug": "ethionamide",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 26,
+  "quote": "6.4.8 Ethionamide S,T"
+ },
+ {
+  "number": "6.4.9",
+  "name": "Isoniazid",
+  "drug": "isoniazid",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 26,
+  "quote": "6.4.9 Isoniazid P,S,T"
+ },
+ {
+  "number": "6.4.10",
+  "name": "Levofloxacin",
+  "drug": "levofloxacin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 26,
+  "quote": "6.4.10 Levofloxacin P,S,T"
+ },
+ {
+  "number": "6.4.11",
+  "name": "Linezolid",
+  "drug": "linezolid",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 26,
+  "quote": "6.4.11 Linezolid P,S,T"
+ },
+ {
+  "number": "6.4.12",
+  "name": "Moxifloxacin",
+  "drug": "moxifloxacin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 26,
+  "quote": "6.4.12 Moxifloxacin P,S,T"
+ },
+ {
+  "number": "6.4.13",
+  "name": "Para- aminosalicylic acid",
+  "drug": "para- aminosalicylic acid",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 27,
+  "quote": "6.4.13 Para- aminosalicylic acid S,T"
+ },
+ {
+  "number": "6.4.14",
+  "name": "Pyrazinamide",
+  "drug": "pyrazinamide",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 27,
+  "quote": "6.4.14 Pyrazinamide P,S,T"
+ },
+ {
+  "number": "6.4.15",
+  "name": "Rifampicin",
+  "drug": "rifampicin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 27,
+  "quote": "6.4.15 Rifampicin* P,S,T"
+ },
+ {
+  "number": "6.4.16",
+  "name": "Streptomycin",
+  "drug": "streptomycin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 27,
+  "quote": "6.4.16 Streptomycin P,S,T"
+ },
+ {
+  "number": "6.5.1",
+  "name": "Amphotericin B",
+  "drug": "amphotericin b",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 27,
+  "quote": "6.5.1 Amphotericin B** S,T"
+ },
+ {
+  "number": "6.5.2",
+  "name": "Clotrimazole",
+  "drug": "clotrimazole",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 28,
+  "quote": "6.5.2 Clotrimazole* P,S,T"
+ },
+ {
+  "number": "6.5.4",
+  "name": "Griseofulvin",
+  "drug": "griseofulvin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 28,
+  "quote": "6.5.4 Griseofulvin P,S,T"
+ },
+ {
+  "number": "6.5.5",
+  "name": "Itraconazole",
+  "drug": "itraconazole",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 28,
+  "quote": "6.5.5 Itraconazole S,T"
+ },
+ {
+  "number": "6.5.6",
+  "name": "Mupirocin",
+  "drug": "mupirocin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 28,
+  "quote": "6.5.6 Mupirocin P,S,T"
+ },
+ {
+  "number": "6.5.7",
+  "name": "Nystatin",
+  "drug": "nystatin",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 28,
+  "quote": "6.5.7 Nystatin S,T"
+ },
+ {
+  "number": "6.5.8",
+  "name": "Terbinafine",
+  "drug": "terbinafine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 28,
+  "quote": "6.5.8 Terbinafine P,S,T"
+ },
+ {
+  "number": "6.8.1",
+  "name": "Daclatasvir",
+  "drug": "daclatasvir",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 33,
+  "quote": "6.8.1 Daclatasvir S,T"
+ },
+ {
+  "number": "6.8.2",
+  "name": "Entecavir",
+  "drug": "entecavir",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 33,
+  "quote": "6.8.2 Entecavir S,T"
+ },
+ {
+  "number": "6.8.3",
+  "name": "Ribavirin",
+  "drug": "ribavirin",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 34,
+  "quote": "6.8.3 Ribavirin S,T"
+ },
+ {
+  "number": "6.8.4",
+  "name": "Sofosbuvir",
+  "drug": "sofosbuvir",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 34,
+  "quote": "6.8.4 Sofosbuvir S,T"
+ },
+ {
+  "number": "7.1.3",
+  "name": "Actinomycin D",
+  "drug": "actinomycin d",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 38,
+  "quote": "7.1.3 Actinomycin D T"
+ },
+ {
+  "number": "7.1.4",
+  "name": "All-trans retinoic acid",
+  "drug": "all-trans retinoic acid",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 38,
+  "quote": "7.1.4 All-trans retinoic acid T"
+ },
+ {
+  "number": "7.1.5",
+  "name": "Arsenic trioxide",
+  "drug": "arsenic trioxide",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 38,
+  "quote": "7.1.5 Arsenic trioxide T"
+ },
+ {
+  "number": "7.1.6",
+  "name": "Bendamustine hydrochloride",
+  "drug": "bendamustine",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 38,
+  "quote": "7.1.6 Bendamustine hydrochloride T"
+ },
+ {
+  "number": "7.1.7",
+  "name": "Bleomycin",
+  "drug": "bleomycin",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 38,
+  "quote": "7.1.7 Bleomycin T"
+ },
+ {
+  "number": "7.1.8",
+  "name": "Bortezomib",
+  "drug": "bortezomib",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 38,
+  "quote": "7.1.8 Bortezomib T"
+ },
+ {
+  "number": "7.1.9",
+  "name": "Calcium folinate",
+  "drug": "folinate",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 38,
+  "quote": "7.1.9 Calcium folinate T"
+ },
+ {
+  "number": "7.1.10",
+  "name": "Capecitabine",
+  "drug": "capecitabine",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 38,
+  "quote": "7.1.10 Capecitabine T"
+ },
+ {
+  "number": "7.1.11",
+  "name": "Carboplatin",
+  "drug": "carboplatin",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 39,
+  "quote": "7.1.11 Carboplatin T"
+ },
+ {
+  "number": "7.1.12",
+  "name": "Chlorambucil",
+  "drug": "chlorambucil",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 39,
+  "quote": "7.1.12 Chlorambucil T"
+ },
+ {
+  "number": "7.1.13",
+  "name": "Cisplatin",
+  "drug": "cisplatin",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 39,
+  "quote": "7.1.13 Cisplatin T"
+ },
+ {
+  "number": "7.1.14",
+  "name": "Cyclophosphamide",
+  "drug": "cyclophosphamide",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 39,
+  "quote": "7.1.14 Cyclophosphamide T"
+ },
+ {
+  "number": "7.1.15",
+  "name": "Cytosine arabinoside",
+  "drug": "cytosine arabinoside",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 39,
+  "quote": "7.1.15 Cytosine arabinoside T"
+ },
+ {
+  "number": "7.1.16",
+  "name": "Dacarbazine",
+  "drug": "dacarbazine",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 39,
+  "quote": "7.1.16 Dacarbazine T"
+ },
+ {
+  "number": "7.1.17",
+  "name": "Daunorubicin",
+  "drug": "daunorubicin",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 39,
+  "quote": "7.1.17 Daunorubicin T"
+ },
+ {
+  "number": "7.1.18",
+  "name": "Docetaxel",
+  "drug": "docetaxel",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 39,
+  "quote": "7.1.18 Docetaxel T"
+ },
+ {
+  "number": "7.1.19",
+  "name": "Doxorubicin",
+  "drug": "doxorubicin",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 39,
+  "quote": "7.1.19 Doxorubicin T"
+ },
+ {
+  "number": "7.1.20",
+  "name": "Etoposide",
+  "drug": "etoposide",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 39,
+  "quote": "7.1.20 Etoposide T"
+ },
+ {
+  "number": "7.1.21",
+  "name": "Gefitinib",
+  "drug": "gefitinib",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 39,
+  "quote": "7.1.21 Gefitinib T"
+ },
+ {
+  "number": "7.1.22",
+  "name": "Gemcitabine",
+  "drug": "gemcitabine",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 40,
+  "quote": "7.1.22 Gemcitabine T"
+ },
+ {
+  "number": "7.1.23",
+  "name": "Hydroxyurea",
+  "drug": "hydroxyurea",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 40,
+  "quote": "7.1.23 Hydroxyurea* T"
+ },
+ {
+  "number": "7.1.24",
+  "name": "Ifosfamide",
+  "drug": "ifosfamide",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 40,
+  "quote": "7.1.24 Ifosfamide T"
+ },
+ {
+  "number": "7.1.25",
+  "name": "Imatinib",
+  "drug": "imatinib",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 40,
+  "quote": "7.1.25 Imatinib T"
+ },
+ {
+  "number": "7.1.26",
+  "name": "Irinotecan HCl trihydrate",
+  "drug": "irinotecan",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 40,
+  "quote": "7.1.26 Irinotecan HCl trihydrate T"
+ },
+ {
+  "number": "7.1.27",
+  "name": "L-Asparaginase",
+  "drug": "l-asparaginase",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 40,
+  "quote": "7.1.27 L-Asparaginase T"
+ },
+ {
+  "number": "7.1.28",
+  "name": "Lenalidomide",
+  "drug": "lenalidomide",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 40,
+  "quote": "7.1.28 Lenalidomide T"
+ },
+ {
+  "number": "7.1.29",
+  "name": "Melphalan",
+  "drug": "melphalan",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 40,
+  "quote": "7.1.29 Melphalan T"
+ },
+ {
+  "number": "7.1.30",
+  "name": "Methotrexate",
+  "drug": "methotrexate",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 40,
+  "quote": "7.1.30 Methotrexate** S,T"
+ },
+ {
+  "number": "7.1.31",
+  "name": "Oxaliplatin",
+  "drug": "oxaliplatin",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 41,
+  "quote": "7.1.31 Oxaliplatin T"
+ },
+ {
+  "number": "7.1.32",
+  "name": "Paclitaxel",
+  "drug": "paclitaxel",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 41,
+  "quote": "7.1.32 Paclitaxel T"
+ },
+ {
+  "number": "7.1.33",
+  "name": "Rituximab",
+  "drug": "rituximab",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 41,
+  "quote": "7.1.33 Rituximab T"
+ },
+ {
+  "number": "7.1.34",
+  "name": "Temozolomide",
+  "drug": "temozolomide",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 41,
+  "quote": "7.1.34 Temozolomide T"
+ },
+ {
+  "number": "7.1.35",
+  "name": "Thalidomide",
+  "drug": "thalidomide",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 41,
+  "quote": "7.1.35 Thalidomide T"
+ },
+ {
+  "number": "7.1.36",
+  "name": "Trastuzumab",
+  "drug": "trastuzumab",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 41,
+  "quote": "7.1.36 Trastuzumab T"
+ },
+ {
+  "number": "7.1.37",
+  "name": "Vinblastine",
+  "drug": "vinblastine",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 41,
+  "quote": "7.1.37 Vinblastine T"
+ },
+ {
+  "number": "7.1.38",
+  "name": "Vincristine",
+  "drug": "vincristine",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 41,
+  "quote": "7.1.38 Vincristine T"
+ },
+ {
+  "number": "7.2.1",
+  "name": "Bicalutamide",
+  "drug": "bicalutamide",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 41,
+  "quote": "7.2.1 Bicalutamide T"
+ },
+ {
+  "number": "7.2.2",
+  "name": "Letrozole",
+  "drug": "letrozole",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 41,
+  "quote": "7.2.2 Letrozole T"
+ },
+ {
+  "number": "7.2.3",
+  "name": "Leuprolide acetate",
+  "drug": "leuprolide",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 42,
+  "quote": "7.2.3 Leuprolide acetate T"
+ },
+ {
+  "number": "7.2.4",
+  "name": "Prednisolone",
+  "drug": "prednisolone",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 42,
+  "quote": "7.2.4 Prednisolone* S,T"
+ },
+ {
+  "number": "7.2.5",
+  "name": "Tamoxifen",
+  "drug": "tamoxifen",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 42,
+  "quote": "7.2.5 Tamoxifen T"
+ },
+ {
+  "number": "7.3.1",
+  "name": "Azathioprine",
+  "drug": "azathioprine",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 42,
+  "quote": "7.3.1 Azathioprine** T"
+ },
+ {
+  "number": "7.3.2",
+  "name": "Cyclosporine",
+  "drug": "cyclosporine",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 42,
+  "quote": "7.3.2 Cyclosporine T"
+ },
+ {
+  "number": "7.3.3",
+  "name": "Mycophenolate mofetil",
+  "drug": "mycophenolate mofetil",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 43,
+  "quote": "7.3.3 Mycophenolate mofetil T"
+ },
+ {
+  "number": "7.3.4",
+  "name": "Tacrolimus",
+  "drug": "tacrolimus",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 43,
+  "quote": "7.3.4 Tacrolimus T"
+ },
+ {
+  "number": "7.4.1",
+  "name": "Allopurinol",
+  "drug": "allopurinol",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 43,
+  "quote": "7.4.1 Allopurinol* S,T"
+ },
+ {
+  "number": "7.4.2",
+  "name": "Amitriptyline",
+  "drug": "amitriptyline",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 43,
+  "quote": "7.4.2 Amitriptyline** S,T"
+ },
+ {
+  "number": "7.4.3",
+  "name": "Dexamethasone*",
+  "drug": "dexamethasone",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 43,
+  "quote": "7.4.3 Dexamethasone*** S,T"
+ },
+ {
+  "number": "7.4.4",
+  "name": "Diazepam",
+  "drug": "diazepam",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 44,
+  "quote": "7.4.4 Diazepam* S,T"
+ },
+ {
+  "number": "7.4.5",
+  "name": "Filgrastim",
+  "drug": "filgrastim",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 44,
+  "quote": "7.4.5 Filgrastim T"
+ },
+ {
+  "number": "7.4.6",
+  "name": "Fluoxetine",
+  "drug": "fluoxetine",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 44,
+  "quote": "7.4.6 Fluoxetine** S,T"
+ },
+ {
+  "number": "7.4.7",
+  "name": "Haloperidol*",
+  "drug": "haloperidol",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 44,
+  "quote": "7.4.7 Haloperidol*** S,T"
+ },
+ {
+  "number": "7.4.8",
+  "name": "Lactulose**",
+  "drug": "lactulose",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 44,
+  "quote": "7.4.8 Lactulose**** S,T"
+ },
+ {
+  "number": "7.4.9",
+  "name": "Loperamide",
+  "drug": "loperamide",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 44,
+  "quote": "7.4.9 Loperamide S,T"
+ },
+ {
+  "number": "7.4.11",
+  "name": "Mesna",
+  "drug": "mesna",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 45,
+  "quote": "7.4.11 Mesna T"
+ },
+ {
+  "number": "7.4.12",
+  "name": "Midazolam",
+  "drug": "midazolam",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 45,
+  "quote": "7.4.12 Midazolam** S,T"
+ },
+ {
+  "number": "7.4.13",
+  "name": "Morphine*",
+  "drug": "morphine",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 45,
+  "quote": "7.4.13 Morphine*** S,T"
+ },
+ {
+  "number": "7.4.14",
+  "name": "Ondansetron**",
+  "drug": "ondansetron",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 45,
+  "quote": "7.4.14 Ondansetron**** S,T"
+ },
+ {
+  "number": "7.4.15",
+  "name": "Tramadol",
+  "drug": "tramadol",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 46,
+  "quote": "7.4.15 Tramadol* S,T"
+ },
+ {
+  "number": "7.4.16",
+  "name": "Zoledronic acid",
+  "drug": "zoledronic acid",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 46,
+  "quote": "7.4.16 Zoledronic acid T"
+ },
+ {
+  "number": "8.1.1",
+  "name": "Erythropoietin",
+  "drug": "erythropoietin",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 46,
+  "quote": "8.1.1 Erythropoietin S,T"
+ },
+ {
+  "number": "8.1.3",
+  "name": "Ferrous Salt (A)+ Folic acid (B)",
+  "drug": "ferrous salt + folic acid",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 46,
+  "quote": "8.1.3 Ferrous Salt (A)+ Folic acid (B) P,S,T"
+ },
+ {
+  "number": "8.1.4",
+  "name": "Folic Acid",
+  "drug": "folic acid",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 47,
+  "quote": "8.1.4 Folic Acid P,S,T"
+ },
+ {
+  "number": "8.1.5",
+  "name": "Hydroxocobalamin",
+  "drug": "hydroxocobalamin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 47,
+  "quote": "8.1.5 Hydroxocobalamin P,S,T"
+ },
+ {
+  "number": "8.1.6",
+  "name": "Hydroxyurea",
+  "drug": "hydroxyurea",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 47,
+  "quote": "8.1.6 Hydroxyurea* S,T"
+ },
+ {
+  "number": "8.1.7",
+  "name": "Iron sucrose",
+  "drug": "iron sucrose",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 47,
+  "quote": "8.1.7 Iron sucrose S,T"
+ },
+ {
+  "number": "8.2.1",
+  "name": "Enoxaparin",
+  "drug": "enoxaparin",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 47,
+  "quote": "8.2.1 Enoxaparin** S,T"
+ },
+ {
+  "number": "8.2.2",
+  "name": "Heparin*",
+  "drug": "heparin",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 47,
+  "quote": "8.2.2 Heparin*** S,T"
+ },
+ {
+  "number": "8.2.3",
+  "name": "Phytomenadione (Vitamin K1)",
+  "drug": "phytomenadione",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 47,
+  "quote": "8.2.3 Phytomenadione (Vitamin K1) P,S,T"
+ },
+ {
+  "number": "8.2.4",
+  "name": "Protamine Sulphate",
+  "drug": "protamine",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 47,
+  "quote": "8.2.4 Protamine Sulphate S,T"
+ },
+ {
+  "number": "8.2.5",
+  "name": "Tranexamic acid",
+  "drug": "tranexamic acid",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 47,
+  "quote": "8.2.5 Tranexamic acid P,S,T"
+ },
+ {
+  "number": "8.2.6",
+  "name": "Warfarin",
+  "drug": "warfarin",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 48,
+  "quote": "8.2.6 Warfarin S,T"
+ },
+ {
+  "number": "9.1.1",
+  "name": "Fresh frozen plasma",
+  "drug": "fresh frozen plasma",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 48,
+  "quote": "9.1.1 Fresh frozen plasma S,T"
+ },
+ {
+  "number": "9.1.2",
+  "name": "Platelet rich plasma/ Platelet concentrates",
+  "drug": "platelet rich plasma/ platelet concentrates",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 48,
+  "quote": "9.1.2 Platelet rich plasma/ Platelet concentrates S,T"
+ },
+ {
+  "number": "9.1.3",
+  "name": "Red blood cells/ Packed RBCs",
+  "drug": "red blood cells/ packed rbcs",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 48,
+  "quote": "9.1.3 Red blood cells/ Packed RBCs S,T"
+ },
+ {
+  "number": "9.1.4",
+  "name": "Whole blood",
+  "drug": "whole blood",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 48,
+  "quote": "9.1.4 Whole blood S,T"
+ },
+ {
+  "number": "9.2.1",
+  "name": "Dextran-40",
+  "drug": "dextran-40",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 49,
+  "quote": "9.2.1 Dextran-40 S,T"
+ },
+ {
+  "number": "9.3.1",
+  "name": "Coagulation factor IX",
+  "drug": "coagulation factor ix",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 49,
+  "quote": "9.3.1 Coagulation factor IX S,T"
+ },
+ {
+  "number": "9.3.2",
+  "name": "Coagulation factor VIII",
+  "drug": "coagulation factor viii",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 49,
+  "quote": "9.3.2 Coagulation factor VIII S,T"
+ },
+ {
+  "number": "9.3.3",
+  "name": "Cryoprecipitate",
+  "drug": "cryoprecipitate",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 49,
+  "quote": "9.3.3 Cryoprecipitate S,T"
+ },
+ {
+  "number": "10.1.1",
+  "name": "Diltiazem",
+  "drug": "diltiazem",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 50,
+  "quote": "10.1.1 Diltiazem S, T"
+ },
+ {
+  "number": "10.1.2",
+  "name": "Glyceryl trinitrate",
+  "drug": "nitroglycerin",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 50,
+  "quote": "10.1.2 Glyceryl trinitrate S,T"
+ },
+ {
+  "number": "10.1.3",
+  "name": "Isosorbide dinitrate",
+  "drug": "isosorbide dinitrate",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 50,
+  "quote": "10.1.3 Isosorbide dinitrate P,S,T"
+ },
+ {
+  "number": "10.1.4",
+  "name": "Metoprolol",
+  "drug": "metoprolol",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 50,
+  "quote": "10.1.4 Metoprolol S,T"
+ },
+ {
+  "number": "10.2.1",
+  "name": "Adenosine",
+  "drug": "adenosine",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 51,
+  "quote": "10.2.1 Adenosine S,T"
+ },
+ {
+  "number": "10.2.2",
+  "name": "Amiodarone",
+  "drug": "amiodarone",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 51,
+  "quote": "10.2.2 Amiodarone S,T"
+ },
+ {
+  "number": "10.2.3",
+  "name": "Digoxin",
+  "drug": "digoxin",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 51,
+  "quote": "10.2.3 Digoxin* S,T"
+ },
+ {
+  "number": "10.2.4",
+  "name": "Esmolol",
+  "drug": "esmolol",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 51,
+  "quote": "10.2.4 Esmolol S,T"
+ },
+ {
+  "number": "10.2.5",
+  "name": "Lignocaine",
+  "drug": "lidocaine",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 51,
+  "quote": "10.2.5 Lignocaine** S,T"
+ },
+ {
+  "number": "10.2.6",
+  "name": "Verapamil",
+  "drug": "verapamil",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 51,
+  "quote": "10.2.6 Verapamil S,T"
+ },
+ {
+  "number": "10.3.1",
+  "name": "Amlodipine",
+  "drug": "amlodipine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 51,
+  "quote": "10.3.1 Amlodipine P,S,T"
+ },
+ {
+  "number": "10.3.2",
+  "name": "Enalapril",
+  "drug": "enalapril",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 52,
+  "quote": "10.3.2 Enalapril P,S,T"
+ },
+ {
+  "number": "10.3.3",
+  "name": "Hydrochlorothiazide",
+  "drug": "hydrochlorothiazide",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 52,
+  "quote": "10.3.3 Hydrochlorothiazide * P,S,T"
+ },
+ {
+  "number": "10.3.4",
+  "name": "Labetalol",
+  "drug": "labetalol",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 52,
+  "quote": "10.3.4 Labetalol P,S,T"
+ },
+ {
+  "number": "10.3.5",
+  "name": "Ramipril",
+  "drug": "ramipril",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 52,
+  "quote": "10.3.5 Ramipril P,S,T"
+ },
+ {
+  "number": "10.3.6",
+  "name": "Sodium nitroprusside",
+  "drug": "nitroprusside",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 52,
+  "quote": "10.3.6 Sodium nitroprusside S, T"
+ },
+ {
+  "number": "10.3.7",
+  "name": "Telmisartan",
+  "drug": "telmisartan",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 52,
+  "quote": "10.3.7 Telmisartan P,S,T"
+ },
+ {
+  "number": "10.4.1",
+  "name": "Digoxin",
+  "drug": "digoxin",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 52,
+  "quote": "10.4.1 Digoxin** S,T"
+ },
+ {
+  "number": "10.4.2",
+  "name": "Dobutamine",
+  "drug": "dobutamine",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 53,
+  "quote": "10.4.2 Dobutamine S,T"
+ },
+ {
+  "number": "10.4.3",
+  "name": "Dopamine",
+  "drug": "dopamine",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 53,
+  "quote": "10.4.3 Dopamine S,T"
+ },
+ {
+  "number": "10.4.4",
+  "name": "Noradrenaline",
+  "drug": "noradrenaline",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 53,
+  "quote": "10.4.4 Noradrenaline S,T"
+ },
+ {
+  "number": "10.4.5",
+  "name": "Spironolactone",
+  "drug": "spironolactone",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 53,
+  "quote": "10.4.5 Spironolactone* P,S,T"
+ },
+ {
+  "number": "10.5.1",
+  "name": "Acetylsalicylic acid",
+  "drug": "aspirin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 53,
+  "quote": "10.5.1 Acetylsalicylic acid** P,S,T"
+ },
+ {
+  "number": "10.5.2",
+  "name": "Clopidogrel",
+  "drug": "clopidogrel",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 54,
+  "quote": "10.5.2 Clopidogrel P,S,T"
+ },
+ {
+  "number": "10.5.3",
+  "name": "Dabigatran",
+  "drug": "dabigatran",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 54,
+  "quote": "10.5.3 Dabigatran S, T"
+ },
+ {
+  "number": "10.5.4",
+  "name": "Enoxaparin",
+  "drug": "enoxaparin",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 54,
+  "quote": "10.5.4 Enoxaparin* S,T"
+ },
+ {
+  "number": "10.5.5",
+  "name": "Heparin",
+  "drug": "heparin",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 54,
+  "quote": "10.5.5 Heparin** S,T"
+ },
+ {
+  "number": "10.5.6",
+  "name": "Streptokinase",
+  "drug": "streptokinase",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 54,
+  "quote": "10.5.6 Streptokinase S,T"
+ },
+ {
+  "number": "10.5.7",
+  "name": "Tenecteplase",
+  "drug": "tenecteplase",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 54,
+  "quote": "10.5.7 Tenecteplase S,T"
+ },
+ {
+  "number": "10.6.1",
+  "name": "Atorvastatin",
+  "drug": "atorvastatin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 54,
+  "quote": "10.6.1 Atorvastatin P,S,T"
+ },
+ {
+  "number": "11.1.1",
+  "name": "Clotrimazole",
+  "drug": "clotrimazole",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 55,
+  "quote": "11.1.1 Clotrimazole* P,S,T"
+ },
+ {
+  "number": "11.2.1",
+  "name": "Framycetin",
+  "drug": "framycetin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 55,
+  "quote": "11.2.1 Framycetin P,S,T"
+ },
+ {
+  "number": "11.2.2",
+  "name": "Fusidic acid",
+  "drug": "fusidic acid",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 55,
+  "quote": "11.2.2 Fusidic acid P,S,T"
+ },
+ {
+  "number": "11.2.3",
+  "name": "Silver sulphadiazine",
+  "drug": "silver sulphadiazine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 55,
+  "quote": "11.2.3 Silver sulphadiazine P,S,T"
+ },
+ {
+  "number": "11.3.1",
+  "name": "Betamethasone valerate",
+  "drug": "betamethasone valerate",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 55,
+  "quote": "11.3.1 Betamethasone valerate P,S,T"
+ },
+ {
+  "number": "11.3.2",
+  "name": "Calamine",
+  "drug": "calamine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 56,
+  "quote": "11.3.2 Calamine P,S,T"
+ },
+ {
+  "number": "11.4.1",
+  "name": "Benzoyl peroxide",
+  "drug": "benzoyl peroxide",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 56,
+  "quote": "11.4.1 Benzoyl peroxide P,S,T"
+ },
+ {
+  "number": "11.4.2",
+  "name": "Coal tar (A) + Salicylic Acid (B)",
+  "drug": "coal tar + salicylic acid",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 56,
+  "quote": "11.4.2 Coal tar (A) + Salicylic Acid (B) P,S,T"
+ },
+ {
+  "number": "11.4.3",
+  "name": "Podophyllin resin",
+  "drug": "podophyllin resin",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 56,
+  "quote": "11.4.3 Podophyllin resin S,T"
+ },
+ {
+  "number": "11.4.4",
+  "name": "Salicylic acid",
+  "drug": "salicylic acid",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 56,
+  "quote": "11.4.4 Salicylic acid P,S,T"
+ },
+ {
+  "number": "11.5.1",
+  "name": "Permethrin",
+  "drug": "permethrin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 56,
+  "quote": "11.5.1 Permethrin P,S,T"
+ },
+ {
+  "number": "11.6.1",
+  "name": "Glycerin/glycerol (as mentioned in IP)",
+  "drug": "glycerin/glycerol",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 56,
+  "quote": "11.6.1 Glycerin/glycerol (as mentioned in IP) P,S,T"
+ },
+ {
+  "number": "12.1.1",
+  "name": "Fluorescein",
+  "drug": "fluorescein",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 57,
+  "quote": "12.1.1 Fluorescein S,T"
+ },
+ {
+  "number": "12.1.2",
+  "name": "Proparacaine",
+  "drug": "proparacaine",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 57,
+  "quote": "12.1.2 Proparacaine* S,T"
+ },
+ {
+  "number": "12.1.3",
+  "name": "Tropicamide",
+  "drug": "tropicamide",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 57,
+  "quote": "12.1.3 Tropicamide** S,T"
+ },
+ {
+  "number": "12.2.1",
+  "name": "Barium sulphate",
+  "drug": "barium sulphate",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 57,
+  "quote": "12.2.1 Barium sulphate S,T"
+ },
+ {
+  "number": "12.2.2",
+  "name": "Gadobenate dimeglumine",
+  "drug": "gadobenate dimeglumine",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 57,
+  "quote": "12.2.2 Gadobenate dimeglumine T"
+ },
+ {
+  "number": "12.2.3",
+  "name": "Iohexol",
+  "drug": "iohexol",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 57,
+  "quote": "12.2.3 Iohexol S,T"
+ },
+ {
+  "number": "12.2.4",
+  "name": "Meglumine diatrizoate",
+  "drug": "meglumine diatrizoate",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 57,
+  "quote": "12.2.4 Meglumine diatrizoate S,T"
+ },
+ {
+  "number": "13.1",
+  "name": "Haemodialysis fluid",
+  "drug": "haemodialysis fluid",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 58,
+  "quote": "13.1 Haemodialysis fluid S,T"
+ },
+ {
+  "number": "13.2",
+  "name": "Peritoneal dialysis solution",
+  "drug": "peritoneal dialysis solution",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 58,
+  "quote": "13.2 Peritoneal dialysis solution S,T"
+ },
+ {
+  "number": "14.1.1",
+  "name": "Chlorhexidine",
+  "drug": "chlorhexidine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 58,
+  "quote": "14.1.1 Chlorhexidine P,S,T"
+ },
+ {
+  "number": "14.1.2",
+  "name": "Ethyl alcohol (Denatured)",
+  "drug": "ethyl alcohol",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 58,
+  "quote": "14.1.2 Ethyl alcohol (Denatured) P,S,T"
+ },
+ {
+  "number": "14.1.3",
+  "name": "Hydrogen peroxide",
+  "drug": "hydrogen peroxide",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 58,
+  "quote": "14.1.3 Hydrogen peroxide P,S,T"
+ },
+ {
+  "number": "14.1.4",
+  "name": "Methylrosanilinium chloride (Gentian Violet) 14.1.5 Povidone iodine",
+  "drug": "methylrosanilinium chloride 14.1.5 povidone iodine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 58,
+  "quote": "14.1.4 Methylrosanilinium chloride (Gentian Violet) 14.1.5 Povidone iodine* P,S,T"
+ },
+ {
+  "number": "14.2.1",
+  "name": "Glutaraldehyde",
+  "drug": "glutaraldehyde",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 59,
+  "quote": "14.2.1 Glutaraldehyde S,T"
+ },
+ {
+  "number": "14.2.2",
+  "name": "Potassium permanganate",
+  "drug": "permanganate",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 59,
+  "quote": "14.2.2 Potassium permanganate P,S,T"
+ },
+ {
+  "number": "15.1",
+  "name": "Furosemide",
+  "drug": "furosemide",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 59,
+  "quote": "15.1 Furosemide P,S,T"
+ },
+ {
+  "number": "15.2",
+  "name": "Hydrochlorothiazide",
+  "drug": "hydrochlorothiazide",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 59,
+  "quote": "15.2 Hydrochlorothiazide * P,S,T"
+ },
+ {
+  "number": "15.3",
+  "name": "Mannitol",
+  "drug": "mannitol",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 59,
+  "quote": "15.3 Mannitol P,S,T"
+ },
+ {
+  "number": "15.4",
+  "name": "Spironolactone",
+  "drug": "spironolactone",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 59,
+  "quote": "15.4 Spironolactone** P,S,T"
+ },
+ {
+  "number": "16.1",
+  "name": "Budesonide",
+  "drug": "budesonide",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 60,
+  "quote": "16.1 Budesonide* P,S,T"
+ },
+ {
+  "number": "16.2",
+  "name": "Ciprofloxacin",
+  "drug": "ciprofloxacin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 60,
+  "quote": "16.2 Ciprofloxacin** P,S,T"
+ },
+ {
+  "number": "16.3",
+  "name": "Clotrimazole*",
+  "drug": "clotrimazole",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 60,
+  "quote": "16.3 Clotrimazole*** P,S,T"
+ },
+ {
+  "number": "16.4",
+  "name": "Xylometazoline",
+  "drug": "xylometazoline",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 60,
+  "quote": "16.4 Xylometazoline P,S,T"
+ },
+ {
+  "number": "17.1.1",
+  "name": "Omeprazole",
+  "drug": "omeprazole",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 61,
+  "quote": "17.1.1 Omeprazole P,S,T"
+ },
+ {
+  "number": "17.1.2",
+  "name": "Pantoprazole",
+  "drug": "pantoprazole",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 61,
+  "quote": "17.1.2 Pantoprazole S,T"
+ },
+ {
+  "number": "17.2.1",
+  "name": "Domperidone",
+  "drug": "domperidone",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 61,
+  "quote": "17.2.1 Domperidone P,S,T"
+ },
+ {
+  "number": "17.2.2",
+  "name": "Metoclopramide",
+  "drug": "metoclopramide",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 61,
+  "quote": "17.2.2 Metoclopramide* P,S,T"
+ },
+ {
+  "number": "17.2.3",
+  "name": "Ondansetron",
+  "drug": "ondansetron",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 61,
+  "quote": "17.2.3 Ondansetron* S,T"
+ },
+ {
+  "number": "17.3.1",
+  "name": "S,",
+  "drug": "s",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 62,
+  "quote": "17.3.1 S, T"
+ },
+ {
+  "number": "17.4.1",
+  "name": "Dicyclomine",
+  "drug": "dicyclomine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 62,
+  "quote": "17.4.1 Dicyclomine P,S,T"
+ },
+ {
+  "number": "17.4.2",
+  "name": "Hyoscine butyl bromide",
+  "drug": "hyoscine butyl",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 62,
+  "quote": "17.4.2 Hyoscine butyl bromide P,S,T"
+ },
+ {
+  "number": "17.5.1",
+  "name": "Bisacodyl",
+  "drug": "bisacodyl",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 62,
+  "quote": "17.5.1 Bisacodyl P,S,T"
+ },
+ {
+  "number": "17.5.2",
+  "name": "Ispaghula",
+  "drug": "ispaghula",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 62,
+  "quote": "17.5.2 Ispaghula P,S,T"
+ },
+ {
+  "number": "17.5.3",
+  "name": "Lactulose",
+  "drug": "lactulose",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 63,
+  "quote": "17.5.3 Lactulose* S,T"
+ },
+ {
+  "number": "17.6.1",
+  "name": "Oral rehydration salts",
+  "drug": "ors",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 63,
+  "quote": "17.6.1 Oral rehydration salts** P,S,T"
+ },
+ {
+  "number": "17.6.2",
+  "name": "Zinc Sulphate",
+  "drug": "zinc sulphate",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 63,
+  "quote": "17.6.2 Zinc Sulphate P,S,T"
+ },
+ {
+  "number": "17.7.1",
+  "name": "Somatostatin",
+  "drug": "somatostatin",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 63,
+  "quote": "17.7.1 Somatostatin T"
+ },
+ {
+  "number": "18.1.1",
+  "name": "Dexamethasone",
+  "drug": "dexamethasone",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 64,
+  "quote": "18.1.1 Dexamethasone* S,T"
+ },
+ {
+  "number": "18.1.2",
+  "name": "Fludrocortisone",
+  "drug": "fludrocortisone",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 64,
+  "quote": "18.1.2 Fludrocortisone S,T"
+ },
+ {
+  "number": "18.1.3",
+  "name": "Hydrocortisone",
+  "drug": "hydrocortisone",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 64,
+  "quote": "18.1.3 Hydrocortisone** P,S,T"
+ },
+ {
+  "number": "18.1.4",
+  "name": "Methylprednisolone *",
+  "drug": "methylprednisolone",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 64,
+  "quote": "18.1.4 Methylprednisolone *** S,T"
+ },
+ {
+  "number": "18.1.5",
+  "name": "Prednisolone",
+  "drug": "prednisolone",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 65,
+  "quote": "18.1.5 Prednisolone* P,S,T"
+ },
+ {
+  "number": "18.4.1",
+  "name": "Clomiphene citrate",
+  "drug": "clomiphene",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 67,
+  "quote": "18.4.1 Clomiphene citrate T"
+ },
+ {
+  "number": "18.4.2",
+  "name": "Human chorionic gonadotropin",
+  "drug": "human chorionic gonadotropin",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 67,
+  "quote": "18.4.2 Human chorionic gonadotropin S,T"
+ },
+ {
+  "number": "18.5.1",
+  "name": "Medroxyprogesterone acetate",
+  "drug": "medroxyprogesterone",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 68,
+  "quote": "18.5.1 Medroxyprogesterone acetate P,S,T"
+ },
+ {
+  "number": "18.5.2",
+  "name": "Norethisterone",
+  "drug": "norethisterone",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 68,
+  "quote": "18.5.2 Norethisterone P,S,T"
+ },
+ {
+  "number": "18.6.1",
+  "name": "Carbimazole",
+  "drug": "carbimazole",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 68,
+  "quote": "18.6.1 Carbimazole P,S,T"
+ },
+ {
+  "number": "18.6.2",
+  "name": "Levothyroxine",
+  "drug": "levothyroxine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 68,
+  "quote": "18.6.2 Levothyroxine P,S,T"
+ },
+ {
+  "number": "19.2.1",
+  "name": "Anti-rabies immunoglobulin",
+  "drug": "anti-rabies immunoglobulin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 69,
+  "quote": "19.2.1 Anti-rabies immunoglobulin P,S,T"
+ },
+ {
+  "number": "19.2.2",
+  "name": "Anti-tetanus immunoglobulin",
+  "drug": "anti-tetanus immunoglobulin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 69,
+  "quote": "19.2.2 Anti-tetanus immunoglobulin P,S,T"
+ },
+ {
+  "number": "19.2.3",
+  "name": "Anti-D immunoglobulin",
+  "drug": "anti-d immunoglobulin",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 69,
+  "quote": "19.2.3 Anti-D immunoglobulin S,T"
+ },
+ {
+  "number": "19.2.4",
+  "name": "Diphtheria antitoxin",
+  "drug": "diphtheria antitoxin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 69,
+  "quote": "19.2.4 Diphtheria antitoxin P,S,T"
+ },
+ {
+  "number": "19.2.5",
+  "name": "Hepatitis B immunoglobulin",
+  "drug": "hepatitis b immunoglobulin",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 69,
+  "quote": "19.2.5 Hepatitis B immunoglobulin S,T"
+ },
+ {
+  "number": "19.2.6",
+  "name": "Human normal immunoglobulin",
+  "drug": "human normal immunoglobulin",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 69,
+  "quote": "19.2.6 Human normal immunoglobulin T"
+ },
+ {
+  "number": "19.3.1",
+  "name": "BCG vaccine",
+  "drug": "bcg vaccine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 70,
+  "quote": "19.3.1 BCG vaccine P,S,T"
+ },
+ {
+  "number": "19.3.2",
+  "name": "DPT+ Hib+ Hep B vaccine",
+  "drug": "dpt+ hib+ hep b vaccine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 70,
+  "quote": "19.3.2 DPT+ Hib+ Hep B vaccine P,S,T"
+ },
+ {
+  "number": "19.3.3",
+  "name": "DPT vaccine",
+  "drug": "dpt vaccine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 70,
+  "quote": "19.3.3 DPT vaccine P,S,T"
+ },
+ {
+  "number": "19.3.4",
+  "name": "Hepatitis B vaccine",
+  "drug": "hepatitis b vaccine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 70,
+  "quote": "19.3.4 Hepatitis B vaccine P,S,T"
+ },
+ {
+  "number": "19.3.5",
+  "name": "Japanese encephalitis vaccine",
+  "drug": "japanese encephalitis vaccine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 70,
+  "quote": "19.3.5 Japanese encephalitis vaccine P,S,T"
+ },
+ {
+  "number": "19.3.6",
+  "name": "Measles vaccine",
+  "drug": "measles vaccine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 71,
+  "quote": "19.3.6 Measles vaccine P,S,T"
+ },
+ {
+  "number": "19.3.7",
+  "name": "Oral poliomyelitis vaccine",
+  "drug": "oral poliomyelitis vaccine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 71,
+  "quote": "19.3.7 Oral poliomyelitis vaccine P,S,T"
+ },
+ {
+  "number": "19.3.8",
+  "name": "Rotavirus vaccine",
+  "drug": "rotavirus vaccine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 71,
+  "quote": "19.3.8 Rotavirus vaccine P,S,T"
+ },
+ {
+  "number": "19.3.9",
+  "name": "Tetanus toxoid",
+  "drug": "tetanus toxoid",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 71,
+  "quote": "19.3.9 Tetanus toxoid P,S,T"
+ },
+ {
+  "number": "19.4.1",
+  "name": "Rabies vaccine",
+  "drug": "rabies vaccine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 71,
+  "quote": "19.4.1 Rabies vaccine P,S,T"
+ },
+ {
+  "number": "20.1",
+  "name": "Alprostadil",
+  "drug": "alprostadil",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 71,
+  "quote": "20.1 Alprostadil S,T"
+ },
+ {
+  "number": "20.2",
+  "name": "Caffeine",
+  "drug": "caffeine",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 71,
+  "quote": "20.2 Caffeine S,T"
+ },
+ {
+  "number": "20.3",
+  "name": "Surfactant",
+  "drug": "surfactant",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 71,
+  "quote": "20.3 Surfactant S,T"
+ },
+ {
+  "number": "21.1.1",
+  "name": "Acyclovir",
+  "drug": "acyclovir",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 72,
+  "quote": "21.1.1 Acyclovir* P,S,T"
+ },
+ {
+  "number": "21.1.2",
+  "name": "Ciprofloxacin",
+  "drug": "ciprofloxacin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 72,
+  "quote": "21.1.2 Ciprofloxacin** P,S,T"
+ },
+ {
+  "number": "21.1.3",
+  "name": "Natamycin",
+  "drug": "natamycin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 72,
+  "quote": "21.1.3 Natamycin P,S,T"
+ },
+ {
+  "number": "21.1.4",
+  "name": "Povidone iodine*",
+  "drug": "povidone iodine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 72,
+  "quote": "21.1.4 Povidone iodine*** P,S,T"
+ },
+ {
+  "number": "21.2.1",
+  "name": "Prednisolone**",
+  "drug": "prednisolone",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 72,
+  "quote": "21.2.1 Prednisolone**** P,S,T"
+ },
+ {
+  "number": "21.3.1",
+  "name": "Proparacaine",
+  "drug": "proparacaine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 73,
+  "quote": "21.3.1 Proparacaine* P,S,T"
+ },
+ {
+  "number": "21.4.1",
+  "name": "Acetazolamide",
+  "drug": "acetazolamide",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 73,
+  "quote": "21.4.1 Acetazolamide P,S,T"
+ },
+ {
+  "number": "21.4.2",
+  "name": "Latanoprost",
+  "drug": "latanoprost",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 73,
+  "quote": "21.4.2 Latanoprost P,S,T"
+ },
+ {
+  "number": "21.4.3",
+  "name": "Pilocarpine",
+  "drug": "pilocarpine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 73,
+  "quote": "21.4.3 Pilocarpine P,S,T"
+ },
+ {
+  "number": "21.4.4",
+  "name": "Timolol",
+  "drug": "timolol",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 73,
+  "quote": "21.4.4 Timolol P,S,T"
+ },
+ {
+  "number": "21.5.1",
+  "name": "Atropine",
+  "drug": "atropine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 73,
+  "quote": "21.5.1 Atropine** P,S,T"
+ },
+ {
+  "number": "21.5.2",
+  "name": "Homatropine",
+  "drug": "homatropine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 74,
+  "quote": "21.5.2 Homatropine P,S,T"
+ },
+ {
+  "number": "21.5.3",
+  "name": "Phenylephrine",
+  "drug": "phenylephrine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 74,
+  "quote": "21.5.3 Phenylephrine P,S,T"
+ },
+ {
+  "number": "21.5.4",
+  "name": "Tropicamide",
+  "drug": "tropicamide",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 74,
+  "quote": "21.5.4 Tropicamide* P,S,T"
+ },
+ {
+  "number": "21.6.1",
+  "name": "Carboxymethyl cellulose",
+  "drug": "carboxymethyl cellulose",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 74,
+  "quote": "21.6.1 Carboxymethyl cellulose P,S,T"
+ },
+ {
+  "number": "21.6.2",
+  "name": "Hydroxypropyl methylcellulose",
+  "drug": "hydroxypropyl methylcellulose",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 74,
+  "quote": "21.6.2 Hydroxypropyl methylcellulose T"
+ },
+ {
+  "number": "22.1.1",
+  "name": "Dinoprostone",
+  "drug": "dinoprostone",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 74,
+  "quote": "22.1.1 Dinoprostone S,T"
+ },
+ {
+  "number": "22.1.2",
+  "name": "Methylergometrine",
+  "drug": "methylergometrine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 74,
+  "quote": "22.1.2 Methylergometrine P,S,T"
+ },
+ {
+  "number": "22.1.3",
+  "name": "Mifepristone",
+  "drug": "mifepristone",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 75,
+  "quote": "22.1.3 Mifepristone P,S,T"
+ },
+ {
+  "number": "22.1.4",
+  "name": "Misoprostol",
+  "drug": "misoprostol",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 75,
+  "quote": "22.1.4 Misoprostol P,S,T"
+ },
+ {
+  "number": "22.1.5",
+  "name": "Oxytocin",
+  "drug": "oxytocin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 75,
+  "quote": "22.1.5 Oxytocin P,S,T"
+ },
+ {
+  "number": "22.2.1",
+  "name": "Betamethasone",
+  "drug": "betamethasone",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 75,
+  "quote": "22.2.1 Betamethasone P,S,T"
+ },
+ {
+  "number": "22.2.2",
+  "name": "Nifedipine",
+  "drug": "nifedipine",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 75,
+  "quote": "22.2.2 Nifedipine S,T"
+ },
+ {
+  "number": "23.1.1",
+  "name": "Clozapine",
+  "drug": "clozapine",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 75,
+  "quote": "23.1.1 Clozapine T"
+ },
+ {
+  "number": "23.1.2",
+  "name": "Fluphenazine",
+  "drug": "fluphenazine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 75,
+  "quote": "23.1.2 Fluphenazine P,S,T"
+ },
+ {
+  "number": "23.1.3",
+  "name": "Haloperidol",
+  "drug": "haloperidol",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 76,
+  "quote": "23.1.3 Haloperidol* S,T"
+ },
+ {
+  "number": "23.1.4",
+  "name": "Risperidone",
+  "drug": "risperidone",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 76,
+  "quote": "23.1.4 Risperidone P,S,T"
+ },
+ {
+  "number": "23.3.1",
+  "name": "Clonazepam",
+  "drug": "clonazepam",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 78,
+  "quote": "23.3.1 Clonazepam P,S,T"
+ },
+ {
+  "number": "23.3.2",
+  "name": "Zolpidem",
+  "drug": "zolpidem",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 78,
+  "quote": "23.3.2 Zolpidem P,S,T"
+ },
+ {
+  "number": "23.4.1",
+  "name": "Clomipramine",
+  "drug": "clomipramine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 78,
+  "quote": "23.4.1 Clomipramine P,S,T"
+ },
+ {
+  "number": "23.4.2",
+  "name": "Fluoxetine",
+  "drug": "fluoxetine",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 78,
+  "quote": "23.4.2 Fluoxetine* S,T"
+ },
+ {
+  "number": "23.5.1",
+  "name": "Buprenorphine",
+  "drug": "buprenorphine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 79,
+  "quote": "23.5.1 Buprenorphine P,S,T"
+ },
+ {
+  "number": "23.5.2",
+  "name": "Buprenorphine (A) + Naloxone (B)",
+  "drug": "buprenorphine + naloxone",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 79,
+  "quote": "23.5.2 Buprenorphine (A) + Naloxone (B) P,S,T"
+ },
+ {
+  "number": "24.1.1",
+  "name": "Budesonide",
+  "drug": "budesonide",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 79,
+  "quote": "24.1.1 Budesonide* P,S,T"
+ },
+ {
+  "number": "24.1.2",
+  "name": "Budesonide (A) + Formoterol (B)",
+  "drug": "budesonide + formoterol",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 80,
+  "quote": "24.1.2 Budesonide (A) + Formoterol (B) P,S,T"
+ },
+ {
+  "number": "24.1.3",
+  "name": "Hydrocortisone",
+  "drug": "hydrocortisone",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 80,
+  "quote": "24.1.3 Hydrocortisone* P,S,T"
+ },
+ {
+  "number": "24.1.4",
+  "name": "Ipratropium",
+  "drug": "ipratropium",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 80,
+  "quote": "24.1.4 Ipratropium P,S,T"
+ },
+ {
+  "number": "24.1.5",
+  "name": "Montelukast",
+  "drug": "montelukast",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 80,
+  "quote": "24.1.5 Montelukast S,T"
+ },
+ {
+  "number": "24.1.6",
+  "name": "Salbutamol",
+  "drug": "salbutamol",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 80,
+  "quote": "24.1.6 Salbutamol P,S,T"
+ },
+ {
+  "number": "24.1.7",
+  "name": "Tiotropium",
+  "drug": "tiotropium",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 81,
+  "quote": "24.1.7 Tiotropium P,S,T"
+ },
+ {
+  "number": "25.1.1",
+  "name": "Glucose",
+  "drug": "glucose",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 81,
+  "quote": "25.1.1 Glucose* P,S,T"
+ },
+ {
+  "number": "25.1.2",
+  "name": "Glucose(A) + Sodium chloride (B)",
+  "drug": "glucose + sodium chloride",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 81,
+  "quote": "25.1.2 Glucose(A) + Sodium chloride (B) P,S,T"
+ },
+ {
+  "number": "25.1.3",
+  "name": "Oral rehydration salts",
+  "drug": "ors",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 81,
+  "quote": "25.1.3 Oral rehydration salts** P,S,T"
+ },
+ {
+  "number": "25.1.4",
+  "name": "Potassium chloride",
+  "drug": "potassium chloride",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 81,
+  "quote": "25.1.4 Potassium chloride S,T"
+ },
+ {
+  "number": "25.1.5",
+  "name": "Ringer lactate",
+  "drug": "ringer lactate",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 82,
+  "quote": "25.1.5 Ringer lactate P,S,T"
+ },
+ {
+  "number": "25.1.6",
+  "name": "Sodium bicarbonate",
+  "drug": "bicarbonate",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 82,
+  "quote": "25.1.6 Sodium bicarbonate P,S,T"
+ },
+ {
+  "number": "25.1.7",
+  "name": "Sodium chloride",
+  "drug": "sodium chloride",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 82,
+  "quote": "25.1.7 Sodium chloride S,T"
+ },
+ {
+  "number": "25.2.1",
+  "name": "Water for Injection",
+  "drug": "water for injection",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 82,
+  "quote": "25.2.1 Water for Injection P,S,T"
+ },
+ {
+  "number": "26.1",
+  "name": "Ascorbic acid (Vitamin C)",
+  "drug": "ascorbic acid",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 82,
+  "quote": "26.1 Ascorbic acid (Vitamin C) P,S,T"
+ },
+ {
+  "number": "26.2",
+  "name": "Calcium carbonate",
+  "drug": "carbonate",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 82,
+  "quote": "26.2 Calcium carbonate P,S,T"
+ },
+ {
+  "number": "26.3",
+  "name": "Calcium gluconate",
+  "drug": "gluconate",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 82,
+  "quote": "26.3 Calcium gluconate* P,S,T"
+ },
+ {
+  "number": "26.4",
+  "name": "Cholecalciferol",
+  "drug": "cholecalciferol",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 82,
+  "quote": "26.4 Cholecalciferol P,S,T"
+ },
+ {
+  "number": "26.5",
+  "name": "Pyridoxine",
+  "drug": "pyridoxine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 83,
+  "quote": "26.5 Pyridoxine P,S,T"
+ },
+ {
+  "number": "26.6",
+  "name": "Riboflavin",
+  "drug": "riboflavin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 83,
+  "quote": "26.6 Riboflavin P,S,T"
+ },
+ {
+  "number": "26.7",
+  "name": "Thiamine",
+  "drug": "thiamine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 83,
+  "quote": "26.7 Thiamine P,S,T"
+ },
+ {
+  "number": "26.8",
+  "name": "Vitamin A",
+  "drug": "vitamin a",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 83,
+  "quote": "26.8 Vitamin A P,S,T"
+ },
+ {
+  "number": "27.1",
+  "name": "Dexamethasone",
+  "drug": "dexamethasone",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 83,
+  "quote": "27.1 Dexamethasone* P,S,T"
+ },
+ {
+  "number": "27.2",
+  "name": "Enoxaparin",
+  "drug": "enoxaparin",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 83,
+  "quote": "27.2 Enoxaparin** S,T"
+ },
+ {
+  "number": "27.3",
+  "name": "Methylprednisolone",
+  "drug": "methylprednisolone",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 84,
+  "quote": "27.3 Methylprednisolone * S,T"
+ },
+ {
+  "number": "27.4",
+  "name": "Paracetamol",
+  "drug": "paracetamol",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 84,
+  "quote": "27.4 Paracetamol** P,S,T"
+ },
+ {
+  "number": "27.5",
+  "name": "Oxygen*",
+  "drug": "oxygen",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 84,
+  "quote": "27.5 Oxygen*** P,S,T"
+ },
+ {
+  "number": "6.1.5",
+  "name": "Ivermectin",
+  "drug": "ivermectin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 104,
+  "quote": "6.1.5 Ivermectin P,S,T"
+ },
+ {
+  "number": "6.4.1",
+  "name": "Amikacin",
+  "drug": "amikacin",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 105,
+  "quote": "6.4.1 Amikacin S,T"
+ },
+ {
+  "number": "6.4.2",
+  "name": "Bedaquiline",
+  "drug": "bedaquiline",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 105,
+  "quote": "6.4.2 Bedaquiline T"
+ },
+ {
+  "number": "6.4.7",
+  "name": "Delamanid",
+  "drug": "delamanid",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 105,
+  "quote": "6.4.7 Delamanid T"
+ },
+ {
+  "number": "6.5.5",
+  "name": "Itraconazole",
+  "drug": "itraconazole",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 105,
+  "quote": "6.5.5 Itraconazole S,T"
+ },
+ {
+  "number": "6.5.6",
+  "name": "Mupirocin",
+  "drug": "mupirocin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 105,
+  "quote": "6.5.6 Mupirocin P,S,T"
+ },
+ {
+  "number": "6.5.8",
+  "name": "Terbinafine",
+  "drug": "terbinafine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 105,
+  "quote": "6.5.8 Terbinafine P,S,T"
+ },
+ {
+  "number": "6.8.1",
+  "name": "Daclatasvir",
+  "drug": "daclatasvir",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 106,
+  "quote": "6.8.1 Daclatasvir S,T"
+ },
+ {
+  "number": "7.1.6",
+  "name": "Bendamustine Hydrochloride",
+  "drug": "bendamustine",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 107,
+  "quote": "7.1.6 Bendamustine Hydrochloride T"
+ },
+ {
+  "number": "7.1.26",
+  "name": "Irinotecan HCI Trihydrate",
+  "drug": "irinotecan hci",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 107,
+  "quote": "7.1.26 Irinotecan HCI Trihydrate T"
+ },
+ {
+  "number": "7.1.28",
+  "name": "Lenalidomide",
+  "drug": "lenalidomide",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 107,
+  "quote": "7.1.28 Lenalidomide T"
+ },
+ {
+  "number": "7.2.3",
+  "name": "Leuprolide acetate",
+  "drug": "leuprolide",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 108,
+  "quote": "7.2.3 Leuprolide acetate T"
+ },
+ {
+  "number": "10.5.3",
+  "name": "Dabigatran",
+  "drug": "dabigatran",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 109,
+  "quote": "10.5.3 Dabigatran S, T"
+ },
+ {
+  "number": "10.5.7",
+  "name": "Tenecteplase",
+  "drug": "tenecteplase",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 109,
+  "quote": "10.5.7 Tenecteplase S,T"
+ },
+ {
+  "number": "18.1.2",
+  "name": "Fludrocortisone",
+  "drug": "fludrocortisone",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 110,
+  "quote": "18.1.2 Fludrocortisone S,T"
+ },
+ {
+  "number": "18.2.3",
+  "name": "Ormeloxifene",
+  "drug": "ormeloxifene",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 110,
+  "quote": "18.2.3 Ormeloxifene P,S,T"
+ },
+ {
+  "number": "19.4.8",
+  "name": "Rotavirus vaccine",
+  "drug": "rotavirus vaccine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 111,
+  "quote": "19.4.8 Rotavirus vaccine P, S, T"
+ },
+ {
+  "number": "21.4.2",
+  "name": "Latanoprost",
+  "drug": "latanoprost",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 112,
+  "quote": "21.4.2 Latanoprost P,S,T"
+ },
+ {
+  "number": "23.5.1",
+  "name": "Buprenorphine",
+  "drug": "buprenorphine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 113,
+  "quote": "23.5.1 Buprenorphine P,S,T"
+ },
+ {
+  "number": "24.1.8",
+  "name": "Montelukast",
+  "drug": "montelukast",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 113,
+  "quote": "24.1.8 Montelukast S,T"
+ },
+ {
+  "number": "1.2.4",
+  "name": "Prilocaine (A) + Lignocaine (B)",
+  "drug": "prilocaine + lignocaine",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 118,
+  "quote": "1.2.4 Prilocaine (A) + Lignocaine (B) T"
+ },
+ {
+  "number": "2.4.3",
+  "name": "Leflunomide",
+  "drug": "leflunomide",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 118,
+  "quote": "2.4.3 Leflunomide S,T"
+ },
+ {
+  "number": "3.3",
+  "name": "Chlorpheniramine",
+  "drug": "chlorpheniramine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 118,
+  "quote": "3.3 Chlorpheniramine P,S,T"
+ },
+ {
+  "number": "4.2.4",
+  "name": "Dimercaprol",
+  "drug": "dimercaprol",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 119,
+  "quote": "4.2.4 Dimercaprol S,T"
+ },
+ {
+  "number": "8.1.30",
+  "name": "Procarbazine",
+  "drug": "procarbazine",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 121,
+  "quote": "8.1.30 Procarbazine T"
+ },
+ {
+  "number": "12.3.6",
+  "name": "Methyldopa",
+  "drug": "methyldopa",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 122,
+  "quote": "12.3.6 Methyldopa P,S,T"
+ },
+ {
+  "number": "12.3.2",
+  "name": "Atenolol",
+  "drug": "atenolol",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 122,
+  "quote": "12.3.2 Atenolol P,S,T"
+ },
+ {
+  "number": "12.5.2",
+  "name": "Alteplase",
+  "drug": "alteplase",
+  "levels": [
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 122,
+  "quote": "12.5.2 Alteplase T"
+ },
+ {
+  "number": "17.1.1",
+  "name": "Cetrimide",
+  "drug": "cetrimide",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 124,
+  "quote": "17.1.1 Cetrimide P,S,T"
+ },
+ {
+  "number": "17.2",
+  "name": "Disinfectants 20 17.2.1 Bleaching powder",
+  "drug": "disinfectants 20 17.2.1 bleaching powder",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 124,
+  "quote": "17.2 Disinfectants 20 17.2.1 Bleaching powder P,S,T"
+ },
+ {
+  "number": "20.1.4",
+  "name": "Sucralfate",
+  "drug": "sucralfate",
+  "levels": [
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 125,
+  "quote": "20.1.4 Sucralfate S,T"
+ },
+ {
+  "number": "20.1.3",
+  "name": "Ranitidine",
+  "drug": "ranitidine",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 125,
+  "quote": "20.1.3 Ranitidine P,S,T"
+ },
+ {
+  "number": "21.3",
+  "name": "Estrogens 24 21.3.1 Ethinylestradiol",
+  "drug": "estrogens 24 21.3.1 ethinylestradiol",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 125,
+  "quote": "21.3 Estrogens 24 21.3.1 Ethinylestradiol P,S,T"
+ },
+ {
+  "number": "25.1.3",
+  "name": "Erythromycin",
+  "drug": "erythromycin",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 126,
+  "quote": "25.1.3 Erythromycin P,S,T"
+ },
+ {
+  "number": "30.5",
+  "name": "Nicotinamide",
+  "drug": "nicotinamide",
+  "levels": [
+   "P",
+   "S",
+   "T"
+  ],
+  "sha256": "17dfa27760a73cee226392109a4e96f2594921431cfd6b7a8acfe8eab5e01533",
+  "page": 127,
+  "quote": "30.5 Nicotinamide P,S,T"
+ }
+]

@@ -3,3 +3,7 @@ defaultTargets = ["Charak"]
 
 [[lean_lib]]
 name = "Charak"
+
+[[lean_exe]]
+name = "charak"
+root = "Charak.Main"

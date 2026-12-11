@@ -16,3 +16,4 @@ class Document:
     modified: str | None = None
     pages: int | None = None
     listed_titles: list[str] = field(default_factory=list)  # every title the ICMR page gives this file
+    current: bool | None = None  # STWs only: True if ICMR's listing page links this file today

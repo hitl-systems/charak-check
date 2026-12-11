@@ -1,0 +1,5274 @@
+[
+ {
+  "name": "Lignocaine",
+  "drug": "lidocaine",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 3,
+  "quote": "1. Lignocaine P,S,T"
+ },
+ {
+  "name": "Diclofenac",
+  "drug": "diclofenac",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 3,
+  "quote": "2. Diclofenac P,S,T"
+ },
+ {
+  "name": "Tablet 650 mg Paracetamol",
+  "drug": "tablet",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 3,
+  "quote": "5. Tablet 650 mg Paracetamol P,S,T"
+ },
+ {
+  "name": "Cetrizine",
+  "drug": "cetirizine",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 3,
+  "quote": "7. Cetrizine P,S,T"
+ },
+ {
+  "name": "Chlorpheniramine",
+  "drug": "chlorpheniramine",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 3,
+  "quote": "8. Chlorpheniramine P,S,T"
+ },
+ {
+  "name": "Albendazole",
+  "drug": "albendazole",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 3,
+  "quote": "9. Albendazole P,S,T"
+ },
+ {
+  "name": "Diethylcarbamazin (Antifilarial)",
+  "drug": "diethylcarbamazine",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 3,
+  "quote": "10. Diethylcarbamazin (Antifilarial) P,S,T"
+ },
+ {
+  "name": "Ciprofloxacin",
+  "drug": "ciprofloxacin",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 3,
+  "quote": "12. Ciprofloxacin P,S,T"
+ },
+ {
+  "name": "Gentamicin",
+  "drug": "gentamicin",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 3,
+  "quote": "14. Gentamicin P,S,T"
+ },
+ {
+  "name": "Metronidazole",
+  "drug": "metronidazole",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 3,
+  "quote": "16. Metronidazole P,S,T"
+ },
+ {
+  "name": "Amoxicillin",
+  "drug": "amoxicillin",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 3,
+  "quote": "18. Amoxicillin P,S,T"
+ },
+ {
+  "name": "Chloroquine",
+  "drug": "chloroquine",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 3,
+  "quote": "21. Chloroquine P,S,T"
+ },
+ {
+  "name": "Primaquine",
+  "drug": "primaquine",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 3,
+  "quote": "22. Primaquine P,S,T"
+ },
+ {
+  "name": "Ferrous salts",
+  "drug": "ferrous salts",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 4,
+  "quote": "26. Ferrous salts P,S,T"
+ },
+ {
+  "name": "Tablet 100 mg elemental iron (A) + 500 Folic acid (B)",
+  "drug": "tablet",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 4,
+  "quote": "29. Tablet 100 mg elemental iron (A) + 500 Folic acid (B) P,S,T"
+ },
+ {
+  "name": "Folic acid",
+  "drug": "folic acid",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 4,
+  "quote": "31. Folic acid P,S,T"
+ },
+ {
+  "name": "Framycetin",
+  "drug": "framycetin",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 4,
+  "quote": "32. Framycetin P,S,T"
+ },
+ {
+  "name": "Ethyl alcohol(Denatured)",
+  "drug": "ethyl alcohol",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 4,
+  "quote": "33. Ethyl alcohol(Denatured) P,S,T"
+ },
+ {
+  "name": "Hydrogen peroxide",
+  "drug": "hydrogen peroxide",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 4,
+  "quote": "34. Hydrogen peroxide P,S,T"
+ },
+ {
+  "name": "Methylrosanilinium chloride(Gentian",
+  "drug": "methylrosanilinium chloride(gentian",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 4,
+  "quote": "35. Methylrosanilinium chloride(Gentian P,S,T"
+ },
+ {
+  "name": "Povidone iodine",
+  "drug": "povidone iodine",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 4,
+  "quote": "36. Povidone iodine P,S,T"
+ },
+ {
+  "name": "Bleaching powder",
+  "drug": "bleaching powder",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 4,
+  "quote": "37. Bleaching powder P,S,T"
+ },
+ {
+  "name": "Potassium permanganate",
+  "drug": "permanganate",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 4,
+  "quote": "38. Potassium permanganate P,S,T"
+ },
+ {
+  "name": "Ranitidine",
+  "drug": "ranitidine",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 4,
+  "quote": "39. Ranitidine P,S,T"
+ },
+ {
+  "name": "Domperidone",
+  "drug": "domperidone",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 4,
+  "quote": "40. Domperidone P,S,T"
+ },
+ {
+  "name": "Dicyclomine",
+  "drug": "dicyclomine",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 4,
+  "quote": "41. Dicyclomine P,S,T"
+ },
+ {
+  "name": "Oral rehydration salts",
+  "drug": "ors",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 4,
+  "quote": "42. Oral rehydration salts P,S,T"
+ },
+ {
+  "name": "Zinc sulphate",
+  "drug": "zinc sulphate",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 4,
+  "quote": "43. Zinc sulphate P,S,T"
+ },
+ {
+  "name": "Ciprofloxacin",
+  "drug": "ciprofloxacin",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 4,
+  "quote": "44. Ciprofloxacin P,S,T"
+ },
+ {
+  "name": "Methylergometrine",
+  "drug": "methylergometrine",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 4,
+  "quote": "46. Methylergometrine P,S,T"
+ },
+ {
+  "name": "Misoprostol",
+  "drug": "misoprostol",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 4,
+  "quote": "47. Misoprostol T"
+ },
+ {
+  "name": "Water for Injection",
+  "drug": "water for injection",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 4,
+  "quote": "48. Water for Injection P,S,T"
+ },
+ {
+  "name": "Ascorbic acid(Vitamin C)",
+  "drug": "ascorbic acid",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 5,
+  "quote": "49. Ascorbic acid(Vitamin C) P,S,T"
+ },
+ {
+  "name": "Cholecalciferol",
+  "drug": "cholecalciferol",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 5,
+  "quote": "50. Cholecalciferol P,S,T"
+ },
+ {
+  "name": "Vitamin A",
+  "drug": "vitamin a",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 5,
+  "quote": "53. Vitamin A P,S,T"
+ },
+ {
+  "name": "Phytomenadione (Vitamin K1)",
+  "drug": "phytomenadione",
+  "facility": "SHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 5,
+  "quote": "57. Phytomenadione (Vitamin K1) P,S,T"
+ },
+ {
+  "name": "Oxygen",
+  "drug": "oxygen",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 7,
+  "quote": "1. Oxygen P,S,T"
+ },
+ {
+  "name": "Lignocaine",
+  "drug": "lidocaine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 7,
+  "quote": "2. Lignocaine P,S,T"
+ },
+ {
+  "name": "Lignocaine (A) + Adrenaline (B)",
+  "drug": "lignocaine + adrenaline",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 7,
+  "quote": "4. Lignocaine (A) + Adrenaline (B) P,S,T"
+ },
+ {
+  "name": "Atropine",
+  "drug": "atropine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 7,
+  "quote": "6. Atropine P,S,T"
+ },
+ {
+  "name": "Midazolam",
+  "drug": "midazolam",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 7,
+  "quote": "7. Midazolam P,S,T"
+ },
+ {
+  "name": "Effervescent/ Dispersible/ Enteric Acetylsalicylic Acid",
+  "drug": "effervescent/ dispersible/ enteric acetylsalicylic acid",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 7,
+  "quote": "11. Effervescent/ Dispersible/ Enteric Acetylsalicylic Acid P,S,T"
+ },
+ {
+  "name": "Diclofenac",
+  "drug": "diclofenac",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 7,
+  "quote": "13. Diclofenac P,S,T"
+ },
+ {
+  "name": "Ibuprofen",
+  "drug": "ibuprofen",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 7,
+  "quote": "15. Ibuprofen P,S,T"
+ },
+ {
+  "name": "Mefenamic acid",
+  "drug": "mefenamic acid",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 7,
+  "quote": "18. Mefenamic acid P,S,T"
+ },
+ {
+  "name": "All licensed oral liquid dosage forms and Paracetamol",
+  "drug": "all licensed oral liquid dosage forms and paracetamol",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 7,
+  "quote": "22. All licensed oral liquid dosage forms and Paracetamol P,S,T"
+ },
+ {
+  "name": "Adrenaline",
+  "drug": "adrenaline",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 7,
+  "quote": "26. Adrenaline P,S,T"
+ },
+ {
+  "name": "Cetrizine",
+  "drug": "cetirizine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 7,
+  "quote": "27. Cetrizine P,S,T"
+ },
+ {
+  "name": "Chlorpheniramine",
+  "drug": "chlorpheniramine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 8,
+  "quote": "29. Chlorpheniramine P,S,T"
+ },
+ {
+  "name": "Dexamethasone",
+  "drug": "dexamethasone",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 8,
+  "quote": "31. Dexamethasone P,S,T"
+ },
+ {
+  "name": "Hydrocortisone",
+  "drug": "hydrocortisone",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 8,
+  "quote": "32. Hydrocortisone P,S,T"
+ },
+ {
+  "name": "Pheniramine",
+  "drug": "pheniramine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 8,
+  "quote": "33. Pheniramine P,S,T"
+ },
+ {
+  "name": "Prednisolone",
+  "drug": "prednisolone",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 8,
+  "quote": "34. Prednisolone P,S,T"
+ },
+ {
+  "name": "Prednisolone",
+  "drug": "prednisolone",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 8,
+  "quote": "36. Prednisolone P,S,T"
+ },
+ {
+  "name": "Activated charcoal",
+  "drug": "activated charcoal",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 8,
+  "quote": "38. Activated charcoal P,S,T"
+ },
+ {
+  "name": "Atropine",
+  "drug": "atropine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 8,
+  "quote": "39. Atropine P,S,T"
+ },
+ {
+  "name": "Snake venom antiserum b) Lyophilized polyvalent",
+  "drug": "snake venom antiserum b) lyophilized polyvalent",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 8,
+  "quote": "40. Snake venom antiserum b) Lyophilized polyvalent P,S,T"
+ },
+ {
+  "name": "Pralidoxime chloride (2-PAM)",
+  "drug": "pralidoxime chloride",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 8,
+  "quote": "42. Pralidoxime chloride (2-PAM) P,S,T"
+ },
+ {
+  "name": "Carbamazepine",
+  "drug": "carbamazepine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 8,
+  "quote": "43. Carbamazepine P,S,T"
+ },
+ {
+  "name": "Magnesium sulphate",
+  "drug": "magnesium sulphate",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 8,
+  "quote": "44. Magnesium sulphate S,T"
+ },
+ {
+  "name": "Diazepam",
+  "drug": "diazepam",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 8,
+  "quote": "45. Diazepam P,S,T"
+ },
+ {
+  "name": "Phenobarbitone",
+  "drug": "phenobarbital",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 8,
+  "quote": "48. Phenobarbitone P,S,T"
+ },
+ {
+  "name": "Phenytoin",
+  "drug": "phenytoin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 8,
+  "quote": "50. Phenytoin P,S,T"
+ },
+ {
+  "name": "Sodium valproate",
+  "drug": "valproate",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 8,
+  "quote": "56. Sodium valproate P,S,T"
+ },
+ {
+  "name": "Albendazole",
+  "drug": "albendazole",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 8,
+  "quote": "58. Albendazole P,S,T"
+ },
+ {
+  "name": "Diethylcarbamazin (Antifilarial)",
+  "drug": "diethylcarbamazine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 8,
+  "quote": "60. Diethylcarbamazin (Antifilarial) P,S,T"
+ },
+ {
+  "name": "Amoxicillin",
+  "drug": "amoxicillin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 8,
+  "quote": "63. Amoxicillin P,S,T"
+ },
+ {
+  "name": "Oral liquid 200 mg (A) + acid (B)",
+  "drug": "oral liquid",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 9,
+  "quote": "67. Oral liquid 200 mg (A) + acid (B) P,S,T"
+ },
+ {
+  "name": "Ampicillin",
+  "drug": "ampicillin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 9,
+  "quote": "69. Ampicillin P,S,T"
+ },
+ {
+  "name": "Benzathine benzylpenicillin",
+  "drug": "benzathine benzylpenicillin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 9,
+  "quote": "71. Benzathine benzylpenicillin P,S,T"
+ },
+ {
+  "name": "Benzyl penicillin",
+  "drug": "benzyl penicillin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 9,
+  "quote": "73. Benzyl penicillin P,S,T"
+ },
+ {
+  "name": "Cefadroxil",
+  "drug": "cefadroxil",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 9,
+  "quote": "74. Cefadroxil P,S,T"
+ },
+ {
+  "name": "Cefazolin",
+  "drug": "cefazolin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 9,
+  "quote": "77. Cefazolin P,S,T"
+ },
+ {
+  "name": "Ciprofloxacin",
+  "drug": "ciprofloxacin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 9,
+  "quote": "79. Ciprofloxacin P,S,T"
+ },
+ {
+  "name": "Tablet 800 mg (A) + 160",
+  "drug": "tablet",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 9,
+  "quote": "83. Tablet 800 mg (A) + 160 P,S,T"
+ },
+ {
+  "name": "Doxycycline",
+  "drug": "doxycycline",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 9,
+  "quote": "85. Doxycycline P,S,T"
+ },
+ {
+  "name": "Gentamicin",
+  "drug": "gentamicin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 9,
+  "quote": "86. Gentamicin P,S,T"
+ },
+ {
+  "name": "Metronidazole",
+  "drug": "metronidazole",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 9,
+  "quote": "88. Metronidazole P,S,T"
+ },
+ {
+  "name": "Nitrofurantoin",
+  "drug": "nitrofurantoin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 9,
+  "quote": "91. Nitrofurantoin P,S,T"
+ },
+ {
+  "name": "Metronidazole",
+  "drug": "metronidazole",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 9,
+  "quote": "93. Metronidazole P,S,T"
+ },
+ {
+  "name": "Clotrimazole",
+  "drug": "clotrimazole",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 10,
+  "quote": "97. Clotrimazole P,S,T"
+ },
+ {
+  "name": "Fluconazole",
+  "drug": "fluconazole",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 10,
+  "quote": "98. Fluconazole P,S,T"
+ },
+ {
+  "name": "Artesunate",
+  "drug": "artesunate",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 10,
+  "quote": "108. Artesunate P,S,T"
+ },
+ {
+  "name": "Chloroquine",
+  "drug": "chloroquine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 10,
+  "quote": "115. Chloroquine P,S,T"
+ },
+ {
+  "name": "Clindamycin",
+  "drug": "clindamycin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 10,
+  "quote": "117. Clindamycin P,S,T"
+ },
+ {
+  "name": "Primaquine",
+  "drug": "primaquine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 10,
+  "quote": "119. Primaquine P,S,T"
+ },
+ {
+  "name": "Quinine",
+  "drug": "quinine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 10,
+  "quote": "122. Quinine P,S,T"
+ },
+ {
+  "name": "Tablet 800 mg (A) + 160",
+  "drug": "tablet",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 11,
+  "quote": "125. Tablet 800 mg (A) + 160 P,S,T"
+ },
+ {
+  "name": "Flunarizine",
+  "drug": "flunarizine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 11,
+  "quote": "127. Flunarizine P,S,T"
+ },
+ {
+  "name": "Tablet 100 mg elemental Ferrous salt (A) + Folic acid (B)",
+  "drug": "tablet",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 11,
+  "quote": "132. Tablet 100 mg elemental Ferrous salt (A) + Folic acid (B) P,S,T"
+ },
+ {
+  "name": "Folic acid",
+  "drug": "folic acid",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 11,
+  "quote": "134. Folic acid P,S,T"
+ },
+ {
+  "name": "Hydroxocobalamin",
+  "drug": "hydroxocobalamin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 11,
+  "quote": "135. Hydroxocobalamin P,S,T"
+ },
+ {
+  "name": "Glyceryl trinitrate",
+  "drug": "nitroglycerin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 11,
+  "quote": "136. Glyceryl trinitrate P,S,T"
+ },
+ {
+  "name": "Isosorbide dinitrate",
+  "drug": "isosorbide dinitrate",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 11,
+  "quote": "138. Isosorbide dinitrate P,S,T"
+ },
+ {
+  "name": "Clopidogrel",
+  "drug": "clopidogrel",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 11,
+  "quote": "140. Clopidogrel P,S,T"
+ },
+ {
+  "name": "Amlodipine",
+  "drug": "amlodipine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 11,
+  "quote": "141. Amlodipine P,S,T"
+ },
+ {
+  "name": "Atenolol",
+  "drug": "atenolol",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 11,
+  "quote": "144. Atenolol P,S,T"
+ },
+ {
+  "name": "Enalapril",
+  "drug": "enalapril",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 11,
+  "quote": "146. Enalapril P,S,T"
+ },
+ {
+  "name": "Propanalol",
+  "drug": "propanalol",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 11,
+  "quote": "148. Propanalol P,S,T"
+ },
+ {
+  "name": "Labetalol",
+  "drug": "labetalol",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "151. Labetalol P,S,T"
+ },
+ {
+  "name": "Dobutamine",
+  "drug": "dobutamine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "152. Dobutamine S,T"
+ },
+ {
+  "name": "Dopamine",
+  "drug": "dopamine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "153. Dopamine S,T"
+ },
+ {
+  "name": "Clotrimazole",
+  "drug": "clotrimazole",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "154. Clotrimazole P,S,T"
+ },
+ {
+  "name": "Methylrosanilinium chloride(Gentian Violet)",
+  "drug": "methylrosanilinium chloride",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "155. Methylrosanilinium chloride(Gentian Violet) P,S,T"
+ },
+ {
+  "name": "Povidone iodine",
+  "drug": "povidone iodine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "156. Povidone iodine P,S,T"
+ },
+ {
+  "name": "Silver sulphadiazine",
+  "drug": "silver sulphadiazine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "157. Silver sulphadiazine P,S,T"
+ },
+ {
+  "name": "Betamethasone",
+  "drug": "betamethasone",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "158. Betamethasone P,S,T"
+ },
+ {
+  "name": "Calamine",
+  "drug": "calamine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "160. Calamine P,S,T"
+ },
+ {
+  "name": "Salicylic acid",
+  "drug": "salicylic acid",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "161. Salicylic acid P,S,T"
+ },
+ {
+  "name": "White Petrolatum",
+  "drug": "white petrolatum",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "162. White Petrolatum P,S,T"
+ },
+ {
+  "name": "Permethrin",
+  "drug": "permethrin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "163. Permethrin P,S,T"
+ },
+ {
+  "name": "Ethyl alcohol(Denatured)",
+  "drug": "ethyl alcohol",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "165. Ethyl alcohol(Denatured) P,S,T"
+ },
+ {
+  "name": "Hydrogen peroxide",
+  "drug": "hydrogen peroxide",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "166. Hydrogen peroxide P,S,T"
+ },
+ {
+  "name": "Methylrosanilinium chloride(Gentian Violet)",
+  "drug": "methylrosanilinium chloride",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "167. Methylrosanilinium chloride(Gentian Violet) P,S,T"
+ },
+ {
+  "name": "Povidone iodine",
+  "drug": "povidone iodine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "168. Povidone iodine P,S,T"
+ },
+ {
+  "name": "Bleaching powder",
+  "drug": "bleaching powder",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "169. Bleaching powder P,S,T"
+ },
+ {
+  "name": "Glutaraldehyde",
+  "drug": "glutaraldehyde",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "170. Glutaraldehyde S,T"
+ },
+ {
+  "name": "Potassium permanganate",
+  "drug": "permanganate",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "171. Potassium permanganate P,S,T"
+ },
+ {
+  "name": "Furosemide",
+  "drug": "furosemide",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "172. Furosemide P,S,T"
+ },
+ {
+  "name": "Hydrochlorothiazide",
+  "drug": "hydrochlorothiazide",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "175. Hydrochlorothiazide P,S,T"
+ },
+ {
+  "name": "Mannitol",
+  "drug": "mannitol",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "176. Mannitol P,S,T"
+ },
+ {
+  "name": "Spironolactone",
+  "drug": "spironolactone",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "178. Spironolactone P,S,T"
+ },
+ {
+  "name": "Ciprofloxacin",
+  "drug": "ciprofloxacin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "180. Ciprofloxacin P,S,T"
+ },
+ {
+  "name": "Clotrimazole",
+  "drug": "clotrimazole",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 12,
+  "quote": "181. Clotrimazole P,S,T"
+ },
+ {
+  "name": "Capsule 20 mg Omeprazole",
+  "drug": "capsule",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 13,
+  "quote": "183. Capsule 20 mg Omeprazole P,S,T"
+ },
+ {
+  "name": "Ranitidine",
+  "drug": "ranitidine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 13,
+  "quote": "185. Ranitidine P,S,T"
+ },
+ {
+  "name": "Domperidone",
+  "drug": "domperidone",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 13,
+  "quote": "188. Domperidone P,S,T"
+ },
+ {
+  "name": "Ondansetron",
+  "drug": "ondansetron",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 13,
+  "quote": "190. Ondansetron S,T"
+ },
+ {
+  "name": "Dicyclomine",
+  "drug": "dicyclomine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 13,
+  "quote": "193. Dicyclomine P,S,T"
+ },
+ {
+  "name": "Hyoscine butylbromide",
+  "drug": "hyoscine butylbromide",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 13,
+  "quote": "196. Hyoscine butylbromide P,S,T"
+ },
+ {
+  "name": "Bisacodyl",
+  "drug": "bisacodyl",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 13,
+  "quote": "198. Bisacodyl P,S,T"
+ },
+ {
+  "name": "Ispaghula",
+  "drug": "ispaghula",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 13,
+  "quote": "200. Ispaghula P,S,T"
+ },
+ {
+  "name": "Lactulose",
+  "drug": "lactulose",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 13,
+  "quote": "201. Lactulose S,T"
+ },
+ {
+  "name": "Oral rehydration salts",
+  "drug": "ors",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 13,
+  "quote": "202. Oral rehydration salts P,S,T"
+ },
+ {
+  "name": "Zinc sulphate",
+  "drug": "zinc sulphate",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 13,
+  "quote": "203. Zinc sulphate P,S,T"
+ },
+ {
+  "name": "Hydrocortisone",
+  "drug": "hydrocortisone",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 13,
+  "quote": "204. Hydrocortisone P,S,T"
+ },
+ {
+  "name": "Ethinylestradiol(A) + Levonorgestrel",
+  "drug": "ethinylestradiol + levonorgestrel",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 13,
+  "quote": "207. Ethinylestradiol(A) + Levonorgestrel P,S,T"
+ },
+ {
+  "name": "Ethinylestradiol(A) + Norethisterone",
+  "drug": "ethinylestradiol + norethisterone",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 13,
+  "quote": "208. Ethinylestradiol(A) + Norethisterone P,S,T"
+ },
+ {
+  "name": "IUD containing Copper",
+  "drug": "iud containing copper",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 13,
+  "quote": "209. IUD containing Copper P,S,T"
+ },
+ {
+  "name": "Condom",
+  "drug": "condom",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 13,
+  "quote": "210. Condom P,S,T"
+ },
+ {
+  "name": "Ethinylestradiol",
+  "drug": "ethinylestradiol",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 13,
+  "quote": "211. Ethinylestradiol P,S,T"
+ },
+ {
+  "name": "Levonorgestrel",
+  "drug": "levonorgestrel",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 13,
+  "quote": "213. Levonorgestrel P,S,T"
+ },
+ {
+  "name": "Glimepiride",
+  "drug": "glimepiride",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 13,
+  "quote": "214. Glimepiride P,S,T"
+ },
+ {
+  "name": "Insulin (Soluble)",
+  "drug": "insulin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 14,
+  "quote": "216. Insulin (Soluble) P,S,T"
+ },
+ {
+  "name": "Intermediate Acting (NPH) Insulin",
+  "drug": "intermediate acting insulin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 14,
+  "quote": "217. Intermediate Acting (NPH) Insulin P,S,T"
+ },
+ {
+  "name": "Metformin",
+  "drug": "metformin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 14,
+  "quote": "218. Metformin P,S,T"
+ },
+ {
+  "name": "Glucose ( Hypoglycaemia)",
+  "drug": "glucose",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 14,
+  "quote": "222. Glucose ( Hypoglycaemia) P,S,T"
+ },
+ {
+  "name": "Levothyroxine",
+  "drug": "levothyroxine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 14,
+  "quote": "223. Levothyroxine P,S,T"
+ },
+ {
+  "name": "Ciprofloxacin",
+  "drug": "ciprofloxacin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 14,
+  "quote": "224. Ciprofloxacin P,S,T"
+ },
+ {
+  "name": "Erythromycin",
+  "drug": "erythromycin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 14,
+  "quote": "226. Erythromycin P,S,T"
+ },
+ {
+  "name": "Gentamicin",
+  "drug": "gentamicin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 14,
+  "quote": "227. Gentamicin P,S,T"
+ },
+ {
+  "name": "Povidone iodine",
+  "drug": "povidone iodine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 14,
+  "quote": "228. Povidone iodine P,S,T"
+ },
+ {
+  "name": "Proparacaine (Local anaesthetics)",
+  "drug": "proparacaine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 14,
+  "quote": "229. Proparacaine (Local anaesthetics) P,S,T"
+ },
+ {
+  "name": "Methylergometrine",
+  "drug": "methylergometrine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 14,
+  "quote": "230. Methylergometrine P,S,T"
+ },
+ {
+  "name": "Misoprostol",
+  "drug": "misoprostol",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 14,
+  "quote": "232. Misoprostol T"
+ },
+ {
+  "name": "Oxytocin",
+  "drug": "oxytocin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 14,
+  "quote": "234. Oxytocin S,T"
+ },
+ {
+  "name": "Betamethasone(pre term labour)",
+  "drug": "betamethasone",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 14,
+  "quote": "236. Betamethasone(pre term labour) P,S,T"
+ },
+ {
+  "name": "Nifedipine (pre term labour)",
+  "drug": "nifedipine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 14,
+  "quote": "237. Nifedipine (pre term labour) S,T"
+ },
+ {
+  "name": "Amitriptyline",
+  "drug": "amitriptyline",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 14,
+  "quote": "238. Amitriptyline P,S,T"
+ },
+ {
+  "name": "Oral liquid 2 mg/5 ml Salbutamol",
+  "drug": "oral liquid",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 14,
+  "quote": "244. Oral liquid 2 mg/5 ml Salbutamol P,S,T"
+ },
+ {
+  "name": "Glucose",
+  "drug": "glucose",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "247. Glucose P,S,T"
+ },
+ {
+  "name": "Glucose (A) + Sodium chloride(B)",
+  "drug": "glucose + sodium chloride",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "251. Glucose (A) + Sodium chloride(B) P,S,T"
+ },
+ {
+  "name": "Oral rehydration salts",
+  "drug": "ors",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "252. Oral rehydration salts P,S,T"
+ },
+ {
+  "name": "Potassium chloride",
+  "drug": "potassium chloride",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "253. Potassium chloride P,S,T"
+ },
+ {
+  "name": "Ringer lactate",
+  "drug": "ringer lactate",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "255. Ringer lactate P,S,T"
+ },
+ {
+  "name": "Sodium bicarbonate",
+  "drug": "bicarbonate",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "256. Sodium bicarbonate P,S,T"
+ },
+ {
+  "name": "Sodium chloride",
+  "drug": "sodium chloride",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "257. Sodium chloride P,S,T"
+ },
+ {
+  "name": "Water for Injection",
+  "drug": "water for injection",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "260. Water for Injection P,S,T"
+ },
+ {
+  "name": "Potassium chloride",
+  "drug": "potassium chloride",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "261. Potassium chloride P,S,T"
+ },
+ {
+  "name": "Ascorbic acid(Vitamin C)",
+  "drug": "ascorbic acid",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "263. Ascorbic acid(Vitamin C) P,S,T"
+ },
+ {
+  "name": "Calcium carbonate",
+  "drug": "carbonate",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "265. Calcium carbonate P,S,T"
+ },
+ {
+  "name": "Calcium gluconate",
+  "drug": "gluconate",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "267. Calcium gluconate P,S,T"
+ },
+ {
+  "name": "Cholecalciferol",
+  "drug": "cholecalciferol",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "268. Cholecalciferol P,S,T"
+ },
+ {
+  "name": "Nicotinamide",
+  "drug": "nicotinamide",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "271. Nicotinamide P,S,T"
+ },
+ {
+  "name": "Pyridoxine",
+  "drug": "pyridoxine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "272. Pyridoxine P,S,T"
+ },
+ {
+  "name": "Riboflavin",
+  "drug": "riboflavin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "275. Riboflavin P,S,T"
+ },
+ {
+  "name": "Thiamine",
+  "drug": "thiamine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "276. Thiamine P,S,T"
+ },
+ {
+  "name": "Vitamin A",
+  "drug": "vitamin a",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "278. Vitamin A P,S,T"
+ },
+ {
+  "name": "Phytomenadione(Vitamin K1)",
+  "drug": "phytomenadione",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "282. Phytomenadione(Vitamin K1) P,S,T"
+ },
+ {
+  "name": "Glycerin",
+  "drug": "glycerin",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "284. Glycerin P,S,T"
+ },
+ {
+  "name": "Rabies vaccine",
+  "drug": "rabies vaccine",
+  "facility": "PHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 15,
+  "quote": "285. Rabies vaccine P,S,T"
+ },
+ {
+  "name": "Halothane",
+  "drug": "halothane",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 17,
+  "quote": "1. Halothane S,T"
+ },
+ {
+  "name": "Isoflurane",
+  "drug": "isoflurane",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 17,
+  "quote": "2. Isoflurane S,T"
+ },
+ {
+  "name": "Ketamine",
+  "drug": "ketamine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 17,
+  "quote": "3. Ketamine P,S,T"
+ },
+ {
+  "name": "Nitrous oxide",
+  "drug": "nitrous oxide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 17,
+  "quote": "5. Nitrous oxide P,S,T"
+ },
+ {
+  "name": "Oxygen",
+  "drug": "oxygen",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 17,
+  "quote": "6. Oxygen P,S,T"
+ },
+ {
+  "name": "Propofol",
+  "drug": "propofol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 17,
+  "quote": "7. Propofol P,S,T"
+ },
+ {
+  "name": "Sevoflurane",
+  "drug": "sevoflurane",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 17,
+  "quote": "8. Sevoflurane T"
+ },
+ {
+  "name": "Thiopentone",
+  "drug": "thiopentone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 17,
+  "quote": "9. Thiopentone P,S,T"
+ },
+ {
+  "name": "Lignocaine",
+  "drug": "lidocaine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 17,
+  "quote": "11. Lignocaine P,S,T"
+ },
+ {
+  "name": "Lignocaine (A) +Adrenaline (B)",
+  "drug": "lignocaine +adrenaline",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 17,
+  "quote": "14. Lignocaine (A) +Adrenaline (B) P,S,T"
+ },
+ {
+  "name": "Atropine",
+  "drug": "atropine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 17,
+  "quote": "16. Atropine P,S,T"
+ },
+ {
+  "name": "Glycopyrrolate",
+  "drug": "glycopyrrolate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 17,
+  "quote": "17. Glycopyrrolate S,T"
+ },
+ {
+  "name": "Midazolam",
+  "drug": "midazolam",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 17,
+  "quote": "18. Midazolam P,S,T"
+ },
+ {
+  "name": "Effervescent/ Dispersible/ Acetylsalicylic Acid",
+  "drug": "effervescent/ dispersible/ acetylsalicylic acid",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 17,
+  "quote": "24. Effervescent/ Dispersible/ Acetylsalicylic Acid P,S,T"
+ },
+ {
+  "name": "Diclofenac",
+  "drug": "diclofenac",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 17,
+  "quote": "26. Diclofenac P,S,T"
+ },
+ {
+  "name": "Ibuprofen",
+  "drug": "ibuprofen",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 17,
+  "quote": "28. Ibuprofen P,S,T"
+ },
+ {
+  "name": "Mefenamic acid",
+  "drug": "mefenamic acid",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 17,
+  "quote": "31. Mefenamic acid P,S,T"
+ },
+ {
+  "name": "All licensed oral liquid dosage Paracetamol",
+  "drug": "all licensed oral liquid dosage paracetamol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 18,
+  "quote": "35. All licensed oral liquid dosage Paracetamol P,S,T"
+ },
+ {
+  "name": "Tramadol",
+  "drug": "tramadol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 18,
+  "quote": "39. Tramadol S,T"
+ },
+ {
+  "name": "Sulfasalazine",
+  "drug": "sulfasalazine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 18,
+  "quote": "42. Sulfasalazine S, T"
+ },
+ {
+  "name": "Allopurinol",
+  "drug": "allopurinol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 18,
+  "quote": "43. Allopurinol P,S,T"
+ },
+ {
+  "name": "Colchicine",
+  "drug": "colchicine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 18,
+  "quote": "45. Colchicine P,S,T"
+ },
+ {
+  "name": "Methotrexate",
+  "drug": "methotrexate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 18,
+  "quote": "48. Methotrexate S,T"
+ },
+ {
+  "name": "Adrenaline",
+  "drug": "adrenaline",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 18,
+  "quote": "51. Adrenaline P,S,T"
+ },
+ {
+  "name": "Cetrizine",
+  "drug": "cetirizine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 18,
+  "quote": "52. Cetrizine P,S,T"
+ },
+ {
+  "name": "Chlorpheniramine",
+  "drug": "chlorpheniramine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 18,
+  "quote": "54. Chlorpheniramine P,S,T"
+ },
+ {
+  "name": "Dexamethasone",
+  "drug": "dexamethasone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 18,
+  "quote": "56. Dexamethasone P,S,T"
+ },
+ {
+  "name": "Hydrocortisone",
+  "drug": "hydrocortisone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 18,
+  "quote": "58. Hydrocortisone P,S,T"
+ },
+ {
+  "name": "Pheniramine",
+  "drug": "pheniramine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 18,
+  "quote": "59. Pheniramine P,S,T"
+ },
+ {
+  "name": "Prednisolone",
+  "drug": "prednisolone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 18,
+  "quote": "60. Prednisolone P,S,T"
+ },
+ {
+  "name": "Activated charcoal",
+  "drug": "activated charcoal",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 18,
+  "quote": "63. Activated charcoal P,S,T"
+ },
+ {
+  "name": "Atropine",
+  "drug": "atropine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 18,
+  "quote": "64. Atropine P,S,T"
+ },
+ {
+  "name": "Naloxone",
+  "drug": "naloxone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 18,
+  "quote": "65. Naloxone P,S,T"
+ },
+ {
+  "name": "Neostigmine",
+  "drug": "neostigmine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 18,
+  "quote": "66. Neostigmine P,S,T"
+ },
+ {
+  "name": "Snake venom antiserum b) Lyophilizedpolyvalent",
+  "drug": "snake venom antiserum b) lyophilizedpolyvalent",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 18,
+  "quote": "67. Snake venom antiserum b) Lyophilizedpolyvalent P,S,T"
+ },
+ {
+  "name": "Pralidoxime chloride (2- PAM)",
+  "drug": "pralidoxime chloride",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 18,
+  "quote": "69. Pralidoxime chloride (2- PAM) P,S,T"
+ },
+ {
+  "name": "Carbamazepine",
+  "drug": "carbamazepine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 19,
+  "quote": "70. Carbamazepine P,S,T"
+ },
+ {
+  "name": "Diazepam",
+  "drug": "diazepam",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 19,
+  "quote": "77. Diazepam P,S,T"
+ },
+ {
+  "name": "Magnesium sulphate",
+  "drug": "magnesium sulphate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 19,
+  "quote": "80. Magnesium sulphate S,T"
+ },
+ {
+  "name": "Phenobarbitone",
+  "drug": "phenobarbital",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 19,
+  "quote": "81. Phenobarbitone P,S,T"
+ },
+ {
+  "name": "Phenytoin",
+  "drug": "phenytoin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 19,
+  "quote": "84. Phenytoin P,S,T"
+ },
+ {
+  "name": "Sodium valproate",
+  "drug": "valproate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 19,
+  "quote": "92. Sodium valproate P,S,T"
+ },
+ {
+  "name": "Albendazole",
+  "drug": "albendazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 19,
+  "quote": "99. Albendazole P,S,T"
+ },
+ {
+  "name": "Mebendazole",
+  "drug": "mebendazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 19,
+  "quote": "101. Mebendazole P,S,T"
+ },
+ {
+  "name": "Diethylcarbamazin (Antifilarial)",
+  "drug": "diethylcarbamazine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 19,
+  "quote": "103. Diethylcarbamazin (Antifilarial) P,S,T"
+ },
+ {
+  "name": "Amoxicillin",
+  "drug": "amoxicillin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 19,
+  "quote": "106. Amoxicillin P,S,T"
+ },
+ {
+  "name": "Amoxicillin (A) +",
+  "drug": "amoxicillin +",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 19,
+  "quote": "109. Amoxicillin (A) + P,S,T"
+ },
+ {
+  "name": "Ampicillin",
+  "drug": "ampicillin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 20,
+  "quote": "114. Ampicillin P,S,T"
+ },
+ {
+  "name": "Benzyl penicillin",
+  "drug": "benzyl penicillin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 20,
+  "quote": "118. Benzyl penicillin P,S,T"
+ },
+ {
+  "name": "Cefadroxil",
+  "drug": "cefadroxil",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 20,
+  "quote": "119. Cefadroxil P,S,T"
+ },
+ {
+  "name": "Cefazolin",
+  "drug": "cefazolin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 20,
+  "quote": "122. Cefazolin P,S,T"
+ },
+ {
+  "name": "Cefixime",
+  "drug": "cefixime",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 20,
+  "quote": "124. Cefixime S,T"
+ },
+ {
+  "name": "Cefotaxime",
+  "drug": "cefotaxime",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 20,
+  "quote": "128. Cefotaxime S,T"
+ },
+ {
+  "name": "Ceftazidime",
+  "drug": "ceftazidime",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 20,
+  "quote": "131. Ceftazidime S,T"
+ },
+ {
+  "name": "Ceftriaxone",
+  "drug": "ceftriaxone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 20,
+  "quote": "133. Ceftriaxone S,T"
+ },
+ {
+  "name": "Azithromycin",
+  "drug": "azithromycin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 20,
+  "quote": "136. Azithromycin P,S,T"
+ },
+ {
+  "name": "Ciprofloxacin",
+  "drug": "ciprofloxacin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 20,
+  "quote": "140. Ciprofloxacin P,S,T"
+ },
+ {
+  "name": "Clarithromycin",
+  "drug": "clarithromycin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 20,
+  "quote": "144. Clarithromycin S,T"
+ },
+ {
+  "name": "Tablet 800 mg (A) + 160 mg",
+  "drug": "tablet",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 21,
+  "quote": "148. Tablet 800 mg (A) + 160 mg P,S,T"
+ },
+ {
+  "name": "Doxycycline",
+  "drug": "doxycycline",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 21,
+  "quote": "150. Doxycycline P,S,T"
+ },
+ {
+  "name": "Gentamicin",
+  "drug": "gentamicin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 21,
+  "quote": "151. Gentamicin P,S,T"
+ },
+ {
+  "name": "Metronidazole",
+  "drug": "metronidazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 21,
+  "quote": "153. Metronidazole P,S,T"
+ },
+ {
+  "name": "Nitrofurantoin",
+  "drug": "nitrofurantoin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 21,
+  "quote": "157. Nitrofurantoin P,S,T"
+ },
+ {
+  "name": "Clotrimazole",
+  "drug": "clotrimazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 21,
+  "quote": "159. Clotrimazole P,S,T"
+ },
+ {
+  "name": "Fluconazole",
+  "drug": "fluconazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 21,
+  "quote": "160. Fluconazole P,S,T"
+ },
+ {
+  "name": "Griseofulvin",
+  "drug": "griseofulvin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 21,
+  "quote": "166. Griseofulvin P,S,T"
+ },
+ {
+  "name": "Acyclovir ( Anti herpes)",
+  "drug": "acyclovir",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 21,
+  "quote": "169. Acyclovir ( Anti herpes) P,S,T"
+ },
+ {
+  "name": "Metronidazole",
+  "drug": "metronidazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 21,
+  "quote": "171. Metronidazole P,S,T"
+ },
+ {
+  "name": "Tablet 80 mg (A) + 480 mg Artemether (A) + Lumefantrine (B)",
+  "drug": "tablet",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 21,
+  "quote": "176. Tablet 80 mg (A) + 480 mg Artemether (A) + Lumefantrine (B) P,S,T"
+ },
+ {
+  "name": "Artesunate",
+  "drug": "artesunate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 22,
+  "quote": "179. Artesunate P,S,T"
+ },
+ {
+  "name": "Chloroquine",
+  "drug": "chloroquine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 22,
+  "quote": "186. Chloroquine P,S,T"
+ },
+ {
+  "name": "Primaquine",
+  "drug": "primaquine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 22,
+  "quote": "188. Primaquine P,S,T"
+ },
+ {
+  "name": "Quinine",
+  "drug": "quinine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 22,
+  "quote": "191. Quinine P,S,T"
+ },
+ {
+  "name": "Tablet 800 mg (A) + 160 mg",
+  "drug": "tablet",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 22,
+  "quote": "194. Tablet 800 mg (A) + 160 mg P,S,T"
+ },
+ {
+  "name": "Flunarizine",
+  "drug": "flunarizine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 22,
+  "quote": "196. Flunarizine P,S,T"
+ },
+ {
+  "name": "Ferrous salts",
+  "drug": "ferrous salts",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 22,
+  "quote": "198. Ferrous salts P,S,T"
+ },
+ {
+  "name": "Tablet 100 mg elemental iron (B)",
+  "drug": "tablet",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 22,
+  "quote": "201. Tablet 100 mg elemental iron (B) P,S,T"
+ },
+ {
+  "name": "Folic acid",
+  "drug": "folic acid",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 22,
+  "quote": "203. Folic acid P,S,T"
+ },
+ {
+  "name": "Hydroxocobalamin",
+  "drug": "hydroxocobalamin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 23,
+  "quote": "204. Hydroxocobalamin P,S,T"
+ },
+ {
+  "name": "Hydroxyurea",
+  "drug": "hydroxyurea",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 23,
+  "quote": "205. Hydroxyurea P,S,T"
+ },
+ {
+  "name": "Iron sucrose",
+  "drug": "iron sucrose",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 23,
+  "quote": "206. Iron sucrose S,T"
+ },
+ {
+  "name": "Heparin",
+  "drug": "heparin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 23,
+  "quote": "207. Heparin S,T"
+ },
+ {
+  "name": "Phytomenadione(Vitamin K1)",
+  "drug": "phytomenadione",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 23,
+  "quote": "209. Phytomenadione(Vitamin K1) P,S,T"
+ },
+ {
+  "name": "Tranexamic acid",
+  "drug": "tranexamic acid",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 23,
+  "quote": "211. Tranexamic acid P,S,T"
+ },
+ {
+  "name": "Warfarin",
+  "drug": "warfarin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 23,
+  "quote": "213. Warfarin S,T"
+ },
+ {
+  "name": "Clopidogrel",
+  "drug": "clopidogrel",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 23,
+  "quote": "216. Clopidogrel P,S,T"
+ },
+ {
+  "name": "Glyceryl trinitrate",
+  "drug": "nitroglycerin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 23,
+  "quote": "217. Glyceryl trinitrate P,S,T"
+ },
+ {
+  "name": "Isosorbide-5- mononitrate",
+  "drug": "isosorbide-5- mononitrate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 23,
+  "quote": "219. Isosorbide-5- mononitrate P,S,T"
+ },
+ {
+  "name": "Isosorbide dinitrate",
+  "drug": "isosorbide dinitrate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 23,
+  "quote": "223. Isosorbide dinitrate P,S,T"
+ },
+ {
+  "name": "Metoprolol",
+  "drug": "metoprolol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 23,
+  "quote": "225. Metoprolol P,S,T"
+ },
+ {
+  "name": "Lignocaine",
+  "drug": "lidocaine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 23,
+  "quote": "229. Lignocaine S,T"
+ },
+ {
+  "name": "Verapamil",
+  "drug": "verapamil",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 23,
+  "quote": "230. Verapamil S,T"
+ },
+ {
+  "name": "Amlodipine",
+  "drug": "amlodipine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 23,
+  "quote": "233. Amlodipine P,S,T"
+ },
+ {
+  "name": "Atenolol",
+  "drug": "atenolol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 23,
+  "quote": "236. Atenolol P,S,T"
+ },
+ {
+  "name": "Enalapril",
+  "drug": "enalapril",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 23,
+  "quote": "238. Enalapril P,S,T"
+ },
+ {
+  "name": "Hydrochlorothiazide",
+  "drug": "hydrochlorothiazide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 23,
+  "quote": "240. Hydrochlorothiazide P,S,T"
+ },
+ {
+  "name": "Labetalol",
+  "drug": "labetalol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 23,
+  "quote": "242. Labetalol P,S,T"
+ },
+ {
+  "name": "Methyldopa",
+  "drug": "methyldopa",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 23,
+  "quote": "243. Methyldopa P,S,T"
+ },
+ {
+  "name": "Ramipril",
+  "drug": "ramipril",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "245. Ramipril P,S,T"
+ },
+ {
+  "name": "Sodiumnitroprusside",
+  "drug": "sodiumnitroprusside",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "247. Sodiumnitroprusside T"
+ },
+ {
+  "name": "Telmisartan",
+  "drug": "telmisartan",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "248. Telmisartan P,S,T"
+ },
+ {
+  "name": "Propranolol",
+  "drug": "propranolol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "251. Propranolol P,S,T"
+ },
+ {
+  "name": "Digoxin",
+  "drug": "digoxin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "254. Digoxin S,T"
+ },
+ {
+  "name": "Dobutamine",
+  "drug": "dobutamine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "257. Dobutamine S,T"
+ },
+ {
+  "name": "Dopamine",
+  "drug": "dopamine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "258. Dopamine S,T"
+ },
+ {
+  "name": "Noradrenaline",
+  "drug": "noradrenaline",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "259. Noradrenaline S,T"
+ },
+ {
+  "name": "Heparin",
+  "drug": "heparin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "263. Heparin S,T"
+ },
+ {
+  "name": "Atorvastatin (Hypolipidemic)",
+  "drug": "atorvastatin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "265. Atorvastatin (Hypolipidemic) P,S,T"
+ },
+ {
+  "name": "Clotrimazole",
+  "drug": "clotrimazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "268. Clotrimazole P,S,T"
+ },
+ {
+  "name": "Methylrosanilinium chloride(Gentian Violet)",
+  "drug": "methylrosanilinium chloride",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "269. Methylrosanilinium chloride(Gentian Violet) P,S,T"
+ },
+ {
+  "name": "Povidone iodine",
+  "drug": "povidone iodine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "270. Povidone iodine P,S,T"
+ },
+ {
+  "name": "Silver sulphadiazine",
+  "drug": "silver sulphadiazine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "271. Silver sulphadiazine P,S,T"
+ },
+ {
+  "name": "Betamethasone",
+  "drug": "betamethasone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "272. Betamethasone P,S,T"
+ },
+ {
+  "name": "Calamine",
+  "drug": "calamine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "274. Calamine P,S,T"
+ },
+ {
+  "name": "Benzoyl peroxide",
+  "drug": "benzoyl peroxide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "275. Benzoyl peroxide P,S,T"
+ },
+ {
+  "name": "Coal tar",
+  "drug": "coal tar",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "276. Coal tar P,S,T"
+ },
+ {
+  "name": "Salicylic acid",
+  "drug": "salicylic acid",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "277. Salicylic acid P,S,T"
+ },
+ {
+  "name": "White Petrolatum",
+  "drug": "white petrolatum",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "278. White Petrolatum P,S,T"
+ },
+ {
+  "name": "Framycetin",
+  "drug": "framycetin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 24,
+  "quote": "279. Framycetin P,S,T"
+ },
+ {
+  "name": "Permethrin",
+  "drug": "permethrin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "280. Permethrin P,S,T"
+ },
+ {
+  "name": "Fluorescein",
+  "drug": "fluorescein",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "282. Fluorescein S,T"
+ },
+ {
+  "name": "Lignocaine",
+  "drug": "lidocaine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "283. Lignocaine S,T"
+ },
+ {
+  "name": "Tropicamide",
+  "drug": "tropicamide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "284. Tropicamide S,T"
+ },
+ {
+  "name": "Barium sulphate",
+  "drug": "barium sulphate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "285. Barium sulphate S,T"
+ },
+ {
+  "name": "Cetrimide",
+  "drug": "cetrimide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "287. Cetrimide P,S,T"
+ },
+ {
+  "name": "Chlorhexidine",
+  "drug": "chlorhexidine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "288. Chlorhexidine P,S,T"
+ },
+ {
+  "name": "Ethyl alcohol(Denatured)",
+  "drug": "ethyl alcohol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "289. Ethyl alcohol(Denatured) P,S,T"
+ },
+ {
+  "name": "Hydrogen peroxide",
+  "drug": "hydrogen peroxide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "290. Hydrogen peroxide P,S,T"
+ },
+ {
+  "name": "Methylrosanilinium chloride(Gentian Violet)",
+  "drug": "methylrosanilinium chloride",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "291. Methylrosanilinium chloride(Gentian Violet) P,S,T"
+ },
+ {
+  "name": "Povidone iodine",
+  "drug": "povidone iodine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "292. Povidone iodine P,S,T"
+ },
+ {
+  "name": "Bleaching powder",
+  "drug": "bleaching powder",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "293. Bleaching powder P,S,T"
+ },
+ {
+  "name": "Glutaraldehyde",
+  "drug": "glutaraldehyde",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "294. Glutaraldehyde S,T"
+ },
+ {
+  "name": "Potassium permanganate",
+  "drug": "permanganate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "295. Potassium permanganate P,S,T"
+ },
+ {
+  "name": "Budesonide",
+  "drug": "budesonide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "296. Budesonide P,S,T"
+ },
+ {
+  "name": "Ciprofloxacin",
+  "drug": "ciprofloxacin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "298. Ciprofloxacin P,S,T"
+ },
+ {
+  "name": "Clotrimazole",
+  "drug": "clotrimazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "299. Clotrimazole P,S,T"
+ },
+ {
+  "name": "Xylometazoline",
+  "drug": "xylometazoline",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "300. Xylometazoline P,S,T"
+ },
+ {
+  "name": "Omeprazole",
+  "drug": "omeprazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "302. Omeprazole P,S,T"
+ },
+ {
+  "name": "Pantoprazole",
+  "drug": "pantoprazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "304. Pantoprazole S,T"
+ },
+ {
+  "name": "Ranitidine",
+  "drug": "ranitidine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "305. Ranitidine P,S,T"
+ },
+ {
+  "name": "Domperidone",
+  "drug": "domperidone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "308. Domperidone P,S,T"
+ },
+ {
+  "name": "Ondansetron",
+  "drug": "ondansetron",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 25,
+  "quote": "310. Ondansetron S,T"
+ },
+ {
+  "name": "Dicyclomine",
+  "drug": "dicyclomine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 26,
+  "quote": "313. Dicyclomine P,S,T"
+ },
+ {
+  "name": "Hyoscine butylbromide",
+  "drug": "hyoscine butylbromide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 26,
+  "quote": "316. Hyoscine butylbromide P,S,T"
+ },
+ {
+  "name": "Bisacodyl",
+  "drug": "bisacodyl",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 26,
+  "quote": "318. Bisacodyl P,S,T"
+ },
+ {
+  "name": "Lactulose",
+  "drug": "lactulose",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 26,
+  "quote": "320. Lactulose S,T"
+ },
+ {
+  "name": "Oral rehydration salts",
+  "drug": "ors",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 26,
+  "quote": "321. Oral rehydration salts P,S,T"
+ },
+ {
+  "name": "Zinc sulphate",
+  "drug": "zinc sulphate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 26,
+  "quote": "322. Zinc sulphate P,S,T"
+ },
+ {
+  "name": "Dexamethasone",
+  "drug": "dexamethasone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 26,
+  "quote": "323. Dexamethasone S,T"
+ },
+ {
+  "name": "Hydrocortisone",
+  "drug": "hydrocortisone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 26,
+  "quote": "325. Hydrocortisone P,S,T"
+ },
+ {
+  "name": "Methylprednisolone",
+  "drug": "methylprednisolone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 26,
+  "quote": "328. Methylprednisolone S,T"
+ },
+ {
+  "name": "Prednisolone",
+  "drug": "prednisolone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 26,
+  "quote": "332. Prednisolone P,S,T"
+ },
+ {
+  "name": "Ethinylestradiol(A) + Levonorgestrel",
+  "drug": "ethinylestradiol + levonorgestrel",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 26,
+  "quote": "335. Ethinylestradiol(A) + Levonorgestrel P,S,T"
+ },
+ {
+  "name": "Ethinylestradiol(A) + Norethisterone",
+  "drug": "ethinylestradiol + norethisterone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 26,
+  "quote": "336. Ethinylestradiol(A) + Norethisterone P,S,T"
+ },
+ {
+  "name": "IUD containing Copper",
+  "drug": "iud containing copper",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 26,
+  "quote": "337. IUD containing Copper P,S,T"
+ },
+ {
+  "name": "Condom",
+  "drug": "condom",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 26,
+  "quote": "338. Condom P,S,T"
+ },
+ {
+  "name": "Ethinylestradiol",
+  "drug": "ethinylestradiol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 26,
+  "quote": "339. Ethinylestradiol P,S,T"
+ },
+ {
+  "name": "Levonorgestrel",
+  "drug": "levonorgestrel",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 26,
+  "quote": "341. Levonorgestrel P,S,T"
+ },
+ {
+  "name": "Glimepiride",
+  "drug": "glimepiride",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 26,
+  "quote": "342. Glimepiride P,S,T"
+ },
+ {
+  "name": "Insulin (Soluble)",
+  "drug": "insulin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 26,
+  "quote": "344. Insulin (Soluble) P,S,T"
+ },
+ {
+  "name": "Intermediate Acting (NPH) Insulin",
+  "drug": "intermediate acting insulin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 26,
+  "quote": "345. Intermediate Acting (NPH) Insulin P,S,T"
+ },
+ {
+  "name": "Metformin",
+  "drug": "metformin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "346. Metformin P,S,T"
+ },
+ {
+  "name": "Glucose ( Hypoglycaemia)",
+  "drug": "glucose",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "350. Glucose ( Hypoglycaemia) P,S,T"
+ },
+ {
+  "name": "Norethisterone",
+  "drug": "norethisterone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "351. Norethisterone P,S,T"
+ },
+ {
+  "name": "Carbimazole",
+  "drug": "carbimazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "352. Carbimazole P,S,T"
+ },
+ {
+  "name": "Levothyroxine",
+  "drug": "levothyroxine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "354. Levothyroxine P,S,T"
+ },
+ {
+  "name": "Neostigmine",
+  "drug": "neostigmine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "355. Neostigmine S,T"
+ },
+ {
+  "name": "Succinylcholine",
+  "drug": "succinylcholine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "357. Succinylcholine S,T"
+ },
+ {
+  "name": "Vecuronium",
+  "drug": "vecuronium",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "358. Vecuronium S,T"
+ },
+ {
+  "name": "Atracurium",
+  "drug": "atracurium",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "360. Atracurium S,T"
+ },
+ {
+  "name": "Acyclovir",
+  "drug": "acyclovir",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "361. Acyclovir P,S,T"
+ },
+ {
+  "name": "Ciprofloxacin",
+  "drug": "ciprofloxacin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "362. Ciprofloxacin P,S,T"
+ },
+ {
+  "name": "Erythromycin",
+  "drug": "erythromycin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "364. Erythromycin P,S,T"
+ },
+ {
+  "name": "Gentamicin",
+  "drug": "gentamicin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "365. Gentamicin P,S,T"
+ },
+ {
+  "name": "Povidone iodine",
+  "drug": "povidone iodine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "366. Povidone iodine P,S,T"
+ },
+ {
+  "name": "Atropine",
+  "drug": "atropine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "367. Atropine P,S,T"
+ },
+ {
+  "name": "Homatropine",
+  "drug": "homatropine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "369. Homatropine P,S,T"
+ },
+ {
+  "name": "Phenylephrine",
+  "drug": "phenylephrine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "370. Phenylephrine P,S,T"
+ },
+ {
+  "name": "Tropicamide",
+  "drug": "tropicamide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "372. Tropicamide P,S,T"
+ },
+ {
+  "name": "Dinoprostone",
+  "drug": "dinoprostone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "373. Dinoprostone S,T"
+ },
+ {
+  "name": "Methylergometrine",
+  "drug": "methylergometrine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "375. Methylergometrine P,S,T"
+ },
+ {
+  "name": "Misoprostol",
+  "drug": "misoprostol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "377. Misoprostol T"
+ },
+ {
+  "name": "Oxytocin",
+  "drug": "oxytocin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "379. Oxytocin S,T"
+ },
+ {
+  "name": "Betamethasone(pre term labour)",
+  "drug": "betamethasone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 27,
+  "quote": "381. Betamethasone(pre term labour) P,S,T"
+ },
+ {
+  "name": "Nifedipine(pre term labour)",
+  "drug": "nifedipine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 28,
+  "quote": "382. Nifedipine(pre term labour) S,T"
+ },
+ {
+  "name": "Amitriptyline",
+  "drug": "amitriptyline",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 28,
+  "quote": "383. Amitriptyline P,S,T"
+ },
+ {
+  "name": "Fluoxetine",
+  "drug": "fluoxetine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 28,
+  "quote": "387. Fluoxetine P,S,T"
+ },
+ {
+  "name": "Lithium",
+  "drug": "lithium",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 28,
+  "quote": "389. Lithium S,T"
+ },
+ {
+  "name": "Sodium valproate",
+  "drug": "valproate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 28,
+  "quote": "390. Sodium valproate P,S,T"
+ },
+ {
+  "name": "Clonazepam",
+  "drug": "clonazepam",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 28,
+  "quote": "392. Clonazepam P,S,T"
+ },
+ {
+  "name": "Clomipramine",
+  "drug": "clomipramine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 28,
+  "quote": "395. Clomipramine S,T"
+ },
+ {
+  "name": "Risperidone",
+  "drug": "risperidone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 28,
+  "quote": "398. Risperidone P,S,T"
+ },
+ {
+  "name": "Hydrocortisone",
+  "drug": "hydrocortisone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 28,
+  "quote": "401. Hydrocortisone P,S,T"
+ },
+ {
+  "name": "Ipratropium",
+  "drug": "ipratropium",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 28,
+  "quote": "403. Ipratropium P,S,T"
+ },
+ {
+  "name": "Oral liquid 2 mg/5 ml Salbutamol",
+  "drug": "oral liquid",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 28,
+  "quote": "407. Oral liquid 2 mg/5 ml Salbutamol P,S,T"
+ },
+ {
+  "name": "Tiotropium",
+  "drug": "tiotropium",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 28,
+  "quote": "410. Tiotropium P,S,T"
+ },
+ {
+  "name": "Glucose",
+  "drug": "glucose",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 28,
+  "quote": "412. Glucose P,S,T"
+ },
+ {
+  "name": "Glucose (A) + Sodium chloride(B)",
+  "drug": "glucose + sodium chloride",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 28,
+  "quote": "416. Glucose (A) + Sodium chloride(B) P,S,T"
+ },
+ {
+  "name": "Oral rehydration salts",
+  "drug": "ors",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "417. Oral rehydration salts P,S,T"
+ },
+ {
+  "name": "Potassium chloride",
+  "drug": "potassium chloride",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "418. Potassium chloride P,S,T"
+ },
+ {
+  "name": "Ringer lactate",
+  "drug": "ringer lactate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "420. Ringer lactate P,S,T"
+ },
+ {
+  "name": "Sodium bicarbonate",
+  "drug": "bicarbonate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "421. Sodium bicarbonate P,S,T"
+ },
+ {
+  "name": "Sodium chloride",
+  "drug": "sodium chloride",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "422. Sodium chloride P,S,T"
+ },
+ {
+  "name": "Water for Injection",
+  "drug": "water for injection",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "425. Water for Injection P,S,T"
+ },
+ {
+  "name": "Ascorbic acid(Vitamin C)",
+  "drug": "ascorbic acid",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "426. Ascorbic acid(Vitamin C) P,S,T"
+ },
+ {
+  "name": "Calcium carbonate",
+  "drug": "carbonate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "428. Calcium carbonate P,S,T"
+ },
+ {
+  "name": "Calcium gluconate",
+  "drug": "gluconate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "430. Calcium gluconate P,S,T"
+ },
+ {
+  "name": "Cholecalciferol",
+  "drug": "cholecalciferol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "431. Cholecalciferol P,S,T"
+ },
+ {
+  "name": "Nicotinamide",
+  "drug": "nicotinamide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "434. Nicotinamide P,S,T"
+ },
+ {
+  "name": "Pyridoxine",
+  "drug": "pyridoxine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "435. Pyridoxine P,S,T"
+ },
+ {
+  "name": "Riboflavin",
+  "drug": "riboflavin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "438. Riboflavin P,S,T"
+ },
+ {
+  "name": "Thiamine",
+  "drug": "thiamine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "439. Thiamine P,S,T"
+ },
+ {
+  "name": "Vitamin A",
+  "drug": "vitamin a",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "441. Vitamin A P,S,T"
+ },
+ {
+  "name": "Glycerin",
+  "drug": "glycerin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "445. Glycerin P,S,T"
+ },
+ {
+  "name": "Rabies vaccine",
+  "drug": "rabies vaccine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "446. Rabies vaccine P,S,T"
+ },
+ {
+  "name": "Carboxymethylcellulose",
+  "drug": "carboxymethylcellulose",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "447. Carboxymethylcellulose P,S,T"
+ },
+ {
+  "name": "Prednisolone(Antiinflamma tory medicine)",
+  "drug": "prednisolone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "448. Prednisolone(Antiinflamma tory medicine) P,S,T"
+ },
+ {
+  "name": "Proparacaine (Local anaesthetics)",
+  "drug": "proparacaine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "450. Proparacaine (Local anaesthetics) P,S,T"
+ },
+ {
+  "name": "Acetazolamide(Miotics)",
+  "drug": "acetazolamide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "451. Acetazolamide(Miotics) P,S,T"
+ },
+ {
+  "name": "Pilocarpine(Miotics)",
+  "drug": "pilocarpine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "452. Pilocarpine(Miotics) P,S,T"
+ },
+ {
+  "name": "Timolol(Miotics)",
+  "drug": "timolol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 29,
+  "quote": "454. Timolol(Miotics) P,S,T"
+ },
+ {
+  "name": "Isoflurane",
+  "drug": "isoflurane",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 31,
+  "quote": "1. Isoflurane S,T"
+ },
+ {
+  "name": "Ketamine",
+  "drug": "ketamine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 31,
+  "quote": "2. Ketamine P,S,T"
+ },
+ {
+  "name": "Nitrous oxide",
+  "drug": "nitrous oxide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 31,
+  "quote": "4. Nitrous oxide P,S,T"
+ },
+ {
+  "name": "Oxygen",
+  "drug": "oxygen",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 31,
+  "quote": "5. Oxygen P,S,T"
+ },
+ {
+  "name": "Propofol",
+  "drug": "propofol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 31,
+  "quote": "6. Propofol P,S,T"
+ },
+ {
+  "name": "Sevoflurane",
+  "drug": "sevoflurane",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 31,
+  "quote": "7. Sevoflurane T"
+ },
+ {
+  "name": "Thiopentone",
+  "drug": "thiopentone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 31,
+  "quote": "8. Thiopentone P,S,T"
+ },
+ {
+  "name": "Lignocaine",
+  "drug": "lidocaine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 31,
+  "quote": "12. Lignocaine P,S,T"
+ },
+ {
+  "name": "Lignocaine (A) +Adrenaline (B)",
+  "drug": "lignocaine +adrenaline",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 31,
+  "quote": "16. Lignocaine (A) +Adrenaline (B) P,S,T"
+ },
+ {
+  "name": "Prilocaine (A) +Lignocaine (B)",
+  "drug": "prilocaine +lignocaine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 31,
+  "quote": "18. Prilocaine (A) +Lignocaine (B) T"
+ },
+ {
+  "name": "Atropine",
+  "drug": "atropine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 31,
+  "quote": "19. Atropine P,S,T"
+ },
+ {
+  "name": "Glycopyrrolate",
+  "drug": "glycopyrrolate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 31,
+  "quote": "20. Glycopyrrolate S,T"
+ },
+ {
+  "name": "Midazolam",
+  "drug": "midazolam",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 31,
+  "quote": "21. Midazolam P,S,T"
+ },
+ {
+  "name": "Morphine",
+  "drug": "morphine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 31,
+  "quote": "26. Morphine P,S,T"
+ },
+ {
+  "name": "Acetylsalicylic Acid",
+  "drug": "aspirin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 31,
+  "quote": "28. Acetylsalicylic Acid P,S,T"
+ },
+ {
+  "name": "Diclofenac",
+  "drug": "diclofenac",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 31,
+  "quote": "31. Diclofenac P,S,T"
+ },
+ {
+  "name": "Ibuprofen",
+  "drug": "ibuprofen",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 31,
+  "quote": "33. Ibuprofen P,S,T"
+ },
+ {
+  "name": "Mefenamic acid",
+  "drug": "mefenamic acid",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 32,
+  "quote": "36. Mefenamic acid P,S,T"
+ },
+ {
+  "name": "All licensed oral liquid dosage forms Paracetamol",
+  "drug": "all licensed oral liquid dosage forms paracetamol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 32,
+  "quote": "40. All licensed oral liquid dosage forms Paracetamol P,S,T"
+ },
+ {
+  "name": "Fentanyl",
+  "drug": "fentanyl",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 32,
+  "quote": "44. Fentanyl S,T"
+ },
+ {
+  "name": "Morphine",
+  "drug": "morphine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 32,
+  "quote": "45. Morphine P,S,T"
+ },
+ {
+  "name": "Tramadol",
+  "drug": "tramadol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 32,
+  "quote": "48. Tramadol S,T"
+ },
+ {
+  "name": "Allopurinol",
+  "drug": "allopurinol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 32,
+  "quote": "51. Allopurinol P,S,T"
+ },
+ {
+  "name": "Colchicine",
+  "drug": "colchicine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 32,
+  "quote": "53. Colchicine P,S,T"
+ },
+ {
+  "name": "Azathioprine",
+  "drug": "azathioprine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 32,
+  "quote": "54. Azathioprine S, T"
+ },
+ {
+  "name": "Hydroxychloroqui",
+  "drug": "hydroxychloroqui",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 32,
+  "quote": "55. Hydroxychloroqui S,T"
+ },
+ {
+  "name": "Leflunomide",
+  "drug": "leflunomide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 32,
+  "quote": "57. Leflunomide S,T"
+ },
+ {
+  "name": "Methotrexate",
+  "drug": "methotrexate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 32,
+  "quote": "59. Methotrexate S,T"
+ },
+ {
+  "name": "Sulfasalazine",
+  "drug": "sulfasalazine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 32,
+  "quote": "63. Sulfasalazine S, T"
+ },
+ {
+  "name": "Adrenaline",
+  "drug": "adrenaline",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 32,
+  "quote": "64. Adrenaline P,S,T"
+ },
+ {
+  "name": "Cetrizine",
+  "drug": "cetirizine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 32,
+  "quote": "65. Cetrizine P,S,T"
+ },
+ {
+  "name": "Chlorpheniramine",
+  "drug": "chlorpheniramine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 32,
+  "quote": "67. Chlorpheniramine P,S,T"
+ },
+ {
+  "name": "Dexamethasone",
+  "drug": "dexamethasone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 32,
+  "quote": "69. Dexamethasone P,S,T"
+ },
+ {
+  "name": "Hydrocortisone",
+  "drug": "hydrocortisone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 32,
+  "quote": "71. Hydrocortisone P,S,T"
+ },
+ {
+  "name": "Pheniramine",
+  "drug": "pheniramine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 32,
+  "quote": "72. Pheniramine P,S,T"
+ },
+ {
+  "name": "Prednisolone",
+  "drug": "prednisolone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 33,
+  "quote": "73. Prednisolone P,S,T"
+ },
+ {
+  "name": "Activated charcoal",
+  "drug": "activated charcoal",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 33,
+  "quote": "78. Activated charcoal P,S,T"
+ },
+ {
+  "name": "Atropine",
+  "drug": "atropine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 33,
+  "quote": "79. Atropine P,S,T"
+ },
+ {
+  "name": "Calcium gluconate",
+  "drug": "gluconate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 33,
+  "quote": "80. Calcium gluconate P,S,T"
+ },
+ {
+  "name": "Desferrioxamine",
+  "drug": "desferrioxamine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 33,
+  "quote": "81. Desferrioxamine S,T"
+ },
+ {
+  "name": "Methylthioninium chloride (Methylene blue)",
+  "drug": "methylthioninium chloride",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 33,
+  "quote": "82. Methylthioninium chloride (Methylene blue) S,T"
+ },
+ {
+  "name": "Naloxone",
+  "drug": "naloxone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 33,
+  "quote": "83. Naloxone P,S,T"
+ },
+ {
+  "name": "Neostigmine",
+  "drug": "neostigmine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 33,
+  "quote": "84. Neostigmine P,S,T"
+ },
+ {
+  "name": "Snake venom antiserum a) Soluble/ liquidpolyvalent b)",
+  "drug": "snake venom antiserum a) soluble/ liquidpolyvalent b)",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 33,
+  "quote": "85. Snake venom antiserum a) Soluble/ liquidpolyvalent b) P,S,T"
+ },
+ {
+  "name": "Pralidoxime chloride (2- PAM)",
+  "drug": "pralidoxime chloride",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 33,
+  "quote": "87. Pralidoxime chloride (2- PAM) P,S,T"
+ },
+ {
+  "name": "Sodium nitrite",
+  "drug": "nitrite",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 33,
+  "quote": "88. Sodium nitrite S,T"
+ },
+ {
+  "name": "Sodium thiosulphate",
+  "drug": "thiosulphate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 33,
+  "quote": "89. Sodium thiosulphate S,T"
+ },
+ {
+  "name": "Carbamazepine",
+  "drug": "carbamazepine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 33,
+  "quote": "90. Carbamazepine P,S,T"
+ },
+ {
+  "name": "Diazepam",
+  "drug": "diazepam",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 33,
+  "quote": "97. Diazepam P,S,T"
+ },
+ {
+  "name": "Lorazepam",
+  "drug": "lorazepam",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 33,
+  "quote": "100. Lorazepam P,S,T"
+ },
+ {
+  "name": "Magnesium sulphate",
+  "drug": "magnesium sulphate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 33,
+  "quote": "103. Magnesium sulphate S,T"
+ },
+ {
+  "name": "Phenobarbitone",
+  "drug": "phenobarbital",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 33,
+  "quote": "104. Phenobarbitone P,S,T"
+ },
+ {
+  "name": "Phenytoin",
+  "drug": "phenytoin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 33,
+  "quote": "108. Phenytoin P,S,T"
+ },
+ {
+  "name": "Sodium valproate",
+  "drug": "valproate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 34,
+  "quote": "116. Sodium valproate P,S,T"
+ },
+ {
+  "name": "Albendazole",
+  "drug": "albendazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 34,
+  "quote": "123. Albendazole P,S,T"
+ },
+ {
+  "name": "Mebendazole",
+  "drug": "mebendazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 34,
+  "quote": "125. Mebendazole P,S,T"
+ },
+ {
+  "name": "Diethylcarbamazin (Antifilarial)",
+  "drug": "diethylcarbamazine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 34,
+  "quote": "127. Diethylcarbamazin (Antifilarial) P,S,T"
+ },
+ {
+  "name": "Praziquantel (Anti- schistosomal)",
+  "drug": "praziquantel",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 34,
+  "quote": "130. Praziquantel (Anti- schistosomal) S,T"
+ },
+ {
+  "name": "Amoxicillin",
+  "drug": "amoxicillin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 34,
+  "quote": "131. Amoxicillin P,S,T"
+ },
+ {
+  "name": "Ampicillin",
+  "drug": "ampicillin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 34,
+  "quote": "139. Ampicillin P,S,T"
+ },
+ {
+  "name": "Benzyl penicillin",
+  "drug": "benzyl penicillin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 34,
+  "quote": "143. Benzyl penicillin P,S,T"
+ },
+ {
+  "name": "Cefadroxil",
+  "drug": "cefadroxil",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 34,
+  "quote": "144. Cefadroxil P,S,T"
+ },
+ {
+  "name": "Cefazolin",
+  "drug": "cefazolin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 35,
+  "quote": "147. Cefazolin P,S,T"
+ },
+ {
+  "name": "Cefixime",
+  "drug": "cefixime",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 35,
+  "quote": "149. Cefixime S,T"
+ },
+ {
+  "name": "Cefotaxime",
+  "drug": "cefotaxime",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 35,
+  "quote": "153. Cefotaxime S,T"
+ },
+ {
+  "name": "Ceftazidime",
+  "drug": "ceftazidime",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 35,
+  "quote": "156. Ceftazidime S,T"
+ },
+ {
+  "name": "Ceftriaxone",
+  "drug": "ceftriaxone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 35,
+  "quote": "158. Ceftriaxone S,T"
+ },
+ {
+  "name": "Cloxacillin",
+  "drug": "cloxacillin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 35,
+  "quote": "161. Cloxacillin P,S,T"
+ },
+ {
+  "name": "Azithromycin",
+  "drug": "azithromycin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 35,
+  "quote": "165. Azithromycin P,S,T"
+ },
+ {
+  "name": "Ciprofloxacin",
+  "drug": "ciprofloxacin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 35,
+  "quote": "169. Ciprofloxacin P,S,T"
+ },
+ {
+  "name": "Doxycycline",
+  "drug": "doxycycline",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 35,
+  "quote": "176. Doxycycline P,S,T"
+ },
+ {
+  "name": "Gentamicin",
+  "drug": "gentamicin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 35,
+  "quote": "177. Gentamicin P,S,T"
+ },
+ {
+  "name": "Metronidazole",
+  "drug": "metronidazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 35,
+  "quote": "179. Metronidazole P,S,T"
+ },
+ {
+  "name": "Nitrofurantoin",
+  "drug": "nitrofurantoin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 35,
+  "quote": "183. Nitrofurantoin P,S,T"
+ },
+ {
+  "name": "Clofazimine ( Anti leprosy)",
+  "drug": "clofazimine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 35,
+  "quote": "185. Clofazimine ( Anti leprosy) P,S,T"
+ },
+ {
+  "name": "Dapsone ( Anti leprosy)",
+  "drug": "dapsone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 35,
+  "quote": "187. Dapsone ( Anti leprosy) P,S,T"
+ },
+ {
+  "name": "Rifampicin ( Anti leprosy)",
+  "drug": "rifampicin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 36,
+  "quote": "190. Rifampicin ( Anti leprosy) P,S,T"
+ },
+ {
+  "name": "Capreomycin",
+  "drug": "capreomycin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 36,
+  "quote": "192. Capreomycin P, S, T"
+ },
+ {
+  "name": "Clotrimazole",
+  "drug": "clotrimazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 36,
+  "quote": "193. Clotrimazole P,S,T"
+ },
+ {
+  "name": "Fluconazole",
+  "drug": "fluconazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 36,
+  "quote": "194. Fluconazole P,S,T"
+ },
+ {
+  "name": "Griseofulvin",
+  "drug": "griseofulvin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 36,
+  "quote": "201. Griseofulvin P,S,T"
+ },
+ {
+  "name": "Acyclovir ( Anti herpes)",
+  "drug": "acyclovir",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 36,
+  "quote": "204. Acyclovir ( Anti herpes) P,S,T"
+ },
+ {
+  "name": "Entecavir",
+  "drug": "entecavir",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 36,
+  "quote": "209. Entecavir S,T"
+ },
+ {
+  "name": "Pegylated interferon alfa 2a",
+  "drug": "pegylated interferon alfa 2a",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 36,
+  "quote": "211. Pegylated interferon alfa 2a S,T"
+ },
+ {
+  "name": "Ribavirin",
+  "drug": "ribavirin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 36,
+  "quote": "215. Ribavirin S,T"
+ },
+ {
+  "name": "Sofosbuvir",
+  "drug": "sofosbuvir",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 36,
+  "quote": "216. Sofosbuvir S,T"
+ },
+ {
+  "name": "Tenofovir",
+  "drug": "tenofovir",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 36,
+  "quote": "217. Tenofovir S,T"
+ },
+ {
+  "name": "Metronidazole",
+  "drug": "metronidazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 36,
+  "quote": "218. Metronidazole P,S,T"
+ },
+ {
+  "name": "Artemether (A) +",
+  "drug": "artemether +",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 36,
+  "quote": "223. Artemether (A) + P,S,T"
+ },
+ {
+  "name": "Artesunate",
+  "drug": "artesunate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 37,
+  "quote": "227. Artesunate P,S,T"
+ },
+ {
+  "name": "Chloroquine",
+  "drug": "chloroquine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 37,
+  "quote": "234. Chloroquine P,S,T"
+ },
+ {
+  "name": "Primaquine",
+  "drug": "primaquine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 37,
+  "quote": "236. Primaquine P,S,T"
+ },
+ {
+  "name": "Quinine",
+  "drug": "quinine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 37,
+  "quote": "239. Quinine P,S,T"
+ },
+ {
+  "name": "Flunarizine",
+  "drug": "flunarizine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 37,
+  "quote": "244. Flunarizine P,S,T"
+ },
+ {
+  "name": "Propranolol",
+  "drug": "propranolol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 37,
+  "quote": "246. Propranolol P,S,T"
+ },
+ {
+  "name": "Erythropoietin",
+  "drug": "erythropoietin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 37,
+  "quote": "249. Erythropoietin S,T"
+ },
+ {
+  "name": "Ferrous salts",
+  "drug": "ferrous salts",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 37,
+  "quote": "251. Ferrous salts P,S,T"
+ },
+ {
+  "name": "Ferrous salt (A) + Folic acid (B)",
+  "drug": "ferrous salt + folic acid",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 37,
+  "quote": "253. Ferrous salt (A) + Folic acid (B) P,S,T"
+ },
+ {
+  "name": "Folic acid",
+  "drug": "folic acid",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 38,
+  "quote": "256. Folic acid P,S,T"
+ },
+ {
+  "name": "Hydroxocobalamin",
+  "drug": "hydroxocobalamin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 38,
+  "quote": "257. Hydroxocobalamin P,S,T"
+ },
+ {
+  "name": "Hydroxyurea",
+  "drug": "hydroxyurea",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 38,
+  "quote": "258. Hydroxyurea P,S,T"
+ },
+ {
+  "name": "Iron sucrose",
+  "drug": "iron sucrose",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 38,
+  "quote": "259. Iron sucrose S,T"
+ },
+ {
+  "name": "Enoxaparin",
+  "drug": "enoxaparin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 38,
+  "quote": "260. Enoxaparin T"
+ },
+ {
+  "name": "Heparin",
+  "drug": "heparin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 38,
+  "quote": "262. Heparin S,T"
+ },
+ {
+  "name": "Phytomenadione(Vitamin K1)",
+  "drug": "phytomenadione",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 38,
+  "quote": "264. Phytomenadione(Vitamin K1) P,S,T"
+ },
+ {
+  "name": "Protamine",
+  "drug": "protamine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 38,
+  "quote": "266. Protamine S,T"
+ },
+ {
+  "name": "Tranexamic acid",
+  "drug": "tranexamic acid",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 38,
+  "quote": "267. Tranexamic acid P,S,T"
+ },
+ {
+  "name": "Warfarin",
+  "drug": "warfarin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 38,
+  "quote": "269. Warfarin S,T"
+ },
+ {
+  "name": "Clopidogrel",
+  "drug": "clopidogrel",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 38,
+  "quote": "273. Clopidogrel P,S,T"
+ },
+ {
+  "name": "Diltiazem",
+  "drug": "diltiazem",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 38,
+  "quote": "274. Diltiazem P,S,T"
+ },
+ {
+  "name": "Glyceryl trinitrate",
+  "drug": "nitroglycerin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 38,
+  "quote": "278. Glyceryl trinitrate P,S,T"
+ },
+ {
+  "name": "Isosorbide-5- mononitrate",
+  "drug": "isosorbide-5- mononitrate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 38,
+  "quote": "280. Isosorbide-5- mononitrate P,S,T"
+ },
+ {
+  "name": "Isosorbide dinitrate",
+  "drug": "isosorbide dinitrate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 38,
+  "quote": "284. Isosorbide dinitrate P,S,T"
+ },
+ {
+  "name": "Metoprolol",
+  "drug": "metoprolol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 38,
+  "quote": "286. Metoprolol P,S,T"
+ },
+ {
+  "name": "Adenosine",
+  "drug": "adenosine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 38,
+  "quote": "290. Adenosine S,T"
+ },
+ {
+  "name": "Amiodarone",
+  "drug": "amiodarone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 38,
+  "quote": "291. Amiodarone S,T"
+ },
+ {
+  "name": "Lignocaine",
+  "drug": "lidocaine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 39,
+  "quote": "294. Lignocaine S,T"
+ },
+ {
+  "name": "Verapamil",
+  "drug": "verapamil",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 39,
+  "quote": "295. Verapamil S,T"
+ },
+ {
+  "name": "Dobutamine",
+  "drug": "dobutamine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 39,
+  "quote": "298. Dobutamine S,T"
+ },
+ {
+  "name": "Dopamine",
+  "drug": "dopamine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 39,
+  "quote": "299. Dopamine S,T"
+ },
+ {
+  "name": "Amlodipine",
+  "drug": "amlodipine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 39,
+  "quote": "300. Amlodipine P,S,T"
+ },
+ {
+  "name": "Atenolol",
+  "drug": "atenolol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 39,
+  "quote": "303. Atenolol P,S,T"
+ },
+ {
+  "name": "Enalapril",
+  "drug": "enalapril",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 39,
+  "quote": "305. Enalapril P,S,T"
+ },
+ {
+  "name": "Hydrochlorothiazide",
+  "drug": "hydrochlorothiazide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 39,
+  "quote": "307. Hydrochlorothiazide P,S,T"
+ },
+ {
+  "name": "Labetalol",
+  "drug": "labetalol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 39,
+  "quote": "309. Labetalol P,S,T"
+ },
+ {
+  "name": "Methyldopa",
+  "drug": "methyldopa",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 39,
+  "quote": "310. Methyldopa P,S,T"
+ },
+ {
+  "name": "Ramipril",
+  "drug": "ramipril",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 39,
+  "quote": "312. Ramipril P,S,T"
+ },
+ {
+  "name": "Telmisartan",
+  "drug": "telmisartan",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 39,
+  "quote": "314. Telmisartan P,S,T"
+ },
+ {
+  "name": "Digoxin",
+  "drug": "digoxin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 39,
+  "quote": "317. Digoxin S,T"
+ },
+ {
+  "name": "Noradrenaline",
+  "drug": "noradrenaline",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 39,
+  "quote": "320. Noradrenaline S,T"
+ },
+ {
+  "name": "Effervescent/ Dispersible/ Enteric Acetylsalicylic acid",
+  "drug": "effervescent/ dispersible/ enteric acetylsalicylic acid",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 39,
+  "quote": "322. Effervescent/ Dispersible/ Enteric Acetylsalicylic acid P,S,T"
+ },
+ {
+  "name": "Heparin",
+  "drug": "heparin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 39,
+  "quote": "324. Heparin S,T"
+ },
+ {
+  "name": "Streptokinase",
+  "drug": "streptokinase",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 39,
+  "quote": "326. Streptokinase S,T"
+ },
+ {
+  "name": "Atorvastatin (Hypolipidemic)",
+  "drug": "atorvastatin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 39,
+  "quote": "328. Atorvastatin (Hypolipidemic) P,S,T"
+ },
+ {
+  "name": "Clotrimazole",
+  "drug": "clotrimazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "331. Clotrimazole P,S,T"
+ },
+ {
+  "name": "Methylrosanilinium chloride(Gentian Violet)",
+  "drug": "methylrosanilinium chloride",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "332. Methylrosanilinium chloride(Gentian Violet) P,S,T"
+ },
+ {
+  "name": "Povidone iodine",
+  "drug": "povidone iodine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "333. Povidone iodine P,S,T"
+ },
+ {
+  "name": "Silver sulphadiazine",
+  "drug": "silver sulphadiazine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "334. Silver sulphadiazine P,S,T"
+ },
+ {
+  "name": "Betamethasone",
+  "drug": "betamethasone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "335. Betamethasone P,S,T"
+ },
+ {
+  "name": "Calamine",
+  "drug": "calamine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "337. Calamine P,S,T"
+ },
+ {
+  "name": "Benzoyl peroxide",
+  "drug": "benzoyl peroxide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "338. Benzoyl peroxide P,S,T"
+ },
+ {
+  "name": "Coal tar",
+  "drug": "coal tar",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "339. Coal tar P,S,T"
+ },
+ {
+  "name": "Salicylic acid",
+  "drug": "salicylic acid",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "340. Salicylic acid P,S,T"
+ },
+ {
+  "name": "Glycerin",
+  "drug": "glycerin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "341. Glycerin P,S,T"
+ },
+ {
+  "name": "White Petrolatum",
+  "drug": "white petrolatum",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "342. White Petrolatum P,S,T"
+ },
+ {
+  "name": "Permethrin",
+  "drug": "permethrin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "343. Permethrin P,S,T"
+ },
+ {
+  "name": "Fluorescein",
+  "drug": "fluorescein",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "345. Fluorescein S,T"
+ },
+ {
+  "name": "Lignocaine",
+  "drug": "lidocaine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "346. Lignocaine S,T"
+ },
+ {
+  "name": "Tropicamide",
+  "drug": "tropicamide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "347. Tropicamide S,T"
+ },
+ {
+  "name": "Barium sulphate",
+  "drug": "barium sulphate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "348. Barium sulphate S,T"
+ },
+ {
+  "name": "Iohexol",
+  "drug": "iohexol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "350. Iohexol S,T"
+ },
+ {
+  "name": "Cetrimide",
+  "drug": "cetrimide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "351. Cetrimide P,S,T"
+ },
+ {
+  "name": "Chlorhexidine",
+  "drug": "chlorhexidine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "352. Chlorhexidine P,S,T"
+ },
+ {
+  "name": "Ethyl alcohol(Denatured)",
+  "drug": "ethyl alcohol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "353. Ethyl alcohol(Denatured) P,S,T"
+ },
+ {
+  "name": "Hydrogen peroxide",
+  "drug": "hydrogen peroxide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "354. Hydrogen peroxide P,S,T"
+ },
+ {
+  "name": "Methylrosanilinium chloride(Gentian Violet)",
+  "drug": "methylrosanilinium chloride",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "355. Methylrosanilinium chloride(Gentian Violet) P,S,T"
+ },
+ {
+  "name": "Povidone iodine",
+  "drug": "povidone iodine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "356. Povidone iodine P,S,T"
+ },
+ {
+  "name": "Bleaching powder",
+  "drug": "bleaching powder",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "357. Bleaching powder P,S,T"
+ },
+ {
+  "name": "Glutaraldehyde",
+  "drug": "glutaraldehyde",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "358. Glutaraldehyde S,T"
+ },
+ {
+  "name": "Potassium permanganate",
+  "drug": "permanganate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "359. Potassium permanganate P,S,T"
+ },
+ {
+  "name": "Furosemide",
+  "drug": "furosemide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 40,
+  "quote": "360. Furosemide P,S,T"
+ },
+ {
+  "name": "Hydrochlorothiazide",
+  "drug": "hydrochlorothiazide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 41,
+  "quote": "363. Hydrochlorothiazide P,S,T"
+ },
+ {
+  "name": "Mannitol",
+  "drug": "mannitol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 41,
+  "quote": "365. Mannitol P,S,T"
+ },
+ {
+  "name": "Spironolactone",
+  "drug": "spironolactone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 41,
+  "quote": "367. Spironolactone P,S,T"
+ },
+ {
+  "name": "Ciprofloxacin",
+  "drug": "ciprofloxacin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 41,
+  "quote": "369. Ciprofloxacin P,S,T"
+ },
+ {
+  "name": "Clotrimazole",
+  "drug": "clotrimazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 41,
+  "quote": "370. Clotrimazole P,S,T"
+ },
+ {
+  "name": "Xylometazoline",
+  "drug": "xylometazoline",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 41,
+  "quote": "371. Xylometazoline P,S,T"
+ },
+ {
+  "name": "Omeprazole",
+  "drug": "omeprazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 41,
+  "quote": "373. Omeprazole P,S,T"
+ },
+ {
+  "name": "Pantoprazole",
+  "drug": "pantoprazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 41,
+  "quote": "375. Pantoprazole S,T"
+ },
+ {
+  "name": "Ranitidine",
+  "drug": "ranitidine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 41,
+  "quote": "376. Ranitidine P,S,T"
+ },
+ {
+  "name": "Domperidone",
+  "drug": "domperidone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 41,
+  "quote": "379. Domperidone P,S,T"
+ },
+ {
+  "name": "Ondansetron",
+  "drug": "ondansetron",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 41,
+  "quote": "381. Ondansetron S,T"
+ },
+ {
+  "name": "Dicyclomine",
+  "drug": "dicyclomine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 41,
+  "quote": "384. Dicyclomine P,S,T"
+ },
+ {
+  "name": "Hyoscine butylbromide",
+  "drug": "hyoscine butylbromide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 41,
+  "quote": "387. Hyoscine butylbromide P,S,T"
+ },
+ {
+  "name": "Bisacodyl",
+  "drug": "bisacodyl",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 41,
+  "quote": "389. Bisacodyl P,S,T"
+ },
+ {
+  "name": "Lactulose",
+  "drug": "lactulose",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 41,
+  "quote": "391. Lactulose S,T"
+ },
+ {
+  "name": "Oral rehydration salts",
+  "drug": "ors",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 41,
+  "quote": "392. Oral rehydration salts P,S,T"
+ },
+ {
+  "name": "Zinc sulphate",
+  "drug": "zinc sulphate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 41,
+  "quote": "393. Zinc sulphate P,S,T"
+ },
+ {
+  "name": "Dexamethasone",
+  "drug": "dexamethasone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 41,
+  "quote": "394. Dexamethasone S,T"
+ },
+ {
+  "name": "Hydrocortisone",
+  "drug": "hydrocortisone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 41,
+  "quote": "396. Hydrocortisone P,S,T"
+ },
+ {
+  "name": "Methylprednisolone",
+  "drug": "methylprednisolone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 41,
+  "quote": "399. Methylprednisolone S,T"
+ },
+ {
+  "name": "Prednisolone",
+  "drug": "prednisolone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 42,
+  "quote": "403. Prednisolone P,S,T"
+ },
+ {
+  "name": "Ethinylestradiol(A) + Levonorgestrel",
+  "drug": "ethinylestradiol + levonorgestrel",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 42,
+  "quote": "406. Ethinylestradiol(A) + Levonorgestrel P,S,T"
+ },
+ {
+  "name": "Ethinylestradiol(A) + Norethisterone",
+  "drug": "ethinylestradiol + norethisterone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 42,
+  "quote": "407. Ethinylestradiol(A) + Norethisterone P,S,T"
+ },
+ {
+  "name": "IUD containing Copper",
+  "drug": "iud containing copper",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 42,
+  "quote": "408. IUD containing Copper P,S,T"
+ },
+ {
+  "name": "Condom",
+  "drug": "condom",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 42,
+  "quote": "409. Condom P,S,T"
+ },
+ {
+  "name": "Ethinylestradiol",
+  "drug": "ethinylestradiol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 42,
+  "quote": "410. Ethinylestradiol P,S,T"
+ },
+ {
+  "name": "Levonorgestrel",
+  "drug": "levonorgestrel",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 42,
+  "quote": "412. Levonorgestrel P,S,T"
+ },
+ {
+  "name": "Glimepiride",
+  "drug": "glimepiride",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 42,
+  "quote": "413. Glimepiride P,S,T"
+ },
+ {
+  "name": "Insulin (Soluble)",
+  "drug": "insulin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 42,
+  "quote": "415. Insulin (Soluble) P,S,T"
+ },
+ {
+  "name": "Intermediate Acting (NPH) Insulin",
+  "drug": "intermediate acting insulin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 42,
+  "quote": "416. Intermediate Acting (NPH) Insulin P,S,T"
+ },
+ {
+  "name": "Metformin",
+  "drug": "metformin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 42,
+  "quote": "417. Metformin P,S,T"
+ },
+ {
+  "name": "Glucose ( Hypoglycaemia)",
+  "drug": "glucose",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 42,
+  "quote": "421. Glucose ( Hypoglycaemia) P,S,T"
+ },
+ {
+  "name": "Clomiphene ( Ovulation)",
+  "drug": "clomiphene",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 42,
+  "quote": "422. Clomiphene ( Ovulation) T"
+ },
+ {
+  "name": "Norethisterone",
+  "drug": "norethisterone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 42,
+  "quote": "424. Norethisterone P,S,T"
+ },
+ {
+  "name": "Carbimazole",
+  "drug": "carbimazole",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 42,
+  "quote": "425. Carbimazole P,S,T"
+ },
+ {
+  "name": "Levothyroxine",
+  "drug": "levothyroxine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 42,
+  "quote": "427. Levothyroxine P,S,T"
+ },
+ {
+  "name": "Atracurium",
+  "drug": "atracurium",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 42,
+  "quote": "428. Atracurium S,T"
+ },
+ {
+  "name": "Neostigmine",
+  "drug": "neostigmine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 42,
+  "quote": "429. Neostigmine S,T"
+ },
+ {
+  "name": "Surfactant",
+  "drug": "surfactant",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 42,
+  "quote": "431. Surfactant S,T"
+ },
+ {
+  "name": "Acyclovir",
+  "drug": "acyclovir",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 42,
+  "quote": "433. Acyclovir P,S,T"
+ },
+ {
+  "name": "Ciprofloxacin",
+  "drug": "ciprofloxacin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "434. Ciprofloxacin P,S,T"
+ },
+ {
+  "name": "Erythromycin",
+  "drug": "erythromycin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "436. Erythromycin P,S,T"
+ },
+ {
+  "name": "Gentamicin",
+  "drug": "gentamicin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "437. Gentamicin P,S,T"
+ },
+ {
+  "name": "Povidone iodine",
+  "drug": "povidone iodine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "438. Povidone iodine P,S,T"
+ },
+ {
+  "name": "Prednisolone(Antiinflamma tory medicine)",
+  "drug": "prednisolone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "439. Prednisolone(Antiinflamma tory medicine) P,S,T"
+ },
+ {
+  "name": "Proparacaine (Local anaesthetics)",
+  "drug": "proparacaine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "441. Proparacaine (Local anaesthetics) P,S,T"
+ },
+ {
+  "name": "Acetazolamide(Miotics)",
+  "drug": "acetazolamide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "442. Acetazolamide(Miotics) P,S,T"
+ },
+ {
+  "name": "Pilocarpine(Miotics)",
+  "drug": "pilocarpine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "443. Pilocarpine(Miotics) P,S,T"
+ },
+ {
+  "name": "Timolol(Miotics)",
+  "drug": "timolol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "445. Timolol(Miotics) P,S,T"
+ },
+ {
+  "name": "Atropine",
+  "drug": "atropine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "447. Atropine P,S,T"
+ },
+ {
+  "name": "Homatropine",
+  "drug": "homatropine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "449. Homatropine P,S,T"
+ },
+ {
+  "name": "Phenylephrine",
+  "drug": "phenylephrine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "450. Phenylephrine P,S,T"
+ },
+ {
+  "name": "Tropicamide",
+  "drug": "tropicamide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "452. Tropicamide P,S,T"
+ },
+ {
+  "name": "Carboxymethylcellulose",
+  "drug": "carboxymethylcellulose",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "453. Carboxymethylcellulose P,S,T"
+ },
+ {
+  "name": "Dinoprostone",
+  "drug": "dinoprostone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "454. Dinoprostone S,T"
+ },
+ {
+  "name": "Methylergometrine",
+  "drug": "methylergometrine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "456. Methylergometrine P,S,T"
+ },
+ {
+  "name": "Mifepristone",
+  "drug": "mifepristone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "458. Mifepristone T"
+ },
+ {
+  "name": "Misoprostol",
+  "drug": "misoprostol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "459. Misoprostol T"
+ },
+ {
+  "name": "Oxytocin",
+  "drug": "oxytocin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "461. Oxytocin S,T"
+ },
+ {
+  "name": "Betamethasone(pre term labour)",
+  "drug": "betamethasone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "463. Betamethasone(pre term labour) P,S,T"
+ },
+ {
+  "name": "Nifedipine(pre term labour)",
+  "drug": "nifedipine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "464. Nifedipine(pre term labour) S,T"
+ },
+ {
+  "name": "Risperidone",
+  "drug": "risperidone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "465. Risperidone P,S,T"
+ },
+ {
+  "name": "Amitriptyline",
+  "drug": "amitriptyline",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 43,
+  "quote": "469. Amitriptyline P,S,T"
+ },
+ {
+  "name": "Escitalopram",
+  "drug": "escitalopram",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 44,
+  "quote": "473. Escitalopram S,T"
+ },
+ {
+  "name": "Fluoxetine",
+  "drug": "fluoxetine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 44,
+  "quote": "476. Fluoxetine P,S,T"
+ },
+ {
+  "name": "Lithium",
+  "drug": "lithium",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 44,
+  "quote": "478. Lithium S,T"
+ },
+ {
+  "name": "Sodium valproate",
+  "drug": "valproate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 44,
+  "quote": "479. Sodium valproate P,S,T"
+ },
+ {
+  "name": "Clonazepam",
+  "drug": "clonazepam",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 44,
+  "quote": "481. Clonazepam P,S,T"
+ },
+ {
+  "name": "Clomipramine",
+  "drug": "clomipramine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 44,
+  "quote": "484. Clomipramine S,T"
+ },
+ {
+  "name": "Fluoxetine",
+  "drug": "fluoxetine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 44,
+  "quote": "487. Fluoxetine P,S,T"
+ },
+ {
+  "name": "Inhalation (MDI/DPI) 200 mcg/dose Budesonide",
+  "drug": "inhalation",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 44,
+  "quote": "492. Inhalation (MDI/DPI) 200 mcg/dose Budesonide P,S,T"
+ },
+ {
+  "name": "Inhalation (MDI/DPI) 200 mcg (A) + (B)",
+  "drug": "inhalation",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 44,
+  "quote": "496. Inhalation (MDI/DPI) 200 mcg (A) + (B) P,S,T"
+ },
+ {
+  "name": "Hydrocortisone",
+  "drug": "hydrocortisone",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 44,
+  "quote": "498. Hydrocortisone P,S,T"
+ },
+ {
+  "name": "Ipratropium",
+  "drug": "ipratropium",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 44,
+  "quote": "500. Ipratropium P,S,T"
+ },
+ {
+  "name": "Salbutamol",
+  "drug": "salbutamol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 44,
+  "quote": "502. Salbutamol P,S,T"
+ },
+ {
+  "name": "Tiotropium",
+  "drug": "tiotropium",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "507. Tiotropium P,S,T"
+ },
+ {
+  "name": "Glucose",
+  "drug": "glucose",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "509. Glucose P,S,T"
+ },
+ {
+  "name": "Glucose (A) + Sodium chloride(B)",
+  "drug": "glucose + sodium chloride",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "513. Glucose (A) + Sodium chloride(B) P,S,T"
+ },
+ {
+  "name": "Oral rehydration salts",
+  "drug": "ors",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "514. Oral rehydration salts P,S,T"
+ },
+ {
+  "name": "Potassium chloride",
+  "drug": "potassium chloride",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "515. Potassium chloride P,S,T"
+ },
+ {
+  "name": "Ringer lactate",
+  "drug": "ringer lactate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "517. Ringer lactate P,S,T"
+ },
+ {
+  "name": "Sodium bicarbonate",
+  "drug": "bicarbonate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "518. Sodium bicarbonate P,S,T"
+ },
+ {
+  "name": "Sodium chloride",
+  "drug": "sodium chloride",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "519. Sodium chloride P,S,T"
+ },
+ {
+  "name": "Water for Injection",
+  "drug": "water for injection",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "522. Water for Injection P,S,T"
+ },
+ {
+  "name": "Ascorbic acid(Vitamin C)",
+  "drug": "ascorbic acid",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "523. Ascorbic acid(Vitamin C) P,S,T"
+ },
+ {
+  "name": "Calcium carbonate",
+  "drug": "carbonate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "525. Calcium carbonate P,S,T"
+ },
+ {
+  "name": "Calcium gluconate",
+  "drug": "gluconate",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "527. Calcium gluconate P,S,T"
+ },
+ {
+  "name": "Cholecalciferol",
+  "drug": "cholecalciferol",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "528. Cholecalciferol P,S,T"
+ },
+ {
+  "name": "Nicotinamide",
+  "drug": "nicotinamide",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "531. Nicotinamide P,S,T"
+ },
+ {
+  "name": "Pyridoxine",
+  "drug": "pyridoxine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "532. Pyridoxine P,S,T"
+ },
+ {
+  "name": "Riboflavin",
+  "drug": "riboflavin",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "535. Riboflavin P,S,T"
+ },
+ {
+  "name": "Thiamine",
+  "drug": "thiamine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "536. Thiamine P,S,T"
+ },
+ {
+  "name": "Vitamin A",
+  "drug": "vitamin a",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "538. Vitamin A P,S,T"
+ },
+ {
+  "name": "Rabies vaccine",
+  "drug": "rabies vaccine",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "542. Rabies vaccine P,S,T"
+ },
+ {
+  "name": "Haemodialysis fluid (Dialysis solutions)",
+  "drug": "haemodialysis fluid",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "543. Haemodialysis fluid (Dialysis solutions) S,T"
+ },
+ {
+  "name": "Intraperitoneal dialysis",
+  "drug": "intraperitoneal dialysis",
+  "facility": "CHC",
+  "sha256": "7acf684fe02a0879ba3333bd79679467545d7c7a6f851bb8006e542fe13df222",
+  "page": 45,
+  "quote": "544. Intraperitoneal dialysis S,T"
+ }
+]
