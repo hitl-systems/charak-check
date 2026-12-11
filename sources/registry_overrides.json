@@ -1,0 +1,6 @@
+{
+ "_note": "Hand fixes for files ICMR's listing page does not place. Each says why.",
+ "https://stw.icmr.org.in/Pdfs/1725951640_cardiology.pdf": {"kind": "stw_specialty_all", "volume": "I", "specialty": "Cardiology", "title": "Cardiology (All), mirror copy", "why": "older copy on the STW site; ICMR now links 1793170714_cardiologyall.pdf"},
+ "https://stw.icmr.org.in/Pdfs/1725952346_nephrology_all.pdf": {"kind": "stw_specialty_all", "volume": "I", "specialty": "Nephrology", "title": "Nephrology (All), mirror copy", "why": "older copy on the STW site; ICMR now links 1793170716_nephrology.pdf"},
+ "https://stw.icmr.org.in/Pdfs/1725952339_obg_all.pdf": {"kind": "stw_specialty_all", "volume": "I", "specialty": "Obstetrics & Gynecology", "title": "Obstetrics & Gynecology (All), mirror copy", "why": "older copy on the STW site; ICMR now links 1771568637_obg_all-2.pdf"}
+}

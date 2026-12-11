@@ -1,0 +1,18 @@
+charak-check
+Copyright 2026 HITL Systems
+
+The code, proofs, readings and site in this repository are licensed under the Apache License 2.0 (see LICENSE).
+
+The guidance itself is not ours. The Standard Treatment Workflows belong to the Department of Health Research and
+the Indian Council of Medical Research; the other sources belong to the Ministry of Health and Family Welfare, CDSCO,
+NPPA and the national programmes that publish them. The STWs state: "No part of these workflows may be transmitted
+or reproduced in any form or by any means without prior permission from the organization."
+
+So this repository does not contain the source documents or their text. It lists each source's official address and
+SHA-256 fingerprint (data/MANIFEST.json, docs/sources.md); tools/fetch.py downloads them from those addresses, and
+the page text used by the Lean checks is generated from them at build time and never committed. What we publish
+are short quotations, each with its page reference, for the purpose of criticism and review under section 52(1)(a)
+of the Copyright Act, 1957. No quotation is longer than 40 words.
+
+This is not an official text and not medical advice. No doctor has reviewed the findings. The official text is the
+document at its official address.

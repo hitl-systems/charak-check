@@ -1,0 +1,8 @@
+# Sources are fetched by tools/fetch.py and never committed (see NOTICE)
+data/raw/
+data/text/
+# Page text in Lean is generated from the sources at build time
+Charak/Pages/
+.lake/
+__pycache__/
+*.egg-info/
