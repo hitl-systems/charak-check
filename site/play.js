@@ -114,9 +114,15 @@ function marked(text, quantities) {
     .replace(/(\d)([a-z%])/i, "$1\\s*$2").replace(/\//g, "\\s*/\\s*")).join("|") + ")", "gi");
   return text.split(re).map((part, k) => k % 2 ? `<mark>${esc(part)}</mark>` : esc(part)).join("");
 }
-$("copies").innerHTML = TOYS.copies.map(c => `<div class="f"><h3>${esc(c.topic)}</h3>
-  <div><div class="label">The single PDF</div>${c.a.map(q => `<blockquote>"${marked(q, c.only_a)}"</blockquote>`).join("")}</div>
-  <div><div class="label">${esc(c.copy)}</div>${c.b.map(q => `<blockquote>"${marked(q, c.only_b)}"</blockquote>`).join("")}</div></div>`).join("");
+const workflows = {};  // one entry per workflow: its single PDF, then each larger book that repeats it
+for (const c of TOYS.copies) {
+  const w = workflows[c.topic] ??= {a: c.a, only_a: new Set(), books: []};
+  w.books.push(c);
+  c.only_a.forEach(q => w.only_a.add(q));
+}
+const column = (title, quotes, only) => `<div><div class="label">${esc(title)}</div>${quotes.map(q => `<blockquote>"${marked(q, only)}"</blockquote>`).join("")}</div>`;
+$("copies").innerHTML = Object.values(workflows).map(w => `<div class="copies">
+  ${column("The single PDF", w.a, [...w.only_a])}${w.books.map(c => column(c.copy, c.b, c.only_b)).join("")}</div>`).join("");
 
 // ---- Check a dosing table you type: the same rules, on bands read from text.
 function band(t) {

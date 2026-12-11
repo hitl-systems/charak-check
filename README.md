@@ -11,6 +11,8 @@ Each finding is a statement about the text, with the exact words and page, such 
 
 No doctor has reviewed the findings, and none of them says what a dose should be. Read [docs/limits.md](docs/limits.md) before using them.
 
+- Try it in your browser: [hitl.systems/research/charak-check](https://hitl.systems/research/charak-check/)
+- How it works, in plain words: [How we check India's clinical guidance with Lean](https://hitl.systems/articles/how-we-check-indian-clinical-guidance-with-lean/)
 - Findings: [docs/findings.md](docs/findings.md)
 - Sources, each with its address and SHA-256: [docs/sources.md](docs/sources.md)
 

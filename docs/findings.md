@@ -176,16 +176,16 @@ Not yet checked by a person. Model pre-check (sonnet): true. Table 4 on the cite
 
 ### "Bacterial skin Infections" as a single PDF and inside "Dermatology (All)" (p10) state different quantities.
 
-- "INFECTION Cotrimoxazole 2 DS tablets BD Doxycycline 100 mg BD IV ANTIBIOTICS FOR" ([Bacterial skin Infections](https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_bacterial_skin_infections.pdf), page 1)
+- "mg/kg/day) Amoxicillin clavulanate combination: 625mg TDS Minocycline 100 mg BD Linezolid 600 mg" ([Bacterial skin Infections](https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_bacterial_skin_infections.pdf), page 1)
 - "tablets BD Doxycycline 100 mg BD Minocycine 200 mg BD Linezolid 600 mg" ([Dermatology (All)](https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967364_dermatology_all.pdf), page 10)
 
-Lean: `Charak.f198c625378_quote*`. Id `f198c625378`.
-Not yet checked by a person. Model pre-check (sonnet): true. The Dermatology (All) page 10 lists "Minocycine 200 mg BD" among the oral MRSA antibiotics, while the single Bacterial Skin Infections PDF says "Minocycline 100 mg BD". The 100 mg line is displaced in the extracted text but sits with Linezolid 600 mg BD from the same list, so this is a real quantity difference, although the cited quotes do not show the 100 mg figure.
+Lean: `Charak.fb1ebe5ff14_quote*`. Id `fb1ebe5ff14`.
+Not yet checked by a person. Model pre-check (sonnet): true. In the oral MRSA antibiotic list, the single PDF reads "Minocycline 100 mg BD", while page 10 of the Dermatology compilation reads "Minocycine 200 mg BD" (spelled that way). The text order differs between the two extractions, but each has only one minocycline entry, so the difference in quantity is not caused by ordering.
 
 ### "Bacterial skin Infections" as a single PDF and inside "STWs Volume III" (p11) state different quantities.
 
-- "INFECTION Cotrimoxazole 2 DS tablets BD Doxycycline 100 mg BD IV ANTIBIOTICS FOR" ([Bacterial skin Infections](https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_bacterial_skin_infections.pdf), page 1)
+- "mg/kg/day) Amoxicillin clavulanate combination: 625mg TDS Minocycline 100 mg BD Linezolid 600 mg" ([Bacterial skin Infections](https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_bacterial_skin_infections.pdf), page 1)
 - "tablets BD Doxycycline 100 mg BD Minocycine 200 mg BD Linezolid 600 mg" ([STWs Volume III](https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131850_stw_vol_3_20222.pdf), page 11)
 
-Lean: `Charak.f0a26eed75f_quote*`. Id `f0a26eed75f`.
-Not yet checked by a person. Model pre-check (sonnet): true. The Volume III page (p11) lists "Minocycine 200 mg BD" among the oral antibiotics for MRSA, while the single PDF lists "Minocycline 100 mg BD". The single PDF's entry is displaced in the extracted text, but it is the only minocycline dose on that page, so the difference is not just text order.
+Lean: `Charak.f591440f21c_quote*`. Id `f591440f21c`.
+Not yet checked by a person. Model pre-check (sonnet): true. The Volume III page (p11) reads "Minocycine 200 mg BD", while the single PDF reads "Minocycline 100 mg BD". In both, the entry belongs to the oral MRSA antibiotic list (between Doxycycline and Linezolid, which text order splits in the single PDF), so the difference in quantity is real and not just a result of extraction order.

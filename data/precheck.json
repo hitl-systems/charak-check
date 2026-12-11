@@ -1,34 +1,4 @@
 {
- "f94c52ee8ee": {
-  "verdict": "true",
-  "reason": "Table 4.4 on the page gives benzathine penicillin bands of \"<27 kg\" and \"> 27 kg\" only, so as extracted, a weight of exactly 27 kg falls in neither band.",
-  "model": "sonnet"
- },
- "f6e5b32bb42": {
-  "verdict": "true",
-  "reason": "Table 4.4 on the page gives the oseltamivir pediatric bands as \"<15 kg\", \"16-34 kg\", \"35-44 kg\" and \"45 kg and more\". As extracted, exactly 15 kg falls in none of them, since \"<15\" excludes it and the next band starts at 16.",
-  "model": "sonnet"
- },
- "fa9eee61d84": {
-  "verdict": "true",
-  "reason": "The oseltamivir paediatric bands on the page are <15 kg, 16-34 kg, 35-44 kg and 45 kg and more, so 34.5 kg falls between 34 and 35 and is in no band, and no whole-kilogram weight lies in that particular gap.",
-  "model": "sonnet"
- },
- "f1142bbe088": {
-  "verdict": "true",
-  "reason": "Table 4.4 on page 47 gives benzathine penicillin bands only as \"<27 kg\" (6,00,000 units) and \"> 27 kg\" (1.2 million units), both strict inequalities, so exactly 27 kg falls in neither band as extracted.",
-  "model": "sonnet"
- },
- "fb1ad256ec3": {
-  "verdict": "true",
-  "reason": "The oseltamivir entry in Table 4.4 lists the bands \"<15 kg\", \"16-34 kg\", \"35 -44 kg\" and \"45 kg and more\", so a weight of exactly 15 kg falls in none of them as written.",
-  "model": "sonnet"
- },
- "f8cdaaa3dc5": {
-  "verdict": "true",
-  "reason": "The oseltamivir paediatric bands on the page read \"16-34 kg\" then \"35 -44 kg\", so a weight of 34.5 kg falls in neither, and no whole-kilogram weight lies between 34 and 35.",
-  "model": "sonnet"
- },
  "fca92d1f743": {
   "verdict": "false",
   "reason": "Both pages give the same quantities, including Cloxacillin 200 mg/kg divided 6 hourly and Amoxicillin-Clavulanic acid 30 mg/kg/dose 8 hourly. The apparent difference is only extraction order: on the single PDF, the \"Repeat bolus\" box text falls between \"30\" and \"mg/kg/dose 8hrly\".",
@@ -42,51 +12,6 @@
  "f1aabbbb0a7": {
   "verdict": "false",
   "reason": "Both pages give the same Vitamin A quantities (>12 months 2 lac IU, 6-12 months 1 lac IU, <6 months 0.5 lac IU). The apparent difference is only text order: in the Volume I extraction, \"6-12\" is separated from \"months: 1 lac iu\" by text from neighbouring columns.",
-  "model": "sonnet"
- },
- "f26a79694a4": {
-  "verdict": "false",
-  "reason": "Both pages give the same doses and durations, including at least 2 weeks for diagnosis and 6 to 9 months of treatment before tapering. The cited quotes differ only in extracted text order, and the visible wording differences (such as the reference list and \"like Hypothyroidism\") are not quantities.",
-  "model": "sonnet"
- },
- "f06ef693c16": {
-  "verdict": "false",
-  "reason": "Both pages give the same doses, durations and thresholds, including at least 2 weeks for diagnosis and continuing SSRI for 6 to 9 months before tapering. The cited quotes differ only in extraction order; the other differences seen (an added yoga/meditation line in Volume I and a shorter reference list there) are not differing quantities.",
-  "model": "sonnet"
- },
- "f198c625378": {
-  "verdict": "true",
-  "reason": "The Dermatology (All) page 10 lists \"Minocycine 200 mg BD\" among the oral MRSA antibiotics, while the single Bacterial Skin Infections PDF says \"Minocycline 100 mg BD\". The 100 mg line is displaced in the extracted text but sits with Linezolid 600 mg BD from the same list, so this is a real quantity difference, although the cited quotes do not show the 100 mg figure.",
-  "model": "sonnet"
- },
- "f0a26eed75f": {
-  "verdict": "true",
-  "reason": "The Volume III page (p11) lists \"Minocycine 200 mg BD\" among the oral antibiotics for MRSA, while the single PDF lists \"Minocycline 100 mg BD\". The single PDF's entry is displaced in the extracted text, but it is the only minocycline dose on that page, so the difference is not just text order.",
-  "model": "sonnet"
- },
- "fadf731dff5": {
-  "verdict": "false",
-  "reason": "Both pages give the same folic acid quantities (2.5 mg daily under 1 year, then 5 mg daily) and the same penicillin doses. The only difference in the quoted line is that the \">\" before \"1 year of age, 5 mg\" is missing from the extracted text of the p8 version, which is not a different quantity.",
-  "model": "sonnet"
- },
- "fe6ce4a64d2": {
-  "verdict": "false",
-  "reason": "Both pages give the same folic acid doses: 2.5 mg daily under 1 year of age and 5 mg daily for the older group. The only difference in the extracted text is that Volume III p42 lacks the \">\" before \"1 year of age\", which does not show a different quantity, though the text alone cannot tell whether the sign is missing in print or was lost in extraction.",
-  "model": "sonnet"
- },
- "f687316a927": {
-  "verdict": "false",
-  "reason": "Both pages give the same drugs, numbers and dosing intervals; the only difference in the cited lines is that \"μg\" is extracted as \"׊g\" in one copy, which looks like a font-encoding artifact (the same copy also shows \"Eɴtremely\" for \"Extremely\").",
-  "model": "sonnet"
- },
- "f38d29bd277": {
-  "verdict": "false",
-  "reason": "Both pages give the same drugs, numbers and dosing intervals. The only difference in the cited lines is that the micro sign (μ) in the single PDF was extracted as an odd character (׊) in Volume IV, which looks like a font encoding artefact rather than a different quantity.",
-  "model": "sonnet"
- },
- "fd9b110b82e": {
-  "verdict": "true",
-  "reason": "The varicella treatment section gives only \"Adults/children >40kg\" and \"Children <40kg\" for oral acyclovir, so as written a weight of exactly 40 kg falls in neither band.",
   "model": "sonnet"
  },
  "f0ba846d26f": {
@@ -154,11 +79,6 @@
   "reason": "The page gives the pyridoxine weight bands as \"16-29kg\" (50mg) and \">30 kg\" (100mg), so exactly 30 kg falls in neither band as written. Nothing else on the page assigns a dose to 30 kg.",
   "model": "sonnet"
  },
- "f0493c1c3ef": {
-  "verdict": "false",
-  "reason": "The \"< 10 kg: 3.2 mg/kg/dose\" band is for IV busulfan, while \"< 12 kg: 480 mg/m2\" is the total dose for the alternative oral busulfan tablets (16 divided doses). These are separate regimens joined by \"Or\", so the overlapping weight bands do not give conflicting doses for the same route.",
-  "model": "sonnet"
- },
  "f5cfa60fcad": {
   "verdict": "true",
   "reason": "The page gives Melphalan bands only as \"> 12 Kg\" and \"< 12 kg\" (the oral Busulfan bands are the same), so a weight of exactly 12 kg falls in neither.",
@@ -172,11 +92,6 @@
  "f632cd6a9f3": {
   "verdict": "true",
   "reason": "The diazepam table on the page pairs \"5 - 7 kg\" (2 up to 6 months) with 0.5 ml and \"7 - <10 kg\" (6 up to 12 months) with 1.0 ml, so as written both weight bands include 7 kg. The age ranges beside them do not overlap, but the weight ranges do.",
-  "model": "sonnet"
- },
- "f5c402ad61b": {
-  "verdict": "false",
-  "reason": "The same cefixime table has a middle row, \"12 months up to 3 years (10- <14 kg)\" (extracted as \"<1 4kg\"), which includes 10 kg. The finding skipped that row when comparing the first and third bands.",
   "model": "sonnet"
  },
  "fdc3406cd38": {
@@ -194,11 +109,6 @@
   "reason": "Table 4 on the cited page lists the bands 5-14 kg, 15-24 kg, 25-34 kg and >34 kg, so 24.5 kg falls in none of them as written. No whole-kilogram weight lies between 24 and 25 kg.",
   "model": "sonnet"
  },
- "f1e086f4c66": {
-  "verdict": "true",
-  "reason": "The page's primary prophylaxis table gives Phenoxymethyl penicillin as \"<=27kg 250mg/dose\" and then \"<27kg 500mg/dose\", so the two bands overlap with different doses. The neighbouring Benzathine penicillin row uses \"<=27kg\" and \">27kg\", and nothing suggests the second band was read from another drug or table.",
-  "model": "sonnet"
- },
  "fcac00a14ad": {
   "verdict": "false",
   "reason": "The page does support the first half: it lists Trihexyphenidyl 2mg with risperidone for starting treatment at PHC level. No facility-wise essential drug list page was provided, so the claim that the list lacks it at that level is unsupported by the cited pages, though not disproven.",
@@ -212,11 +122,6 @@
  "f925584060f": {
   "verdict": "false",
   "reason": "The cited page does list IV 25% dextrose under 'At primary care level', but no page from a facility-wise essential drug list was provided, so the claim that the list omits dextrose at that level is unsupported. This does not show the claim is wrong, only that it cannot be confirmed from the cited page.",
-  "model": "sonnet"
- },
- "f608d60f292": {
-  "verdict": "unclear",
-  "reason": "The cited page does give DEC 100 mg at PHC/CHC level (chronic epididymo-orchitis and filarial elephantiasis), but no page from the facility-wise essential drug list was provided, so the claim that the list lacks DEC at PHC level cannot be checked.",
   "model": "sonnet"
  },
  "f63417f99aa": {
@@ -237,6 +142,36 @@
  "f83b95b239b": {
   "verdict": "true",
   "reason": "The Penicillin V row under primary prophylaxis reads \"<=27kg 250mg/dose\" and then \"<27kg 500mg/dose\", so the two bands overlap for all weights below 27 kg with different doses. The \">27kg\" bands elsewhere on the page extracted correctly, so this does not look like a text-order or extraction artefact.",
+  "model": "sonnet"
+ },
+ "fdc948f7990": {
+  "verdict": "false",
+  "reason": "Both versions say clonazepam 0.25-0.5 mg/day with taper and stop after 2 weeks, and SSRI continued for 6 to 9 months then tapered and stopped. The cited quotes differ only because the extracted text from adjacent columns is interleaved in a different order.",
+  "model": "sonnet"
+ },
+ "f040946ff4b": {
+  "verdict": "false",
+  "reason": "Both pages state the same quantities: Clonazepam 0.25-0.5 mg/day with taper and stop after 2 weeks, and SSRI response in 2 to 4 weeks followed by 6 to 9 months of treatment before tapering. The apparent difference in the quoted lines comes only from the order in which text from adjacent boxes was extracted.",
+  "model": "sonnet"
+ },
+ "fb1ebe5ff14": {
+  "verdict": "true",
+  "reason": "In the oral MRSA antibiotic list, the single PDF reads \"Minocycline 100 mg BD\", while page 10 of the Dermatology compilation reads \"Minocycine 200 mg BD\" (spelled that way). The text order differs between the two extractions, but each has only one minocycline entry, so the difference in quantity is not caused by ordering.",
+  "model": "sonnet"
+ },
+ "f591440f21c": {
+  "verdict": "true",
+  "reason": "The Volume III page (p11) reads \"Minocycine 200 mg BD\", while the single PDF reads \"Minocycline 100 mg BD\". In both, the entry belongs to the oral MRSA antibiotic list (between Doxycycline and Linezolid, which text order splits in the single PDF), so the difference in quantity is real and not just a result of extraction order.",
+  "model": "sonnet"
+ },
+ "fb5d0000b36": {
+  "verdict": "false",
+  "reason": "Both pages give the same quantities: 2.5 mg daily under 1 year and 5 mg daily at the 1-year cut-off. The only difference is that the \">\" before \"1 year of age, 5 mg\" is absent from the extracted p8 text, which does not show a different dose or age value and may be a symbol lost in extraction.",
+  "model": "sonnet"
+ },
+ "f91a3c25388": {
+  "verdict": "false",
+  "reason": "Both pages give the same folic acid doses (2.5 mg daily under 1 year, 5 mg daily for the older group) with the same \"less than 1 year\" cut-off. The only difference in the extracted text is a \">\" before the second \"1 year of age\" that is absent on the Volume III page, which is a missing symbol rather than a different quantity.",
   "model": "sonnet"
  }
 }

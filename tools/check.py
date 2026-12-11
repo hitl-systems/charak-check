@@ -125,19 +125,26 @@ def phc_findings(recs):
     return out
 
 
-def context(sha: str, n: int, quantity: str, texts: dict) -> dict | None:
-    """The words around a quantity on a page, short enough to publish, as a cite Lean can check."""
-    if sha not in texts:
-        texts[sha] = {p["n"]: p["text"] for p in json.loads((ROOT / f"data/text/{sha}.json").read_text())["pages"]}
-    page = texts[sha][n]
+def context(sha: str, n: int, quantity: str, texts: dict, other: tuple[str, int]) -> dict | None:
+    """The words around a quantity on a page, short enough to publish, as a cite Lean can check.
+
+    The quantity is quoted where it differs from the other copy: an occurrence whose word before it is followed by the
+    same quantity in the other copy (such as "Doxycycline 100 mg" in both) is shared, so the next one is taken.
+    """
+    for s_ in (sha, other[0]):
+        if s_ not in texts:
+            texts[s_] = {p["n"]: p["text"] for p in json.loads((ROOT / f"data/text/{s_}.json").read_text())["pages"]}
+    page, compact = texts[sha][n], re.sub(r"\s+", "", texts[other[0]][other[1]].lower())
+    found = []
     for m in QUANTITY.finditer(page):
         if re.sub(r"\s+", "", re.sub(r"\s*/\s*", "/", m[0].lower())) == quantity:
             starts = [x.end() for x in re.finditer(" ", page[: m.start()])]
             ends = [m.end() + x.start() for x in re.finditer(" ", page[m.end():])]
             a = starts[-8] if len(starts) >= 8 else 0  # eight words before, four after: one unbroken slice of the page
             b = ends[4] if len(ends) > 4 else len(page)
-            return {"sha256": sha, "page": n, "quote": page[a:b]}
-    return None
+            before = re.findall(r"[a-z]+", page[: m.start()].lower())[-1:]
+            found.append(({"sha256": sha, "page": n, "quote": page[a:b]}, bool(before) and before[0] + quantity in compact))
+    return next((q for q, shared in found if not shared), found[0][0] if found else None)
 
 
 def words(s) -> set[str]:
@@ -179,8 +186,9 @@ def copy_findings():
         same = (c["topic_sha256"], c["topic_page"], c["copy_sha256"])
         if c["copy_current"] and (c["only_in_topic"] or c["only_in_copy"]) and same not in seen:
             seen.add(same)
-            quotes = [context(c["topic_sha256"], c["topic_page"], q, texts) for q in c["only_in_topic"]] + \
-                     [context(c["copy_sha256"], c["copy_page"], q, texts) for q in c["only_in_copy"]]
+            topic, copy = (c["topic_sha256"], c["topic_page"]), (c["copy_sha256"], c["copy_page"])
+            quotes = [context(*topic, q, texts, copy) for q in c["only_in_topic"]] + \
+                     [context(*copy, q, texts, topic) for q in c["only_in_copy"]]
             out.append({"kind": "copy_differs", "drug": None, "topic": c["topic_title"], "copy": c["copy_title"],
                         "only_in_topic": c["only_in_topic"], "only_in_copy": c["only_in_copy"],
                         "text": f"\"{c['topic_title']}\" as a single PDF and inside \"{c['copy_title']}\" (p{c['copy_page']}) state different quantities.",

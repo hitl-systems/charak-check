@@ -1587,7 +1587,7 @@
    {
     "sha256": "418e755363ef868b02f4e9d4ac719a84d953c3bfda10e37115c68436ffabf952",
     "page": 1,
-    "quote": "depression, symptoms must present for at least 2 weeks. Severity of depression Core"
+    "quote": "taper and stop contribute to community after 2 weeks. Handling daily task -"
    },
    {
     "sha256": "418e755363ef868b02f4e9d4ac719a84d953c3bfda10e37115c68436ffabf952",
@@ -1595,7 +1595,7 @@
     "quote": "Validate the problems and ensure frequent follow-up 9 months and taper and stop"
    }
   ],
-  "id": "f26a79694a4"
+  "id": "fdc948f7990"
  },
  {
   "kind": "copy_differs",
@@ -1622,7 +1622,7 @@
    {
     "sha256": "418e755363ef868b02f4e9d4ac719a84d953c3bfda10e37115c68436ffabf952",
     "page": 1,
-    "quote": "depression, symptoms must present for at least 2 weeks. Severity of depression Core"
+    "quote": "taper and stop contribute to community after 2 weeks. Handling daily task -"
    },
    {
     "sha256": "418e755363ef868b02f4e9d4ac719a84d953c3bfda10e37115c68436ffabf952",
@@ -1630,7 +1630,7 @@
     "quote": "Validate the problems and ensure frequent follow-up 9 months and taper and stop"
    }
   ],
-  "id": "f06ef693c16"
+  "id": "f040946ff4b"
  },
  {
   "kind": "copy_differs",
@@ -1658,7 +1658,7 @@
    {
     "sha256": "803af2c301ace485b7293930e51e039b87cedef96f138a2d73cf7605eab01a6d",
     "page": 1,
-    "quote": "INFECTION Cotrimoxazole 2 DS tablets BD Doxycycline 100 mg BD IV ANTIBIOTICS FOR"
+    "quote": "mg/kg/day) Amoxicillin clavulanate combination: 625mg TDS Minocycline 100 mg BD Linezolid 600 mg"
    },
    {
     "sha256": "1f5c18ee6b71f19d9058ee707897d8bf31cf026baa3c8182f40acdf2932a2c2a",
@@ -1666,7 +1666,7 @@
     "quote": "tablets BD Doxycycline 100 mg BD Minocycine 200 mg BD Linezolid 600 mg"
    }
   ],
-  "id": "f198c625378"
+  "id": "fb1ebe5ff14"
  },
  {
   "kind": "copy_differs",
@@ -1694,7 +1694,7 @@
    {
     "sha256": "803af2c301ace485b7293930e51e039b87cedef96f138a2d73cf7605eab01a6d",
     "page": 1,
-    "quote": "INFECTION Cotrimoxazole 2 DS tablets BD Doxycycline 100 mg BD IV ANTIBIOTICS FOR"
+    "quote": "mg/kg/day) Amoxicillin clavulanate combination: 625mg TDS Minocycline 100 mg BD Linezolid 600 mg"
    },
    {
     "sha256": "38ae15831b78518cb2372785c363a7d061a8a6f5b42592ee2a0dd43cedae6c10",
@@ -1702,7 +1702,7 @@
     "quote": "tablets BD Doxycycline 100 mg BD Minocycine 200 mg BD Linezolid 600 mg"
    }
   ],
-  "id": "f0a26eed75f"
+  "id": "f591440f21c"
  },
  {
   "kind": "copy_differs",
@@ -1735,10 +1735,10 @@
    {
     "sha256": "7522f6b07838966b5c0b804b3b4749c4a59192f5c705e81fccdd5743443e2801",
     "page": 8,
-    "quote": "if post splenectomy Folic acid- less than 1 year of age, 2.5 mg"
+    "quote": "1 year of age, 2.5 mg daily 1 year of age, 5 mg"
    }
   ],
-  "id": "fadf731dff5"
+  "id": "fb5d0000b36"
  },
  {
   "kind": "copy_differs",
@@ -1771,9 +1771,9 @@
    {
     "sha256": "38ae15831b78518cb2372785c363a7d061a8a6f5b42592ee2a0dd43cedae6c10",
     "page": 42,
-    "quote": "if post splenectomy Folic acid- less than 1 year of age, 2.5 mg"
+    "quote": "1 year of age, 2.5 mg daily 1 year of age, 5 mg"
    }
   ],
-  "id": "fe6ce4a64d2"
+  "id": "f91a3c25388"
  }
 ]

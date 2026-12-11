@@ -81,7 +81,7 @@ tr:last-child td{border-bottom:0} th{font:700 .68rem/1.2 system-ui,sans-serif;te
 code{font:.84rem var(--mono);background:var(--soft);padding:.05rem .3rem;border-radius:4px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:1.2rem 0}
 .stats div{background:var(--card);padding:1.1rem 1.2rem;font-size:.9rem;color:var(--muted)} .stats b{display:block;font:700 2rem/1.15 var(--serif);color:var(--ink);margin-bottom:.2rem}
-.nw{white-space:nowrap}
+.nw{white-space:nowrap} .copies .label{margin-top:1rem} .copies blockquote{font-size:1.08rem}
 footer{margin-top:5rem;border-top:1px solid var(--line);padding:1.6rem 0 3rem;color:var(--muted);font-size:.88rem}
 @media(max-width:520px){.brand span,.bar .gh{display:none}.bar .wrap{gap:1rem}}
 @media(max-width:700px){.f{grid-template-columns:1fr;padding:1.1rem}.toy{padding:1rem}.bar .wrap{gap:1.1rem}section{padding-top:3.2rem}}
@@ -96,38 +96,42 @@ footer{margin-top:5rem;border-top:1px solid var(--line);padding:1.6rem 0 3rem;co
 
 <section class="hero" style="padding-top:0">
 <h1>India's dosing guidance, checked by a computer</h1>
-<p class="lede">We read India's official treatment guidelines page by page and checked every dosing table. Some tables
-give no dose for one exact weight. The benzathine penicillin table in ICMR's 2019 antimicrobial guidelines has a row for
-<span class="nw">"&lt;27 kg"</span> and a row for <span class="nw">"&gt; 27 kg"</span>, and nothing for 27 kg itself.</p>
+<p class="lede">ICMR publishes its treatment workflow for bacterial skin infections three times: as its own PDF, and
+inside two larger books. The copies do not agree. The single PDF says <b>minocycline 100 mg</b> twice a day. Both books
+say <b>200 mg</b>, and spell the drug "Minocycine".</p>
 <p class="note">No doctor has reviewed these findings, and none of them says what a dose should be.</p>
 <div class="toy">
-<div class="toyhead"><b>Drag the red line to any weight</b><span class="muted" id="src"></span></div>
-<label class="muted" for="pick">Table</label>
-<select id="pick"></select>
-<input type="range" id="w" min="0" step="100" aria-label="Weight in kilograms">
-<div id="ruler"></div>
-<p id="verdict" aria-live="polite"></p>
-<p class="muted" style="margin:.4rem 0 0">A band lights up when the weight is in it. A filled dot is an end the band
-includes, a hollow dot an end it leaves out.</p>
+<div class="toyhead"><b>One workflow, three official copies</b><span class="muted">the quantities that differ are marked</span></div>
+<div id="copies"></div>
 </div>
 </section>
 
 <section>
 <p class="kicker">Why</p>
 <h2>Why check guidance with a computer</h2>
-<p>A dosing table splits patients into weight bands, such as "&lt;15 kg" and "16-34 kg", and gives one dose for each
-band. When the bands are written by hand, they can skip a weight, or give one weight two rows. A reader can easily miss
-that. A computer that turns every band into numbers cannot.</p>
+<p>Guidance is copied from one document into another, and dosing tables split patients into weight bands, such as
+"&lt;15 kg" and "16-34 kg". A dose can change between copies, and hand-written bands can skip a weight or give one
+weight two rows. A reader can easily miss that. A computer that compares every copy and turns every band into numbers
+cannot.</p>
 <p>We then prove each finding in Lean, a language mathematicians use so that a computer can check every step. Lean
-checks that the quoted words are really on the page, and that the weight really falls in no band, or in two.</p>
+checks that the quoted words are really on the page, and that a weight really falls in no band, or in two.</p>
 </section>
 
 <section id="found">
 <p class="kicker">What we found</p>
 <h2>__HEADLINE__</h2>
-<p class="muted">Ordered from the clearest to the least clear. None has been checked by a person yet. An AI model
-checked each one against the page first, and any it found false are left out.</p>
+<p class="muted">None has been checked by a person yet. An AI model checked each one against the page first, and any it
+found false are left out.</p>
 __FINDINGS__
+</section>
+
+<section>
+<p class="kicker">Edge weights</p>
+<h2>__GAPHEAD__</h2>
+<p>Each of these tables ends one band just below a weight and starts the next just above it, such as "&lt;27 kg" then
+"&gt; 27 kg". Weights are usually recorded to the whole kilogram, so a child recorded at exactly that weight matches no
+row.</p>
+__GAPS__
 </section>
 
 <section>
@@ -140,22 +144,25 @@ __SMALL__
 
 <section id="try">
 <p class="kicker">Try it</p>
-<h2>Try to break a proof</h2>
-<p>These are the facts Lean proves for the table picked at the top of the page. Change one letter of a quote, or move a
-band edge, and see whether the proof would still go through. The project runs this test on every proof.</p>
+<h2>Drag a weight across a real table</h2>
+<div class="toy">
+<div class="toyhead"><b>Drag the red line to any weight</b><span class="muted" id="src"></span></div>
+<label class="muted" for="pick">Table</label>
+<select id="pick"></select>
+<input type="range" id="w" min="0" step="100" aria-label="Weight in kilograms">
+<div id="ruler"></div>
+<p id="verdict" aria-live="polite"></p>
+<p class="muted" style="margin:.4rem 0 0">A band lights up when the weight is in it. A filled dot is an end the band
+includes, a hollow dot an end it leaves out.</p>
+</div>
+<h2 style="margin-top:3rem">Try to break its proof</h2>
+<p>These are the facts Lean proves for the table you picked. Change one letter of a quote, or move a band edge, and see
+whether the proof would still go through. The project runs this test on every proof.</p>
 <div class="toy">
 <div class="f"><div><div class="label">The quotes</div><div id="bq"></div></div>
 <div><div class="label">The bands</div><div id="bb"></div></div></div>
 <div id="bout" aria-live="polite"></div>
 </div>
-</section>
-
-<section>
-<p class="kicker">Copies</p>
-<h2>Copy against copy</h2>
-<p>The same workflow is published as its own PDF and again inside larger PDFs. Where the copies disagree, the
-quantities are marked.</p>
-<div id="copies"></div>
 </section>
 
 <section id="lookup">
@@ -217,7 +224,8 @@ facility-wise essential drug list, and the TB, malaria and IMNCI programme guide
 </main>
 <footer><div class="wrap"><a href="https://github.com/hitl-systems/charak-check">Code, data and every proof</a> ·
 <a href="https://github.com/hitl-systems/charak-check/blob/main/docs/limits.md">Full limits</a> ·
-Not medical advice. The official texts are on the ICMR, MoHFW and NHM websites.</div></footer>
+Not medical advice. The official texts are on the ICMR, MoHFW and NHM websites.<br>
+Part of <a href="https://hitl.systems/research/">HITL Systems Research</a>.</div></footer>
 
 <script src="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.min.js"></script>
 <script>
@@ -254,9 +262,10 @@ def main() -> int:
     def cite(c):
         return f'<blockquote>"{html.escape(c)}"</blockquote>'
 
-    order = ["band_gap", "band_overlap", "copy_differs", "phc_not_stocked", "documents_differ", "banned_recommended"]
+    # strongest first: copies that disagree, then one weight with two doses; edge-weight gaps get their own section
+    order = ["copy_differs", "band_overlap", "documents_differ", "banned_recommended", "phc_not_stocked", "band_gap"]
     blocks, seen = [], set()
-    for f in sorted((f for f in listed if f["kind"] in order), key=lambda f: order.index(f["kind"])):
+    for f in sorted((f for f in listed if f["kind"] in order), key=lambda f: (order.index(f["kind"]), f.get("w", 0))):
         doc = reg[f["cites"][0]["sha256"]]
         if (f["kind"], f["text"], doc["sha256"]) in seen:
             continue
@@ -272,10 +281,10 @@ def main() -> int:
                  "band_overlap": f'{f.get("w", 0) / 1000:g} kg is in two bands at once.'}.get(f["kind"], "")
         plain = f'<p>In plain words: {plain + " " if plain else ""}Each quote on the left is on {pg}, letter for letter.</p>'
         proofs = [theorem(f"{f['id']}_band")] + [theorem(f"{f['id']}_quote{i}") for i in range(len(f["cites"]))]
-        blocks.append(f'<div class="f"><h3>{html.escape(drug(f).capitalize())}: {html.escape(text)}</h3>'
+        blocks.append((f["kind"], f'<div class="f"><h3>{html.escape(drug(f).capitalize())}: {html.escape(text)}</h3>'
                       f'<p class="doc">{where}</p>'
                       f'<div><div class="label">What the page says</div>{"".join(cite(q) for q in dict.fromkeys(c["quote"] for c in f["cites"]))}</div>'
-                      f'<div><div class="label">What Lean proves</div>{plain}<details><summary>Show the Lean proof</summary><pre>{html.escape(chr(10).join(p for p in proofs if p))}</pre></details></div></div>')
+                      f'<div><div class="label">What Lean proves</div>{plain}<details><summary>Show the Lean proof</summary><pre>{html.escape(chr(10).join(p for p in proofs if p))}</pre></details></div></div>'))
     small, rows = {}, []
     for f in listed:
         if f["kind"] == "band_gap_between_whole_kg":
@@ -323,13 +332,17 @@ def main() -> int:
              (len(blocks) + len(rows), "findings"),
              (len(re.findall(r"(?m)^theorem ", lean)), "statements proved in Lean, with no gaps"),
              (killed, f"of {mutants} proofs we broke on purpose were rejected by Lean")]
-    kinds = [b[0] for b in seen]
-    headline = (f'{kinds.count("band_gap")} dosing tables give no dose for one weight, and '
-                f'{kinds.count("band_overlap")} give one weight two doses')
+    kinds = [k for k, _ in blocks]
+    main_blocks = [b for k, b in blocks if k != "band_gap"]
+    topics = len({f["topic"] for f in listed if f["kind"] == "copy_differs"})
+    headline = (f'{topics} workflow{"s" * (topics != 1)} whose official copies give different doses, and '
+                f'{kinds.count("band_overlap")} tables that give one weight two doses')
+    gaphead = f'{kinds.count("band_gap")} tables give no dose for one exact weight'
     stats = '<div class="stats">' + "".join(f"<div><b>{v}</b>{html.escape(t)}</div>" for v, t in tiles) + "</div>"
     # "</" inside the JSON would end the script tag early
     js = lambda x: json.dumps(x, ensure_ascii=False).replace("</", "<\\/")
-    out = (PAGE.replace("__STATS__", stats).replace("__HEADLINE__", headline).replace("__FINDINGS__", "\n".join(blocks) or "<p>None yet.</p>")
+    out = (PAGE.replace("__STATS__", stats).replace("__HEADLINE__", headline).replace("__FINDINGS__", "\n".join(main_blocks) or "<p>None yet.</p>")
+           .replace("__GAPHEAD__", gaphead).replace("__GAPS__", "\n".join(b for k, b in blocks if k == "band_gap"))
            .replace("__SMALL__", small_html)
            .replace("__RECORDS__", js(records)).replace("__SOURCES__", js(sources)).replace("__TOYS__", js(toys))
            .replace("__PLAY__", (ROOT / "site/play.js").read_text().replace("</", "<\\/")))
