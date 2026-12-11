@@ -14,22 +14,61 @@ PAGE = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Charak Check: Indian clinical guidance, checked</title>
 <style>
-body{font:16px/1.55 system-ui,sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem;color:#1d1d1f}
-h1{font-size:1.6rem;margin-bottom:.2rem} h2{margin-top:2.5rem;border-bottom:1px solid #ddd;padding-bottom:.3rem}
-.muted{color:#666;font-size:.9rem} blockquote{margin:.4rem 0;padding:.2rem .8rem;border-left:3px solid #b0b0b0;color:#333}
-.f{margin:1.2rem 0} input,textarea{width:100%;font:inherit;padding:.5rem;box-sizing:border-box}
-table{border-collapse:collapse;width:100%;font-size:.92rem} td,th{border-bottom:1px solid #eee;padding:.35rem;text-align:left;vertical-align:top}
+body{font:17px/1.6 system-ui,sans-serif;max-width:960px;margin:0 auto;padding:2.5rem 1.2rem 4rem;color:#1d1d1f}
+h1{font-size:2.4rem;line-height:1.15;margin:0 0 .6rem} h2{font-size:1.6rem;margin:3.5rem 0 .4rem}
+.lede{font-size:1.15rem;color:#333;max-width:44rem} .muted{color:#666;font-size:.9rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:#ddd;border:1px solid #ddd;margin:2rem 0}
+.stats div{background:#fff;padding:1rem} .stats b{display:block;font-size:1.8rem;line-height:1.2}
+.f{border-top:1px solid #ddd;padding:1.6rem 0;display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.f h3{grid-column:1/-1;margin:0;font-size:1.2rem} .f .doc{grid-column:1/-1;margin:-1rem 0 0;color:#666;font-size:.9rem}
+blockquote{margin:0 0 .8rem;padding:.3rem .9rem;border-left:3px solid #b0b0b0;font-family:Georgia,serif;font-size:1.05rem}
+pre{margin:0;background:#f5f5f3;padding:.8rem;font-size:.78rem;line-height:1.5;overflow-x:auto;white-space:pre-wrap;word-break:break-all}
+.label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:#666;margin-bottom:.3rem}
+ol li,ul li{margin:.35rem 0} input,textarea{width:100%;font:inherit;padding:.5rem;box-sizing:border-box}
+table{border-collapse:collapse;width:100%;font-size:.92rem} td,th{border-bottom:1px solid #eee;padding:.4rem;text-align:left;vertical-align:top}
 .bad{color:#a40000} code{font-size:.85rem}
+@media(max-width:700px){.f{grid-template-columns:1fr}}
 </style></head><body>
 <h1>Charak Check</h1>
-<p>Indian clinical guidance (ICMR treatment workflows and guidelines, national lists, programme guidelines) read into
-dose records and checked. Each finding is a statement about the text, with the exact words and page. Lean proves each
-quote is on its page and each weight fact holds. No doctor has reviewed these findings and none says what a dose
-should be. <a href="https://github.com/hitl-systems/charak-check/blob/main/docs/limits.md">What this does not show.</a></p>
-<p class="muted">__STATS__</p>
+<p class="lede">India's official dosing guidance, read page by page and checked by a computer. Every finding below is a
+statement about the text, with the exact words, the page, and a Lean proof that the words are there.</p>
+<p class="muted">Sources: ICMR standard treatment workflows and guidelines, NLEM 2022, the banned drug lists, the
+facility-wise essential drug list, and the TB, malaria and IMNCI programme guidelines. No doctor has reviewed these
+findings, and none of them says what a dose should be.</p>
+__STATS__
 
-<h2>Findings</h2>
+<h2>What we found</h2>
+<p class="muted">Ordered from the clearest to the least clear. None has been checked by a person yet; a model pre-check
+found each one true of the text, and the ones it found false are left out.</p>
 __FINDINGS__
+
+<h2>Smaller gaps: bands that skip the fraction between two whole kilograms</h2>
+<p class="muted">Bands such as "25-34" then "35-49" leave out weights like 34.5 kg. This matters only where a weight is
+not rounded to a whole kilogram before the table is used.</p>
+__SMALL__
+
+<h2>How it works</h2>
+<ol>
+<li><b>Fetch and pin.</b> Each of the source files is downloaded from the government site and fixed by its SHA-256.</li>
+<li><b>Read twice.</b> Two different models read every dosing page on their own. A dose record is kept only if both
+made it, its quote is on the page, and every number in it is in the quote.</li>
+<li><b>Check.</b> Weight bands are checked in Lean: a weight two bands both claim, or a weight no band claims. Copies of
+the same workflow are compared for different quantities.</li>
+<li><b>Prove.</b> Each quote is a number (its bytes in base 256), and Lean's kernel checks it sits at that place in the
+page. Each band fact is computed by the kernel. No step is assumed.</li>
+<li><b>Try to break it.</b> Every proof is altered on purpose, by one byte, one place, or one band edge, and Lean must
+reject each altered one. A separate engine in JavaScript re-checks every fact.</li>
+</ol>
+
+<h2>What this does not show</h2>
+<ul>
+<li>Whether a dose is right. That is for doctors; no doctor has reviewed these findings.</li>
+<li>That a table was read correctly. Lean proves the words are on the page, not that they were read into the right
+table. A person checks each finding before it counts as checked.</li>
+<li>Scanned pages (no OCR), and pages whose fonts extract as the wrong symbols.</li>
+</ul>
+<p><a href="https://github.com/hitl-systems/charak-check">Code, data and every proof</a> ·
+<a href="https://github.com/hitl-systems/charak-check/blob/main/docs/limits.md">Full limits</a></p>
 
 <h2>What the guidance says about a drug</h2>
 <input id="q" placeholder="Type a drug, for example amoxicillin" autocomplete="off">
@@ -110,24 +149,69 @@ def main() -> int:
     pre, person = load("data/precheck.json"), load("checks.json")
     listed = [f for f in findings if person.get(f["id"], {}).get("verdict") != "rejected"
               and (f["id"] in person or pre.get(f["id"], {}).get("verdict") != "false")]
-    blocks = []
+    lean = (ROOT / "Charak/Gen/Findings.lean").read_text()
+
+    def theorem(name: str) -> str:
+        m = re.search(rf"(?ms)^theorem {name} :.*?decide( \+kernel)?$", lean)
+        if not m:
+            return ""
+        # a quote theorem carries the quote as one long hex number: show its start and its length
+        return re.sub(r"0x([0-9a-f]{12})[0-9a-f]+", lambda h: f"0x{h[1]}…", m[0])
+
+    def drug(f):
+        return f.get("drug") or (f.get("topic") or "").strip()
+
+    def cite(c):
+        return f'<blockquote>"{html.escape(c["quote"])}"</blockquote>'
+
+    order = ["band_gap", "band_overlap", "copy_differs", "phc_not_stocked", "documents_differ", "banned_recommended"]
+    blocks, seen = [], set()
+    for f in sorted((f for f in listed if f["kind"] in order), key=lambda f: order.index(f["kind"])):
+        doc = reg[f["cites"][0]["sha256"]]
+        if (f["kind"], f["text"], doc["sha256"]) in seen:
+            continue
+        seen.add((f["kind"], f["text"], doc["sha256"]))
+        pages = sorted({(reg[c["sha256"]]["sha256"], c["page"]) for c in f["cites"]})
+        where = "; ".join(f'<a href="{html.escape(reg[s_]["urls"][0])}">{html.escape(title(reg[s_]))}</a>, page {n}' for s_, n in pages)
+        text = f["text"]
+        if f["kind"] == "copy_differs":
+            text = (f'the single PDF has {", ".join(f["only_in_topic"]) or "nothing extra"}, where '
+                    f'"{f["copy"]}" has {", ".join(f["only_in_copy"]) or "nothing extra"}.')
+        proofs = [theorem(f"{f['id']}_band")] + [theorem(f"{f['id']}_quote{i}") for i in range(len(f["cites"]))]
+        blocks.append(f'<div class="f"><h3>{html.escape(drug(f).capitalize())}: {html.escape(text)}</h3>'
+                      f'<p class="doc">{where}</p>'
+                      f'<div><div class="label">What the page says</div>{"".join(cite(c) for c in f["cites"])}</div>'
+                      f'<div><div class="label">What Lean proves</div><pre>{html.escape(chr(10).join(p for p in proofs if p))}</pre></div></div>')
+    small, rows = {}, []
     for f in listed:
-        cites = "".join(f'<blockquote>"{html.escape(c["quote"])}"<br><span class="muted"><a href="{html.escape(reg[c["sha256"]]["urls"][0])}">'
-                        f'{html.escape(title(reg[c["sha256"]]))}</a>, page {c["page"]}</span></blockquote>' for c in f["cites"])
-        status = (f"Checked by {html.escape(person[f['id']]['by'])}." if f["id"] in person
-                  else "Not yet checked by a person; a model pre-check found it true of the text.")
-        blocks.append(f'<div class="f"><strong>{html.escape(f["text"])}</strong>{cites}'
-                      f'<span class="muted">{status} Lean: <code>Charak.{f["id"]}_*</code></span></div>')
+        if f["kind"] == "band_gap_between_whole_kg":
+            k = (f["cites"][0]["sha256"], f["cites"][0]["page"], f["w"])
+            small.setdefault(k, {"f": f, "drugs": set()})["drugs"].add(drug(f))
+    for (sha, n, w), v in sorted(small.items(), key=lambda x: (title(reg[x[0][0]]), x[0][2])):
+        a_, b_ = v["f"]["cites"][0]["quote"], v["f"]["cites"][1]["quote"]
+        rows.append(f'<tr><td>{w / 1000:g} kg</td><td>{html.escape(", ".join(sorted(v["drugs"])))}</td>'
+                    f'<td>"{html.escape(a_)}" then "{html.escape(b_)}"</td>'
+                    f'<td><a href="{html.escape(reg[sha]["urls"][0])}">{html.escape(title(reg[sha]))}</a>, p{n}</td></tr>')
+    small_html = ("<table><tr><th>Weight left out</th><th>Drug</th><th>Bands, as written</th><th>Source</th></tr>"
+                  + "".join(rows) + "</table>") if rows else "<p>None.</p>"
     recs = [json.loads(l) for l in (ROOT / "data/records.jsonl").open()]
     keep = ("sha256", "page", "ingredients", "dose", "frequency", "weight_band", "age", "condition", "quote")
     records = [{k: r.get(k) for k in keep} for r in recs]
     sources = {s: {"url": reg[s]["urls"][0], "title": title(reg[s])} for s in {r["sha256"] for r in recs}}
-    agree = load("data/agree.json")
-    stats = (f"{len(reg)} source files; {agree.get('agreed', 0)} dose records that two independent readings agreed on; "
-             f"{len(listed)} findings listed.")
+    agree, mutation = load("data/agree.json"), load("data/mutation.json")
+    killed = sum(m["killed"] for m in mutation.values())
+    mutants = sum(m["mutants"] for m in mutation.values())
+    tiles = [(len(reg), "source files, each pinned by SHA-256"),
+             (len(list((ROOT / "data/readings/a").glob("*.json"))), "dosing pages read, twice"),
+             (f"{agree.get('agreed', 0):,}", "dose records both readings agree on"),
+             (len(blocks) + len(rows), "findings"),
+             (len(re.findall(r"(?m)^theorem ", lean)), "Lean theorems, no axioms beyond Lean's own"),
+             (f"{killed}/{mutants}", "deliberately broken proofs that Lean rejected")]
+    stats = '<div class="stats">' + "".join(f"<div><b>{v}</b>{html.escape(t)}</div>" for v, t in tiles) + "</div>"
     # "</" inside the JSON would end the script tag early
     js = lambda x: json.dumps(x, ensure_ascii=False).replace("</", "<\\/")
-    out = (PAGE.replace("__STATS__", html.escape(stats)).replace("__FINDINGS__", "\n".join(blocks) or "<p>None yet.</p>")
+    out = (PAGE.replace("__STATS__", stats).replace("__FINDINGS__", "\n".join(blocks) or "<p>None yet.</p>")
+           .replace("__SMALL__", small_html)
            .replace("__RECORDS__", js(records)).replace("__SOURCES__", js(sources)))
     (ROOT / "site/dist").mkdir(parents=True, exist_ok=True)
     (ROOT / "site/dist/index.html").write_text(out)
