@@ -45,20 +45,26 @@ input[type=range]{width:100%;margin:1.2rem 0 .4rem;accent-color:#a40000;border:0
 .ok{color:#1b6e3a;background:#e6f4ea} .bad{color:#a40000;background:#fbe9e9}
 #out .bad,#verdict .bad{padding:0 .3rem}
 #q{padding:.6rem .8rem} #t tr:hover td{background:#fafaf8} th{font-size:.85rem;color:#555;font-weight:600}
-#copies .f:first-child{border-top:0}
+#copies .f:first-child{border-top:0} .nw{white-space:nowrap} .f p{margin:0 0 .6rem;font-size:.95rem}
 @media(max-width:700px){.f{grid-template-columns:1fr}}
 </style></head><body>
 <h1>Charak Check</h1>
-<p class="lede">India's official dosing guidance, read page by page and checked by a computer. Every finding below is a
-statement about the text, with the exact words, the page, and a Lean proof that the words are there.</p>
-<p class="muted">Sources: ICMR standard treatment workflows and guidelines, NLEM 2022, the banned drug lists, the
-facility-wise essential drug list, and the TB, malaria and IMNCI programme guidelines. No doctor has reviewed these
-findings, and none of them says what a dose should be.</p>
-__STATS__
+<p class="lede">We read India's official treatment guidelines page by page and checked every dosing table with a
+computer. Some tables give no dose for one exact weight. The benzathine penicillin table in ICMR's 2019
+antimicrobial guidelines has a row for <span class="nw">"&lt;27 kg"</span> and a row for <span class="nw">"&gt; 27 kg"</span>,
+and nothing for 27 kg itself.</p>
+<p class="muted">No doctor has reviewed these findings, and none of them says what a dose should be.</p>
 
-<h2>What we found</h2>
-<p class="muted">Ordered from the clearest to the least clear. None has been checked by a person yet; a model pre-check
-found each one true of the text, and the ones it found false are left out.</p>
+<h2>Why check guidance with a computer</h2>
+<p>A dosing table splits patients into weight bands, such as "&lt;15 kg" and "16-34 kg", and gives one dose for each
+band. When the bands are written by hand, they can skip a weight, or give one weight two rows. A reader can easily miss
+that. A computer that turns every band into numbers cannot.</p>
+<p>We then prove each finding in Lean, a language mathematicians use so that a computer can check every step. Lean
+checks that the quoted words are really on the page, and that the weight really falls in no band, or in two.</p>
+
+<h2>__HEADLINE__</h2>
+<p class="muted">Ordered from the clearest to the least clear. None has been checked by a person yet. An AI model
+checked each one against the page first, and any it found false are left out.</p>
 __FINDINGS__
 
 <h2>Drag a weight</h2>
@@ -85,7 +91,7 @@ whether the proof would still go through. This is the mutation test the project 
 quantities are marked.</p>
 <div class="toy" id="copies"></div>
 
-<h2>Smaller gaps: bands that skip the fraction between two whole kilograms</h2>
+<h2>Smaller gaps: weights like 34.5 kg that no band covers</h2>
 <p class="muted">Bands such as "25-34" then "35-49" leave out weights like 34.5 kg. This matters only where a weight is
 not rounded to a whole kilogram before the table is used.</p>
 __SMALL__
@@ -110,6 +116,11 @@ reject each altered one. A separate engine in JavaScript re-checks every fact.</
 table. A person checks each finding before it counts as checked.</li>
 <li>Scanned pages (no OCR), and pages whose fonts extract as the wrong symbols.</li>
 </ul>
+
+<h2>The project in numbers</h2>
+__STATS__
+<p class="muted">Sources: ICMR standard treatment workflows and guidelines, NLEM 2022, the banned drug lists, the
+facility-wise essential drug list, and the TB, malaria and IMNCI programme guidelines.</p>
 <p><a href="https://github.com/hitl-systems/charak-check">Code, data and every proof</a> ·
 <a href="https://github.com/hitl-systems/charak-check/blob/main/docs/limits.md">Full limits</a></p>
 
@@ -141,7 +152,9 @@ __PLAY__
 
 def main() -> int:
     reg = {d["sha256"]: d for d in json.loads((ROOT / "data/registry.json").read_text())}
-    title = lambda d: d["title"] if d["title"] and not d["title"].startswith("Microsoft Word") else Path(d["urls"][0]).name
+    # PDF title fields are often junk ("Microsoft Word - ...", "...cdr"): those documents get titles read off their covers
+    named = json.loads((ROOT / "data/titles.json").read_text())
+    title = lambda d: named.get(Path(d["path"]).name) or d["title"] or Path(d["urls"][0]).name
     findings = json.loads((ROOT / "data/findings.json").read_text())
     pre, person = load("data/precheck.json"), load("checks.json")
     listed = [f for f in findings if person.get(f["id"], {}).get("verdict") != "rejected"
@@ -159,7 +172,7 @@ def main() -> int:
         return f.get("drug") or (f.get("topic") or "").strip()
 
     def cite(c):
-        return f'<blockquote>"{html.escape(c["quote"])}"</blockquote>'
+        return f'<blockquote>"{html.escape(c)}"</blockquote>'
 
     order = ["band_gap", "band_overlap", "copy_differs", "phc_not_stocked", "documents_differ", "banned_recommended"]
     blocks, seen = [], set()
@@ -174,11 +187,15 @@ def main() -> int:
         if f["kind"] == "copy_differs":
             text = (f'the single PDF has {", ".join(f["only_in_topic"]) or "nothing extra"}, where '
                     f'"{f["copy"]}" has {", ".join(f["only_in_copy"]) or "nothing extra"}.')
+        pg = "the page" if len(pages) == 1 else "their pages"
+        plain = {"band_gap": f'{f.get("w", 0) / 1000:g} kg is in none of the {len(f.get("bands", []))} weight bands of this table.',
+                 "band_overlap": f'{f.get("w", 0) / 1000:g} kg is in two bands at once.'}.get(f["kind"], "")
+        plain = f'<p>In plain words: {plain + " " if plain else ""}Each quote on the left is on {pg}, letter for letter.</p>'
         proofs = [theorem(f"{f['id']}_band")] + [theorem(f"{f['id']}_quote{i}") for i in range(len(f["cites"]))]
         blocks.append(f'<div class="f"><h3>{html.escape(drug(f).capitalize())}: {html.escape(text)}</h3>'
                       f'<p class="doc">{where}</p>'
-                      f'<div><div class="label">What the page says</div>{"".join(cite(c) for c in f["cites"])}</div>'
-                      f'<div><div class="label">What Lean proves</div><pre>{html.escape(chr(10).join(p for p in proofs if p))}</pre></div></div>')
+                      f'<div><div class="label">What the page says</div>{"".join(cite(q) for q in dict.fromkeys(c["quote"] for c in f["cites"]))}</div>'
+                      f'<div><div class="label">What Lean proves</div>{plain}<pre>{html.escape(chr(10).join(p for p in proofs if p))}</pre></div></div>')
     small, rows = {}, []
     for f in listed:
         if f["kind"] == "band_gap_between_whole_kg":
@@ -220,16 +237,19 @@ def main() -> int:
     agree, mutation = load("data/agree.json"), load("data/mutation.json")
     killed = sum(m["killed"] for m in mutation.values())
     mutants = sum(m["mutants"] for m in mutation.values())
-    tiles = [(len(reg), "source files, each pinned by SHA-256"),
-             (len(list((ROOT / "data/readings/a").glob("*.json"))), "dosing pages read, twice"),
-             (f"{agree.get('agreed', 0):,}", "dose records both readings agree on"),
+    tiles = [(len(reg), "official documents, each fingerprinted"),
+             (len(list((ROOT / "data/readings/a").glob("*.json"))), "pages with doses, each read by two AI models separately"),
+             (f"{agree.get('agreed', 0):,}", "doses both models read the same way"),
              (len(blocks) + len(rows), "findings"),
-             (len(re.findall(r"(?m)^theorem ", lean)), "Lean theorems, no axioms beyond Lean's own"),
-             (f"{killed}/{mutants}", "deliberately broken proofs that Lean rejected")]
+             (len(re.findall(r"(?m)^theorem ", lean)), "statements proved in Lean, with no gaps"),
+             (killed, f"of {mutants} proofs we broke on purpose were rejected by Lean")]
+    kinds = [b[0] for b in seen]
+    headline = (f'{kinds.count("band_gap")} dosing tables give no dose for one weight, and '
+                f'{kinds.count("band_overlap")} give one weight two doses')
     stats = '<div class="stats">' + "".join(f"<div><b>{v}</b>{html.escape(t)}</div>" for v, t in tiles) + "</div>"
     # "</" inside the JSON would end the script tag early
     js = lambda x: json.dumps(x, ensure_ascii=False).replace("</", "<\\/")
-    out = (PAGE.replace("__STATS__", stats).replace("__FINDINGS__", "\n".join(blocks) or "<p>None yet.</p>")
+    out = (PAGE.replace("__STATS__", stats).replace("__HEADLINE__", headline).replace("__FINDINGS__", "\n".join(blocks) or "<p>None yet.</p>")
            .replace("__SMALL__", small_html)
            .replace("__RECORDS__", js(records)).replace("__SOURCES__", js(sources)).replace("__TOYS__", js(toys))
            .replace("__PLAY__", (ROOT / "site/play.js").read_text().replace("</", "<\\/")))
