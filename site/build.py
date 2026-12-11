@@ -7,7 +7,9 @@ import html, json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "tools"))
+from pycharak.text import normalize
 from report import load
 
 PAGE = """<!DOCTYPE html>
@@ -26,7 +28,9 @@ pre{margin:0;background:#f5f5f3;padding:.8rem;font-size:.78rem;line-height:1.5;o
 .label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:#666;margin-bottom:.3rem}
 ol li,ul li{margin:.35rem 0} input,textarea{width:100%;font:inherit;padding:.5rem;box-sizing:border-box}
 table{border-collapse:collapse;width:100%;font-size:.92rem} td,th{border-bottom:1px solid #eee;padding:.4rem;text-align:left;vertical-align:top}
-.bad{color:#a40000} code{font-size:.85rem}
+.bad{color:#a40000} .ok{color:#1b6e3a} code{font-size:.85rem} mark{background:#ffe08a}
+select{font:inherit;padding:.3rem;max-width:100%} input[type=range]{width:100%;margin:1rem 0 .3rem}
+#bb input{width:5rem} #bb div{margin:.3rem 0} #bq textarea{margin-bottom:.5rem} #bout pre{margin:.6rem 0 .2rem}
 @media(max-width:700px){.f{grid-template-columns:1fr}}
 </style></head><body>
 <h1>Charak Check</h1>
@@ -41,6 +45,26 @@ __STATS__
 <p class="muted">Ordered from the clearest to the least clear. None has been checked by a person yet; a model pre-check
 found each one true of the text, and the ones it found false are left out.</p>
 __FINDINGS__
+
+<h2>Drag a weight</h2>
+<p>Pick one of the tables above and move the weight. A band lights up when the weight is in it. A filled dot is an end
+the band includes, a hollow dot an end it leaves out.</p>
+<select id="pick"></select> <span class="muted" id="src"></span>
+<input type="range" id="w" min="0" step="100">
+<div id="ruler"></div>
+<p id="verdict"></p>
+
+<h2>Try to break a proof</h2>
+<p>These are the facts Lean proves for the table you picked. Change one letter of a quote, or move a band edge, and see
+whether the proof would still go through. This is the mutation test the project runs on every proof.</p>
+<div class="f"><div><div class="label">The quotes</div><div id="bq"></div></div>
+<div><div class="label">The bands</div><div id="bb"></div></div></div>
+<div id="bout"></div>
+
+<h2>Copy against copy</h2>
+<p>The same workflow is published as its own PDF and again inside larger PDFs. Where the copies disagree, the
+quantities are marked.</p>
+<div id="copies"></div>
 
 <h2>Smaller gaps: bands that skip the fraction between two whole kilograms</h2>
 <p class="muted">Bands such as "25-34" then "35-49" leave out weights like 34.5 kg. This matters only where a weight is
@@ -85,58 +109,12 @@ The check finds weights two bands share and weights no band covers, the same way
 >=75 kg</textarea>
 <p id="out"></p>
 
+<script src="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.min.js"></script>
 <script>
 const RECORDS = __RECORDS__;
 const SOURCES = __SOURCES__;
-const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const q = document.getElementById("q");
-q.oninput = () => {
-  const s = q.value.trim().toLowerCase();
-  const hits = s.length < 3 ? [] : RECORDS.filter(r => r.ingredients.some(i => i.includes(s)));
-  document.getElementById("n").textContent = s.length < 3 ? "" : `${hits.length} records`;
-  document.getElementById("t").innerHTML = hits.slice(0, 200).map(r => {
-    const src = SOURCES[r.sha256];
-    return `<tr><td>${esc(r.ingredients.join(" + "))}<br><span class="muted">${esc(r.condition)}</span></td>
-      <td>${esc(r.dose)} ${esc(r.frequency)}<br><span class="muted">${esc(r.weight_band || r.age || "")}</span></td>
-      <td>"${esc(r.quote)}"<br><a href="${esc(src.url)}">${esc(src.title)}</a>, p${r.page}</td></tr>`;
-  }).join("");
-};
-// The band rules of Charak/Band.lean, in grams. An end the words leave unclear is reported, not guessed.
-function band(t) {
-  t = t.toLowerCase().replace(/kgs?/g, "").trim(); let m;
-  const g = x => Math.round(parseFloat(x) * 1000);
-  if ((m = t.match(/^(\\d+(?:\\.\\d+)?)\\s*(?:-|to)\\s*(<)?\\s*(\\d+(?:\\.\\d+)?)$/))) return {lo: g(m[1]), lc: true, hi: g(m[3]), hc: !m[2]};
-  if ((m = t.match(/^(>=|>|<=|<)\\s*(\\d+(?:\\.\\d+)?)$/))) {
-    const v = g(m[2]);
-    return {">=": {lo: v, lc: true, hi: null}, ">": {lo: v, lc: false, hi: null}, "<=": {lo: null, hi: v, hc: true}, "<": {lo: null, hi: v, hc: false}}[m[1]];
-  }
-  if ((m = t.match(/^(\\d+(?:\\.\\d+)?)\\s*(?:and above|and more|or more|\\+)$/))) return {lo: g(m[1]), lc: true, hi: null};
-  return null;
-}
-const mem = (b, w) => (b.lo === null || (b.lc ? b.lo <= w : b.lo < w)) && (b.hi === null || (b.hc ? w <= b.hi : w < b.hi));
-const least = b => b.lo === null ? 0 : b.lc ? b.lo : b.lo + 1;
-const kg = w => `${w / 1000} kg`;
-function check() {
-  const lines = document.getElementById("bands").value.split("\\n").map(s => s.trim()).filter(Boolean);
-  const bs = lines.map(band), out = [];
-  lines.forEach((l, i) => { if (!bs[i]) out.push(`Cannot read "${esc(l)}".`); });
-  const ok = bs.map((b, i) => [b, lines[i]]).filter(x => x[0]);
-  for (let i = 0; i < ok.length; i++) for (let j = i + 1; j < ok.length; j++) {
-    const w = Math.max(least(ok[i][0]), least(ok[j][0]));
-    if (mem(ok[i][0], w) && mem(ok[j][0], w)) out.push(`<span class="bad">Overlap:</span> ${kg(w)} is in both "${esc(ok[i][1])}" and "${esc(ok[j][1])}".`);
-  }
-  const order = [...ok].sort((a, b) => least(a[0]) - least(b[0]));
-  for (let k = 0; k + 1 < order.length; k++) {
-    const a = order[k][0], b = order[k + 1][0];
-    if (a.hi === null) continue;
-    const first = a.hc ? a.hi + 1 : a.hi, last = least(b);
-    if (first >= last) continue;
-    const whole = Math.ceil(first / 1000) * 1000, w = whole < last ? whole : Math.floor((first + last - 1) / 2);
-    if (ok.every(x => !mem(x[0], w))) out.push(`<span class="bad">Gap:</span> ${kg(w)} is in no band, between "${esc(order[k][1])}" and "${esc(order[k + 1][1])}"` + (w % 1000 ? " (only if weights are not rounded to whole kg)." : "."));
-  }
-  document.getElementById("out").innerHTML = out.join("<br>") || "No overlap and no gap.";
-}
-document.getElementById("bands").oninput = check; check();
+const TOYS = __TOYS__;
+__PLAY__
 </script>
 </body></html>
 """
@@ -198,6 +176,28 @@ def main() -> int:
     keep = ("sha256", "page", "ingredients", "dose", "frequency", "weight_band", "age", "condition", "quote")
     records = [{k: r.get(k) for k in keep} for r in recs]
     sources = {s: {"url": reg[s]["urls"][0], "title": title(reg[s])} for s in {r["sha256"] for r in recs}}
+    toys = {"tables": [], "copies": []}
+    band_kinds = ["band_gap", "band_overlap", "band_gap_between_whole_kg"]
+    seen_tables = set()
+    for f in sorted((f for f in listed if f["kind"] in band_kinds), key=lambda f: band_kinds.index(f["kind"])):
+        c0 = f["cites"][0]
+        if (f["text"], c0["sha256"]) in seen_tables:
+            continue
+        seen_tables.add((f["text"], c0["sha256"]))
+        quotes = []
+        for i, c in enumerate(f["cites"]):
+            m = re.search(rf"theorem {f['id']}_quote{i} :\n\s+occurs \S+ 0x[0-9a-f]+ \d+ (\d+)", lean)
+            if m:
+                quotes.append({"text": normalize(c["quote"]), "after": int(m[1])})  # the bytes Lean proved
+        toys["tables"].append({"drug": drug(f), "source": title(reg[c0["sha256"]]), "url": reg[c0["sha256"]]["urls"][0],
+                               "page": c0["page"], "kind": f["kind"], "w": f["w"], "i": f["i"], "j": f["j"],
+                               "bands": f["bands"], "rows": f["rows"], "quotes": quotes})
+    for f in listed:
+        if f["kind"] == "copy_differs":
+            topic_sha = f["pages"][0][0]
+            toys["copies"].append({"topic": f["topic"], "copy": f["copy"], "only_a": f["only_in_topic"], "only_b": f["only_in_copy"],
+                                   "a": [c["quote"] for c in f["cites"] if c["sha256"] == topic_sha],
+                                   "b": [c["quote"] for c in f["cites"] if c["sha256"] != topic_sha]})
     agree, mutation = load("data/agree.json"), load("data/mutation.json")
     killed = sum(m["killed"] for m in mutation.values())
     mutants = sum(m["mutants"] for m in mutation.values())
@@ -212,7 +212,8 @@ def main() -> int:
     js = lambda x: json.dumps(x, ensure_ascii=False).replace("</", "<\\/")
     out = (PAGE.replace("__STATS__", stats).replace("__FINDINGS__", "\n".join(blocks) or "<p>None yet.</p>")
            .replace("__SMALL__", small_html)
-           .replace("__RECORDS__", js(records)).replace("__SOURCES__", js(sources)))
+           .replace("__RECORDS__", js(records)).replace("__SOURCES__", js(sources)).replace("__TOYS__", js(toys))
+           .replace("__PLAY__", (ROOT / "site/play.js").read_text().replace("</", "<\\/")))
     (ROOT / "site/dist").mkdir(parents=True, exist_ok=True)
     (ROOT / "site/dist/index.html").write_text(out)
     print(f"site/dist/index.html: {len(listed)} findings, {len(records)} records, {len(out) // 1024} KB")

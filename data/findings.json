@@ -37,6 +37,28 @@
   ],
   "i": 0,
   "j": 1,
+  "rows": [
+   {
+    "label": "25 - 34",
+    "dose": "2 tablets"
+   },
+   {
+    "label": "35 - 49",
+    "dose": "3 tablets"
+   },
+   {
+    "label": "50 - 64",
+    "dose": "4 tablets"
+   },
+   {
+    "label": "65 - 75",
+    "dose": "5 tablets"
+   },
+   {
+    "label": ">75",
+    "dose": "6 tablets"
+   }
+  ],
   "drug": "ethambutol + isoniazid + pyrazinamide + rifampicin",
   "text": "A weight of 34.5 kg is in no band of this table: it falls between \"25 - 34\" and \"35 - 49\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
   "cites": [
@@ -93,6 +115,28 @@
   ],
   "i": 1,
   "j": 2,
+  "rows": [
+   {
+    "label": "25 - 34",
+    "dose": "2 tablets"
+   },
+   {
+    "label": "35 - 49",
+    "dose": "3 tablets"
+   },
+   {
+    "label": "50 - 64",
+    "dose": "4 tablets"
+   },
+   {
+    "label": "65 - 75",
+    "dose": "5 tablets"
+   },
+   {
+    "label": ">75",
+    "dose": "6 tablets"
+   }
+  ],
   "drug": "ethambutol + isoniazid + pyrazinamide + rifampicin",
   "text": "A weight of 49.5 kg is in no band of this table: it falls between \"35 - 49\" and \"50 - 64\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
   "cites": [
@@ -149,6 +193,28 @@
   ],
   "i": 2,
   "j": 3,
+  "rows": [
+   {
+    "label": "25 - 34",
+    "dose": "2 tablets"
+   },
+   {
+    "label": "35 - 49",
+    "dose": "3 tablets"
+   },
+   {
+    "label": "50 - 64",
+    "dose": "4 tablets"
+   },
+   {
+    "label": "65 - 75",
+    "dose": "5 tablets"
+   },
+   {
+    "label": ">75",
+    "dose": "6 tablets"
+   }
+  ],
   "drug": "ethambutol + isoniazid + pyrazinamide + rifampicin",
   "text": "A weight of 64.5 kg is in no band of this table: it falls between \"50 - 64\" and \"65 - 75\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
   "cites": [
@@ -205,6 +271,28 @@
   ],
   "i": 0,
   "j": 1,
+  "rows": [
+   {
+    "label": "25 - 34",
+    "dose": "2 tablets"
+   },
+   {
+    "label": "35 - 49",
+    "dose": "3 tablets"
+   },
+   {
+    "label": "50 - 64",
+    "dose": "4 tablets"
+   },
+   {
+    "label": "65 - 75",
+    "dose": "5 tablets"
+   },
+   {
+    "label": ">75",
+    "dose": "6 tablets"
+   }
+  ],
   "drug": "ethambutol + isoniazid + rifampicin",
   "text": "A weight of 34.5 kg is in no band of this table: it falls between \"25 - 34\" and \"35 - 49\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
   "cites": [
@@ -261,6 +349,28 @@
   ],
   "i": 1,
   "j": 2,
+  "rows": [
+   {
+    "label": "25 - 34",
+    "dose": "2 tablets"
+   },
+   {
+    "label": "35 - 49",
+    "dose": "3 tablets"
+   },
+   {
+    "label": "50 - 64",
+    "dose": "4 tablets"
+   },
+   {
+    "label": "65 - 75",
+    "dose": "5 tablets"
+   },
+   {
+    "label": ">75",
+    "dose": "6 tablets"
+   }
+  ],
   "drug": "ethambutol + isoniazid + rifampicin",
   "text": "A weight of 49.5 kg is in no band of this table: it falls between \"35 - 49\" and \"50 - 64\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
   "cites": [
@@ -317,6 +427,28 @@
   ],
   "i": 2,
   "j": 3,
+  "rows": [
+   {
+    "label": "25 - 34",
+    "dose": "2 tablets"
+   },
+   {
+    "label": "35 - 49",
+    "dose": "3 tablets"
+   },
+   {
+    "label": "50 - 64",
+    "dose": "4 tablets"
+   },
+   {
+    "label": "65 - 75",
+    "dose": "5 tablets"
+   },
+   {
+    "label": ">75",
+    "dose": "6 tablets"
+   }
+  ],
   "drug": "ethambutol + isoniazid + rifampicin",
   "text": "A weight of 64.5 kg is in no band of this table: it falls between \"50 - 64\" and \"65 - 75\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
   "cites": [
@@ -367,6 +499,24 @@
   ],
   "i": 0,
   "j": 1,
+  "rows": [
+   {
+    "label": "16-29Kg",
+    "dose": "7.5gm"
+   },
+   {
+    "label": "30-45 Kg",
+    "dose": "10 gm"
+   },
+   {
+    "label": "46-70 Kg",
+    "dose": "12 gm"
+   },
+   {
+    "label": ">70 Kg",
+    "dose": "16 gm"
+   }
+  ],
   "drug": "para-aminosalicylic acid",
   "text": "A weight of 29.5 kg is in no band of this table: it falls between \"16-29Kg\" and \"30-45 Kg\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
   "cites": [
@@ -417,6 +567,24 @@
   ],
   "i": 1,
   "j": 2,
+  "rows": [
+   {
+    "label": "16-29Kg",
+    "dose": "7.5gm"
+   },
+   {
+    "label": "30-45 Kg",
+    "dose": "10 gm"
+   },
+   {
+    "label": "46-70 Kg",
+    "dose": "12 gm"
+   },
+   {
+    "label": ">70 Kg",
+    "dose": "16 gm"
+   }
+  ],
   "drug": "para-aminosalicylic acid",
   "text": "A weight of 45.5 kg is in no band of this table: it falls between \"30-45 Kg\" and \"46-70 Kg\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
   "cites": [
@@ -455,6 +623,16 @@
   ],
   "i": 0,
   "j": 1,
+  "rows": [
+   {
+    "label": "<27 kg",
+    "dose": "6,00,000 units"
+   },
+   {
+    "label": "> 27 kg",
+    "dose": "1.2 million units"
+   }
+  ],
   "drug": "benzathine penicillin",
   "text": "A weight of 27 kg is in no band of this table: it falls between \"<27 kg\" and \"> 27 kg\".",
   "cites": [
@@ -505,6 +683,24 @@
   ],
   "i": 0,
   "j": 1,
+  "rows": [
+   {
+    "label": "<15 kg",
+    "dose": "30 mg"
+   },
+   {
+    "label": "16-34 kg",
+    "dose": "45 mg"
+   },
+   {
+    "label": "35 -44 kg",
+    "dose": "60 mg"
+   },
+   {
+    "label": "45 kg and more",
+    "dose": "75 mg"
+   }
+  ],
   "drug": "oseltamivir",
   "text": "A weight of 15 kg is in no band of this table: it falls between \"<15 kg\" and \"16-34 kg\".",
   "cites": [
@@ -555,6 +751,24 @@
   ],
   "i": 1,
   "j": 2,
+  "rows": [
+   {
+    "label": "<15 kg",
+    "dose": "30 mg"
+   },
+   {
+    "label": "16-34 kg",
+    "dose": "45 mg"
+   },
+   {
+    "label": "35 -44 kg",
+    "dose": "60 mg"
+   },
+   {
+    "label": "45 kg and more",
+    "dose": "75 mg"
+   }
+  ],
   "drug": "oseltamivir",
   "text": "A weight of 34.5 kg is in no band of this table: it falls between \"16-34 kg\" and \"35 -44 kg\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
   "cites": [
@@ -605,6 +819,24 @@
   ],
   "i": 2,
   "j": 3,
+  "rows": [
+   {
+    "label": "<15 kg",
+    "dose": "30 mg"
+   },
+   {
+    "label": "16-34 kg",
+    "dose": "45 mg"
+   },
+   {
+    "label": "35 -44 kg",
+    "dose": "60 mg"
+   },
+   {
+    "label": "45 kg and more",
+    "dose": "75 mg"
+   }
+  ],
   "drug": "oseltamivir",
   "text": "A weight of 44.5 kg is in no band of this table: it falls between \"35 -44 kg\" and \"45 kg and more\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
   "cites": [
@@ -643,6 +875,16 @@
   ],
   "i": 0,
   "j": 1,
+  "rows": [
+   {
+    "label": "16-29kg",
+    "dose": "50mg"
+   },
+   {
+    "label": ">30 kg",
+    "dose": "100mg"
+   }
+  ],
   "drug": "pyridoxine",
   "text": "A weight of 30 kg is in no band of this table: it falls between \"16-29kg\" and \">30 kg\".",
   "cites": [
@@ -681,6 +923,16 @@
   ],
   "i": 1,
   "j": 0,
+  "rows": [
+   {
+    "label": "> 12 Kg",
+    "dose": "140 mg/m2"
+   },
+   {
+    "label": "< 12 kg",
+    "dose": "120 mg/m2 or 4 mg/ kg"
+   }
+  ],
   "drug": "melphalan",
   "text": "A weight of 12 kg is in no band of this table: it falls between \"< 12 kg\" and \"> 12 Kg\".",
   "cites": [
@@ -719,6 +971,16 @@
   ],
   "i": 0,
   "j": 1,
+  "rows": [
+   {
+    "label": "<20 kg",
+    "dose": "3mg/kg"
+   },
+   {
+    "label": "> 20kg",
+    "dose": "2.4mg/kg"
+   }
+  ],
   "drug": "artesunate",
   "text": "A weight of 20 kg is in no band of this table: it falls between \"<20 kg\" and \"> 20kg\".",
   "cites": [
@@ -763,6 +1025,20 @@
   ],
   "i": 0,
   "j": 1,
+  "rows": [
+   {
+    "label": "5 - 7 kg",
+    "dose": "0.5 ml"
+   },
+   {
+    "label": "7 - <10 kg",
+    "dose": "1.0 ml"
+   },
+   {
+    "label": "10 - <14 kg",
+    "dose": "1.5 ml"
+   }
+  ],
   "drug": "diazepam",
   "text": "The bands \"5 - 7 kg\" and \"7 - <10 kg\" both include 7 kg, with different doses: 0.5 ml and 1.0 ml.",
   "cites": [
@@ -801,6 +1077,16 @@
   ],
   "i": 0,
   "j": 1,
+  "rows": [
+   {
+    "label": "4 - <6 kg",
+    "dose": "2.5 ml"
+   },
+   {
+    "label": "10 - <14 kg",
+    "dose": "7.5 ml"
+   }
+  ],
   "drug": "amoxicillin",
   "text": "A weight of 6 kg is in no band of this table: it falls between \"4 - <6 kg\" and \"10 - <14 kg\".",
   "cites": [
@@ -839,6 +1125,16 @@
   ],
   "i": 0,
   "j": 1,
+  "rows": [
+   {
+    "label": "6 - <10 kg",
+    "dose": "5 ml"
+   },
+   {
+    "label": "14-19 kg",
+    "dose": "10 ml"
+   }
+  ],
   "drug": "amoxicillin",
   "text": "A weight of 10 kg is in no band of this table: it falls between \"6 - <10 kg\" and \"14-19 kg\".",
   "cites": [
@@ -877,6 +1173,16 @@
   ],
   "i": 0,
   "j": 1,
+  "rows": [
+   {
+    "label": "4 - < 10 kg",
+    "dose": "5 ml"
+   },
+   {
+    "label": "15- <20 kg",
+    "dose": "10 ml"
+   }
+  ],
   "drug": "cefixime",
   "text": "A weight of 10 kg is in no band of this table: it falls between \"4 - < 10 kg\" and \"15- <20 kg\".",
   "cites": [
@@ -915,6 +1221,16 @@
   ],
   "i": 0,
   "j": 1,
+  "rows": [
+   {
+    "label": "5-14 kg",
+    "dose": "1 tab (20 mg)"
+   },
+   {
+    "label": "15-24 kg",
+    "dose": "2 tab (40 mg)"
+   }
+  ],
   "drug": "artemether + lumefantrine",
   "text": "A weight of 14.5 kg is in no band of this table: it falls between \"5-14 kg\" and \"15-24 kg\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
   "cites": [
@@ -965,6 +1281,24 @@
   ],
   "i": 0,
   "j": 1,
+  "rows": [
+   {
+    "label": "5-14 kg",
+    "dose": "1 tablet"
+   },
+   {
+    "label": "15-24 kg",
+    "dose": "2 tablets"
+   },
+   {
+    "label": "25-34 kg",
+    "dose": "3 tablets"
+   },
+   {
+    "label": ">34 kg",
+    "dose": "4 tablets"
+   }
+  ],
   "drug": "artemether + lumefantrine",
   "text": "A weight of 14.5 kg is in no band of this table: it falls between \"5-14 kg\" and \"15-24 kg\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
   "cites": [
@@ -1015,6 +1349,24 @@
   ],
   "i": 1,
   "j": 2,
+  "rows": [
+   {
+    "label": "5-14 kg",
+    "dose": "1 tablet"
+   },
+   {
+    "label": "15-24 kg",
+    "dose": "2 tablets"
+   },
+   {
+    "label": "25-34 kg",
+    "dose": "3 tablets"
+   },
+   {
+    "label": ">34 kg",
+    "dose": "4 tablets"
+   }
+  ],
   "drug": "artemether + lumefantrine",
   "text": "A weight of 24.5 kg is in no band of this table: it falls between \"15-24 kg\" and \"25-34 kg\". No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded.",
   "cites": [
@@ -1053,6 +1405,16 @@
   ],
   "i": 0,
   "j": 1,
+  "rows": [
+   {
+    "label": "<=27kg",
+    "dose": "250mg/dose"
+   },
+   {
+    "label": "<27kg",
+    "dose": "500mg/dose"
+   }
+  ],
   "drug": "phenoxymethyl penicillin",
   "text": "The bands \"<=27kg\" and \"<27kg\" both include every weight below 27 kg, with different doses: 250mg/dose and 500mg/dose.",
   "cites": [

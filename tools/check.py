@@ -81,6 +81,7 @@ def band_findings(recs):
                 text += " No whole-kilogram weight falls in this gap, so it matters only if weights are not rounded."
         out.append({"kind": f"band_{f['kind']}", "table": f["table"], "w": f["w"],
                     "bands": [band_json(r["band"]) for r in rows], "i": f["i"], "j": f["j"],
+                    "rows": [{"label": r["weight_band"], "dose": r["dose"]} for r in rows],
                     "drug": " + ".join(rows[0]["ingredients"]), "text": text, "cites": [cite(r) for r in involved]})
     return out
 
