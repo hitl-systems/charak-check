@@ -16,9 +16,9 @@ from report import load
 PAGE = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Charak Check: Indian clinical guidance, checked</title>
-<meta name="description" content="India's official dosing tables, read page by page and checked by computer, with every finding proved in Lean.">
+<meta name="description" content="India's official dosing tables, read page by page and compared by computer, with the exact quote and page for every finding.">
 <meta property="og:title" content="Charak Check: Indian clinical guidance, checked">
-<meta property="og:description" content="Some official dosing tables give no dose for one exact weight. Each finding quotes the page and is proved in Lean.">
+<meta property="og:description" content="Copies of one ICMR workflow give minocycline 100 mg and 200 mg. Each finding quotes the page it came from.">
 <style>
 :root{--ink:#16181d;--muted:#5f626b;--line:#e4e0d6;--paper:#fbfaf6;--card:#fff;--soft:#f3f1ea;--accent:#0e6b66;--red:#b3261e;
 --serif:Charter,"Bitstream Charter","Iowan Old Style","Palatino Linotype",Georgia,serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
@@ -113,8 +113,9 @@ say <b>200 mg</b>, and spell the drug "Minocycine".</p>
 "&lt;15 kg" and "16-34 kg". A dose can change between copies, and hand-written bands can skip a weight or give one
 weight two rows. A reader can easily miss that. A computer that compares every copy and turns every band into numbers
 cannot.</p>
-<p>We then prove each finding in Lean, a language mathematicians use so that a computer can check every step. Lean
-checks that the quoted words are really on the page, and that a weight really falls in no band, or in two.</p>
+<p>AI models read the pages and ordinary code finds the problems. Lean, a language that lets a computer check every
+step, then checks two narrow things: that each quote is really on its page, and the weight-band arithmetic. It does not
+check that a table was read correctly, so each finding card below says what is checked and what is assumed.</p>
 </section>
 
 <section id="found">
@@ -197,7 +198,7 @@ the same way, its quote is on the page, and every number in it is in the quote.<
 <li><b>Check.</b> Weight bands are checked in Lean: a weight two bands both claim, or a weight no band claims. Copies of
 the same workflow are compared for different quantities.</li>
 <li><b>Prove.</b> Each quote is a number (its bytes in base 256), and Lean checks it sits at that place in the page. Each
-band fact is computed by Lean. No step is assumed.</li>
+band fact is computed by Lean. This checks the quotes and the arithmetic, not the reading.</li>
 <li><b>Try to break it.</b> Every proof is altered on purpose, by one byte, one place, or one band edge, and Lean must
 reject each altered one. A separate engine in JavaScript re-checks every fact.</li>
 </ol>
@@ -209,7 +210,7 @@ reject each altered one. A separate engine in JavaScript re-checks every fact.</
 <ul>
 <li>Whether a dose is right. That is for doctors; no doctor has reviewed these findings.</li>
 <li>That a table was read correctly. Lean proves the words are on the page, not that they were read into the right
-table. A person checks each finding before it counts as checked.</li>
+table. A person checks each finding before it counts as checked, and none has been checked by a person yet.</li>
 <li>Scanned pages (no OCR), and pages whose fonts extract as the wrong symbols.</li>
 </ul>
 </section>
@@ -280,11 +281,16 @@ def main() -> int:
         plain = {"band_gap": f'{f.get("w", 0) / 1000:g} kg is in none of the {len(f.get("bands", []))} weight bands of this table.',
                  "band_overlap": f'{f.get("w", 0) / 1000:g} kg is in two bands at once.'}.get(f["kind"], "")
         plain = f'<p>In plain words: {plain + " " if plain else ""}Each quote on the left is on {pg}, letter for letter.</p>'
+        bands_read = "that AI and code read this table's bands, and their edges, correctly."
+        assumed = {"band_gap": bands_read, "band_overlap": bands_read,
+                   "copy_differs": "that these lines are the same row of the same workflow. Code, not Lean, found that they differ."
+                   }.get(f["kind"], "that AI and code read these pages correctly. Code, not Lean, made the comparison.")
+        plain += f'<p class="muted">What we assume: {assumed}</p>'
         proofs = [theorem(f"{f['id']}_band")] + [theorem(f"{f['id']}_quote{i}") for i in range(len(f["cites"]))]
         blocks.append((f["kind"], f'<div class="f"><h3>{html.escape(drug(f).capitalize())}: {html.escape(text)}</h3>'
                       f'<p class="doc">{where}</p>'
                       f'<div><div class="label">What the page says</div>{"".join(cite(q) for q in dict.fromkeys(c["quote"] for c in f["cites"]))}</div>'
-                      f'<div><div class="label">What Lean proves</div>{plain}<details><summary>Show the Lean proof</summary><pre>{html.escape(chr(10).join(p for p in proofs if p))}</pre></details></div></div>'))
+                      f'<div><div class="label">What Lean checks</div>{plain}<details><summary>Show the Lean proof</summary><pre>{html.escape(chr(10).join(p for p in proofs if p))}</pre></details></div></div>'))
     small, rows = {}, []
     for f in listed:
         if f["kind"] == "band_gap_between_whole_kg":
@@ -330,7 +336,7 @@ def main() -> int:
              (len(list((ROOT / "data/readings/a").glob("*.json"))), "pages with doses, each read by two AI models separately"),
              (f"{agree.get('agreed', 0):,}", "doses both models read the same way"),
              (len(blocks) + len(rows), "findings"),
-             (len(re.findall(r"(?m)^theorem ", lean)), "statements proved in Lean, with no gaps"),
+             (len(re.findall(r"(?m)^theorem ", lean)), "quote and band facts checked by Lean"),
              (killed, f"of {mutants} proofs we broke on purpose were rejected by Lean")]
     kinds = [k for k, _ in blocks]
     main_blocks = [b for k, b in blocks if k != "band_gap"]

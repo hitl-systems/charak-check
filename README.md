@@ -12,7 +12,7 @@ Each finding is a statement about the text, with the exact words and page, such 
 No doctor has reviewed the findings, and none of them says what a dose should be. Read [docs/limits.md](docs/limits.md) before using them.
 
 - Try it in your browser: [hitl.systems/research/charak-check](https://hitl.systems/research/charak-check/)
-- How it works, in plain words: [How we check India's clinical guidance with Lean](https://hitl.systems/articles/how-we-check-indian-clinical-guidance-with-lean/)
+- How it works, in plain words: [One ICMR workflow, two doses: how we found it and what Lean actually checks](https://hitl.systems/articles/how-we-check-indian-clinical-guidance-with-lean/)
 - Findings: [docs/findings.md](docs/findings.md)
 - Sources, each with its address and SHA-256: [docs/sources.md](docs/sources.md)
 
@@ -37,7 +37,7 @@ No doctor has reviewed the findings, and none of them says what a dose should be
 7. `tools/agree.mjs` re-checks every fact in JavaScript, written apart from the Lean engine.
 8. A model pre-check (`tools/precheck.py`) orders the findings for a person. A finding counts as checked only when a person records it in `checks.json`. `tools/sample.py` draws records for a person to measure reading accuracy (`audit.json`).
 
-Lean proves that the quotes are on their pages and that the arithmetic holds. It does not prove that a page was read into the right table; the person check covers that.
+Lean proves that the quotes are on their pages and that the arithmetic holds. It does not prove that a page was read into the right table; a person check would cover that, and none has been done yet.
 
 ## Run it
 
