@@ -19,7 +19,8 @@ const search = (() => {
 $("q").oninput = () => {
   const s = $("q").value.trim().toLowerCase();
   const hits = s.length < 3 ? [] : search(s);
-  $("n").textContent = s.length < 3 ? "" : `${hits.length} records`;
+  $("n").textContent = s.length < 3 ? "" : `${hits.length} records${hits.length > 200 ? ", showing the first 200" : ""}`;
+  $("tw").hidden = hits.length === 0;
   $("t").innerHTML = hits.slice(0, 200).map(r => {
     const src = SOURCES[r.sha256];
     return `<tr><td>${esc(r.ingredients.join(" + "))}<br><span class="muted">${esc(r.condition)}</span></td>
@@ -32,21 +33,22 @@ $("q").oninput = () => {
 // The ruler runs a little past the last written end, so an open-ended band still shows as open.
 const rulerMax = t => Math.ceil((Math.max(...t.bands.flatMap(b => [b.lo, b.hi]).filter(x => x !== null)) * 1.15 + 1000) / 1000) * 1000;
 function ruler(t, w) {
-  const max = rulerMax(t);
-  const W = 640, L = 150, R = 20, row = 30, x = g => L + (W - L - R) * g / max;
+  // drawn at the box's real width, so text keeps its size; on a narrow screen each label sits above its bar
+  const max = rulerMax(t), W = Math.max($("ruler").clientWidth, 280), narrow = W < 520;
+  const L = narrow ? 6 : 170, R = 14, row = narrow ? 44 : 32, bar = narrow ? 20 : 6, x = g => L + (W - L - R) * g / max;
   const bars = t.bands.map((b, k) => {
-    const y = 10 + k * row, on = mem(b, w), x0 = x(b.lo ?? 0), x1 = x(b.hi ?? max);
+    const y = 10 + k * row, on = mem(b, w), x0 = x(b.lo ?? 0), x1 = x(b.hi ?? max), cy = y + bar + 6;
     const dot = (g, closed) => g === null ? "" :
-      `<circle cx="${x(g)}" cy="${y + 9}" r="4" fill="${closed ? (on ? "#1d1d1f" : "#999") : "#fff"}" stroke="${on ? "#1d1d1f" : "#999"}"/>`;
-    return `<text x="0" y="${y + 13}" font-size="12" fill="${on ? "#1d1d1f" : "#888"}">${esc(t.rows[k].label)}: ${esc(t.rows[k].dose)}</text>
-      <rect x="${x0}" y="${y + 3}" width="${Math.max(x1 - x0, 1)}" height="12" fill="${on ? "#2a6f97" : "#e3e3e3"}"/>
+      `<circle cx="${x(g)}" cy="${cy}" r="4.5" fill="${closed ? (on ? "#16181d" : "#9a9890") : "#fff"}" stroke="${on ? "#16181d" : "#9a9890"}" stroke-width="1.5"/>`;
+    return `<text x="0" y="${narrow ? y + 10 : cy + 4.5}" font-size="14" fill="${on ? "#16181d" : "#8a877f"}" font-weight="${on ? 600 : 400}">${esc(t.rows[k].label)}: ${esc(t.rows[k].dose)}</text>
+      <rect x="${x0}" y="${cy - 6}" width="${Math.max(x1 - x0, 1)}" height="12" rx="6" fill="${on ? "#0e6b66" : "#ebe7dd"}"/>
       ${dot(b.lo, b.loClosed)}${dot(b.hi, b.hiClosed)}`;
   }).join("");
-  const h = 20 + t.bands.length * row, ticks = [];
-  for (let g = 0; g <= max; g += max > 60000 ? 10000 : 5000)
-    ticks.push(`<text x="${x(g)}" y="${h + 12}" font-size="10" text-anchor="middle" fill="#888">${g / 1000}</text>`);
-  return `<svg viewBox="0 0 ${W} ${h + 18}" width="100%">${bars}${ticks.join("")}
-    <line x1="${x(w)}" x2="${x(w)}" y1="0" y2="${h}" stroke="#a40000" stroke-width="2"/></svg>`;
+  const h = 22 + t.bands.length * row, ticks = [], step = max / (narrow ? 4 : 8) > 5000 ? 10000 : 5000;
+  for (let g = 0; g <= max; g += step)
+    ticks.push(`<text x="${x(g)}" y="${h + 12}" font-size="11" text-anchor="middle" fill="#8a877f">${g / 1000}</text>`);
+  return `<svg viewBox="0 0 ${W} ${h + 18}" width="${W}" height="${h + 18}" role="img" aria-label="Weight bands of the table, with the chosen weight marked">${bars}${ticks.join("")}
+    <line x1="${x(w)}" x2="${x(w)}" y1="0" y2="${h}" stroke="#b3261e" stroke-width="2.5"/></svg>`;
 }
 function slider() {
   const t = TOYS.tables[$("pick").value], w = +$("w").value;
@@ -67,6 +69,7 @@ function pickTable() {
 $("pick").innerHTML = TOYS.tables.map((t, k) => `<option value="${k}">${esc(t.drug)}: ${esc(t.source)}, p${t.page}</option>`).join("");
 $("pick").onchange = pickTable;
 $("w").oninput = slider;
+addEventListener("resize", slider);
 
 // ---- Try to break a proof: the same facts Lean proves, recomputed as you edit them.
 // The page bytes at the proven place are fixed, so an edited quote is on the page there only if its bytes are unchanged.

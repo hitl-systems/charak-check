@@ -5,6 +5,7 @@ Everything is in the page (no server). The data is the agreed records and the li
 """
 import html, json, re, sys
 from pathlib import Path
+from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -15,100 +16,188 @@ from report import load
 PAGE = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Charak Check: Indian clinical guidance, checked</title>
+<meta name="description" content="India's official dosing tables, read page by page and checked by computer, with every finding proved in Lean.">
+<meta property="og:title" content="Charak Check: Indian clinical guidance, checked">
+<meta property="og:description" content="Some official dosing tables give no dose for one exact weight. Each finding quotes the page and is proved in Lean.">
 <style>
-body{font:17px/1.6 system-ui,sans-serif;max-width:960px;margin:0 auto;padding:2.5rem 1.2rem 4rem;color:#1d1d1f}
-h1{font-size:2.4rem;line-height:1.15;margin:0 0 .6rem} h2{font-size:1.6rem;margin:3.5rem 0 .4rem}
-.lede{font-size:1.15rem;color:#333;max-width:44rem} .muted{color:#666;font-size:.9rem}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:#ddd;border:1px solid #ddd;margin:2rem 0}
-.stats div{background:#fff;padding:1rem} .stats b{display:block;font-size:1.8rem;line-height:1.2}
-.f{border-top:1px solid #ddd;padding:1.6rem 0;display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
-.f h3{grid-column:1/-1;margin:0;font-size:1.2rem} .f .doc{grid-column:1/-1;margin:-1rem 0 0;color:#666;font-size:.9rem}
-blockquote{margin:0 0 .8rem;padding:.3rem .9rem;border-left:3px solid #b0b0b0;font-family:Georgia,serif;font-size:1.05rem}
-pre{margin:0;background:#f5f5f3;padding:.8rem;font-size:.78rem;line-height:1.5;overflow-x:auto;white-space:pre-wrap;word-break:break-all}
-.label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:#666;margin-bottom:.3rem}
-ol li,ul li{margin:.35rem 0} input,textarea{width:100%;font:inherit;padding:.5rem;box-sizing:border-box}
-table{border-collapse:collapse;width:100%;font-size:.92rem} td,th{border-bottom:1px solid #eee;padding:.4rem;text-align:left;vertical-align:top}
-.bad{color:#a40000} .ok{color:#1b6e3a} code{font-size:.85rem} mark{background:#ffe08a}
-a{color:#2a6f97;text-underline-offset:2px} a:hover{color:#1d1d1f}
-input,textarea,select{font:inherit;border:1px solid #c8c8c8;border-radius:6px;background:#fff;color:inherit}
-input:focus,textarea:focus,select:focus{outline:2px solid #2a6f97;outline-offset:1px;border-color:#2a6f97}
-select{padding:.45rem .6rem;width:100%;margin-bottom:.3rem} textarea{resize:vertical}
-input[type=range]{width:100%;margin:1.2rem 0 .4rem;accent-color:#a40000;border:0}
-.toy{background:#fafaf8;border:1px solid #e4e4e0;border-radius:10px;padding:1.2rem 1.4rem;margin-top:1rem}
-.toy .f{border-top:0;padding:.4rem 0 0} .toy svg{display:block;margin-top:.4rem}
-#verdict{margin:.8rem 0 0;font-size:1.05rem}
-#bq textarea{margin-bottom:.6rem;font-size:.95rem}
-#bb div{display:grid;grid-template-columns:minmax(7rem,1fr) 4.5rem auto 4.5rem auto;align-items:center;gap:.4rem;margin:.35rem 0;font-size:.95rem}
-#bb input{width:100%;padding:.3rem .4rem}
-#bout{margin-top:.6rem} #bout pre{margin:.7rem 0 .3rem}
-.ok,.bad{display:inline-block;padding:.15rem .55rem;border-radius:5px;font-size:.95rem}
-.ok{color:#1b6e3a;background:#e6f4ea} .bad{color:#a40000;background:#fbe9e9}
-#out .bad,#verdict .bad{padding:0 .3rem}
-#q{padding:.6rem .8rem} #t tr:hover td{background:#fafaf8} th{font-size:.85rem;color:#555;font-weight:600}
-#copies .f:first-child{border-top:0} .nw{white-space:nowrap} .f p{margin:0 0 .6rem;font-size:.95rem}
-@media(max-width:700px){.f{grid-template-columns:1fr}}
+:root{--ink:#16181d;--muted:#5f626b;--line:#e4e0d6;--paper:#fbfaf6;--card:#fff;--soft:#f3f1ea;--accent:#0e6b66;--red:#b3261e;
+--serif:Charter,"Bitstream Charter","Iowan Old Style","Palatino Linotype",Georgia,serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.62 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1000px;margin:0 auto;padding:0 1.25rem}
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px} a:hover{color:var(--ink)}
+.bar{position:sticky;top:0;z-index:10;background:rgba(251,250,246,.9);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:1.5rem;height:58px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.bar .brand{font:700 1.2rem var(--serif);color:var(--ink);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:.5rem}
+.brand i{width:12px;height:12px;border-radius:3px;background:var(--accent);box-shadow:5px 5px 0 var(--red)}
+.bar a:not(.brand){color:var(--muted);text-decoration:none;font-size:.9rem} .bar a:not(.brand):hover{color:var(--ink)}
+.bar .gh{border:1px solid var(--line);border-radius:999px;padding:.32rem .85rem;background:var(--card);color:var(--ink)!important}
+h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(2.1rem,4.8vw,3.2rem);line-height:1.08;margin:2.6rem 0 .9rem;max-width:20ch}
+h2{font-size:clamp(1.55rem,3.2vw,2.1rem);line-height:1.18;margin:0 0 .7rem;max-width:36ch}
+h3{font-size:1.2rem;line-height:1.35;margin:0}
+section{padding-top:4.5rem;scroll-margin-top:40px}
+.kicker{font:700 .72rem/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0 0 .9rem;display:flex;align-items:center;gap:.6rem}
+.kicker::after{content:"";flex:1;height:1px;background:var(--line)}
+.lede{font:1.22rem/1.55 var(--serif);color:#2b2d33;max-width:40rem;margin:0 0 .8rem}
+p{max-width:44rem} .muted{color:var(--muted);font-size:.9rem}
+.note{display:inline-flex;gap:.5rem;align-items:baseline;font-size:.88rem;color:var(--muted);border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.3rem .85rem}
+.note::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--red);flex:none;transform:translateY(-1px)}
+.toy{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.5rem;margin-top:1.4rem;box-shadow:0 1px 0 rgba(0,0,0,.02),0 12px 32px -18px rgba(30,30,20,.18)}
+.hero .toy{margin-top:2.2rem}
+.toyhead{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:baseline;justify-content:space-between;margin-bottom:.2rem}
+.toyhead b{font:700 1rem var(--serif)}
+.f{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.4rem 1.5rem;margin:1rem 0;display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 1.8rem}
+.f h3{grid-column:1/-1} .f .doc{grid-column:1/-1;margin:-.6rem 0 0;color:var(--muted);font-size:.88rem}
+.f p{margin:0 0 .6rem;font-size:.95rem}
+.toy .f{border:0;padding:0;margin:0;box-shadow:none;background:none}
+.label{font:700 .68rem/1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:.6rem}
+blockquote{margin:0 0 .7rem;padding:.15rem 0 .15rem .95rem;border-left:3px solid var(--accent);font:1.04rem/1.5 var(--serif);color:#2b2d33}
+pre{margin:0;background:var(--soft);border-radius:8px;padding:.8rem .9rem;font:.76rem/1.55 var(--mono);overflow-x:auto;white-space:pre-wrap;word-break:break-all}
+details{margin-top:.3rem} summary{cursor:pointer;font-size:.86rem;color:var(--accent);list-style:none;display:inline-flex;gap:.35rem;align-items:center;user-select:none}
+summary::-webkit-details-marker{display:none} summary::before{content:"+";font:700 1rem/1 var(--mono);width:1rem}
+details[open] summary::before{content:"\\2212"} details[open] summary{margin-bottom:.6rem}
+ol,ul{padding-left:1.2rem;max-width:44rem} ol li,ul li{margin:.5rem 0}
+input,textarea,select{width:100%;font:inherit;color:inherit;background:var(--card);border:1px solid #d6d2c7;border-radius:8px;padding:.55rem .7rem;transition:border-color .15s,box-shadow .15s}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(14,107,102,.18)}
+select{padding:.5rem .7rem;cursor:pointer} textarea{resize:vertical}
+input[type=range]{padding:0;border:0;box-shadow:none;margin:1.1rem 0 .2rem;accent-color:var(--red);background:none;cursor:ew-resize}
+.toy svg{display:block;margin-top:.3rem}
+#verdict{margin:.9rem 0 0;font-size:1.05rem;max-width:none}
+#bq textarea{margin-bottom:.6rem;font:.95rem/1.45 var(--serif)}
+#bb div{display:grid;grid-template-columns:minmax(7rem,1fr) 4.5rem auto 4.5rem auto;align-items:center;gap:.4rem;margin:.35rem 0;font-size:.93rem}
+#bb input{padding:.32rem .45rem}
+#bout{margin-top:.8rem} #bout pre{margin:.8rem 0 .35rem}
+.ok,.bad{display:inline-block;padding:.12rem .55rem;border-radius:6px;font-size:.93rem}
+.ok{color:#17663a;background:#e5f3ea} .bad{color:var(--red);background:#fbe8e6}
+#out .bad,#verdict .bad{padding:0 .35rem}
+mark{background:#ffe08a;border-radius:3px;padding:0 .1em}
+.tablewrap{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow-x:auto;margin-top:1rem}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+td,th{border-bottom:1px solid #efece5;padding:.6rem .8rem;text-align:left;vertical-align:top}
+tr:last-child td{border-bottom:0} th{font:700 .68rem/1.2 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);background:var(--soft)}
+#t:empty{display:none} #t tr:hover td{background:#fcfbf7}
+#q{font-size:1.05rem;padding:.75rem 1rem}
+code{font:.84rem var(--mono);background:var(--soft);padding:.05rem .3rem;border-radius:4px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:1.2rem 0}
+.stats div{background:var(--card);padding:1.1rem 1.2rem;font-size:.9rem;color:var(--muted)} .stats b{display:block;font:700 2rem/1.15 var(--serif);color:var(--ink);margin-bottom:.2rem}
+.nw{white-space:nowrap}
+footer{margin-top:5rem;border-top:1px solid var(--line);padding:1.6rem 0 3rem;color:var(--muted);font-size:.88rem}
+@media(max-width:520px){.brand span,.bar .gh{display:none}.bar .wrap{gap:1rem}}
+@media(max-width:700px){.f{grid-template-columns:1fr;padding:1.1rem}.toy{padding:1rem}.bar .wrap{gap:1.1rem}section{padding-top:3.2rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
-<h1>Charak Check</h1>
-<p class="lede">We read India's official treatment guidelines page by page and checked every dosing table with a
-computer. Some tables give no dose for one exact weight. The benzathine penicillin table in ICMR's 2019
-antimicrobial guidelines has a row for <span class="nw">"&lt;27 kg"</span> and a row for <span class="nw">"&gt; 27 kg"</span>,
-and nothing for 27 kg itself.</p>
-<p class="muted">No doctor has reviewed these findings, and none of them says what a dose should be.</p>
+<header class="bar"><nav class="wrap" aria-label="Sections">
+<a class="brand" href="#top"><i aria-hidden="true"></i><span>Charak Check</span></a>
+<a href="#found">Findings</a><a href="#try">Try it</a><a href="#lookup">Look up</a><a href="#check">Check a table</a>
+<a class="gh" href="https://github.com/hitl-systems/charak-check">GitHub</a>
+</nav></header>
+<main class="wrap" id="top">
 
+<section class="hero" style="padding-top:0">
+<h1>India's dosing guidance, checked by a computer</h1>
+<p class="lede">We read India's official treatment guidelines page by page and checked every dosing table. Some tables
+give no dose for one exact weight. The benzathine penicillin table in ICMR's 2019 antimicrobial guidelines has a row for
+<span class="nw">"&lt;27 kg"</span> and a row for <span class="nw">"&gt; 27 kg"</span>, and nothing for 27 kg itself.</p>
+<p class="note">No doctor has reviewed these findings, and none of them says what a dose should be.</p>
+<div class="toy">
+<div class="toyhead"><b>Drag the red line to any weight</b><span class="muted" id="src"></span></div>
+<label class="muted" for="pick">Table</label>
+<select id="pick"></select>
+<input type="range" id="w" min="0" step="100" aria-label="Weight in kilograms">
+<div id="ruler"></div>
+<p id="verdict" aria-live="polite"></p>
+<p class="muted" style="margin:.4rem 0 0">A band lights up when the weight is in it. A filled dot is an end the band
+includes, a hollow dot an end it leaves out.</p>
+</div>
+</section>
+
+<section>
+<p class="kicker">Why</p>
 <h2>Why check guidance with a computer</h2>
 <p>A dosing table splits patients into weight bands, such as "&lt;15 kg" and "16-34 kg", and gives one dose for each
 band. When the bands are written by hand, they can skip a weight, or give one weight two rows. A reader can easily miss
 that. A computer that turns every band into numbers cannot.</p>
 <p>We then prove each finding in Lean, a language mathematicians use so that a computer can check every step. Lean
 checks that the quoted words are really on the page, and that the weight really falls in no band, or in two.</p>
+</section>
 
+<section id="found">
+<p class="kicker">What we found</p>
 <h2>__HEADLINE__</h2>
 <p class="muted">Ordered from the clearest to the least clear. None has been checked by a person yet. An AI model
 checked each one against the page first, and any it found false are left out.</p>
 __FINDINGS__
+</section>
 
-<h2>Drag a weight</h2>
-<p>Pick one of the tables above and move the weight. A band lights up when the weight is in it. A filled dot is an end
-the band includes, a hollow dot an end it leaves out.</p>
-<div class="toy">
-<select id="pick"></select> <span class="muted" id="src"></span>
-<input type="range" id="w" min="0" step="100">
-<div id="ruler"></div>
-<p id="verdict"></p>
-</div>
-
-<h2>Try to break a proof</h2>
-<p>These are the facts Lean proves for the table you picked. Change one letter of a quote, or move a band edge, and see
-whether the proof would still go through. This is the mutation test the project runs on every proof.</p>
-<div class="toy">
-<div class="f"><div><div class="label">The quotes</div><div id="bq"></div></div>
-<div><div class="label">The bands</div><div id="bb"></div></div></div>
-<div id="bout"></div>
-</div>
-
-<h2>Copy against copy</h2>
-<p>The same workflow is published as its own PDF and again inside larger PDFs. Where the copies disagree, the
-quantities are marked.</p>
-<div class="toy" id="copies"></div>
-
-<h2>Smaller gaps: weights like 34.5 kg that no band covers</h2>
+<section>
+<p class="kicker">Smaller gaps</p>
+<h2>Weights like 34.5 kg that no band covers</h2>
 <p class="muted">Bands such as "25-34" then "35-49" leave out weights like 34.5 kg. This matters only where a weight is
 not rounded to a whole kilogram before the table is used.</p>
 __SMALL__
+</section>
 
+<section id="try">
+<p class="kicker">Try it</p>
+<h2>Try to break a proof</h2>
+<p>These are the facts Lean proves for the table picked at the top of the page. Change one letter of a quote, or move a
+band edge, and see whether the proof would still go through. The project runs this test on every proof.</p>
+<div class="toy">
+<div class="f"><div><div class="label">The quotes</div><div id="bq"></div></div>
+<div><div class="label">The bands</div><div id="bb"></div></div></div>
+<div id="bout" aria-live="polite"></div>
+</div>
+</section>
+
+<section>
+<p class="kicker">Copies</p>
+<h2>Copy against copy</h2>
+<p>The same workflow is published as its own PDF and again inside larger PDFs. Where the copies disagree, the
+quantities are marked.</p>
+<div id="copies"></div>
+</section>
+
+<section id="lookup">
+<p class="kicker">Look up</p>
+<h2>What the guidance says about a drug</h2>
+<input id="q" type="search" placeholder="Type a drug, for example amoxicillin" autocomplete="off" aria-label="Drug name">
+<p class="muted" id="n"></p>
+<div class="tablewrap" id="tw" hidden><table id="t"></table></div>
+</section>
+
+<section id="check">
+<p class="kicker">Check</p>
+<h2>Check a dosing table</h2>
+<p>Paste one weight band per line, such as <code>&lt;15 kg</code>, <code>16-34 kg</code>, <code>&gt;=75 kg</code>.
+The check finds weights two bands share and weights no band covers, the same way the Lean engine does.</p>
+<textarea id="bands" rows="6" aria-label="Weight bands, one per line">25-34 kg
+35-49 kg
+50-64 kg
+65-75 kg
+>=75 kg</textarea>
+<p id="out" aria-live="polite"></p>
+</section>
+
+<section>
+<p class="kicker">Method</p>
 <h2>How it works</h2>
 <ol>
-<li><b>Fetch and pin.</b> Each of the source files is downloaded from the government site and fixed by its SHA-256.</li>
-<li><b>Read twice.</b> Two different models read every dosing page on their own. A dose record is kept only if both
-made it, its quote is on the page, and every number in it is in the quote.</li>
+<li><b>Fetch and pin.</b> Each source file is downloaded from the government site and fingerprinted, so any later change
+shows.</li>
+<li><b>Read twice.</b> Two different AI models read every dosing page on their own. A dose is kept only if both read it
+the same way, its quote is on the page, and every number in it is in the quote.</li>
 <li><b>Check.</b> Weight bands are checked in Lean: a weight two bands both claim, or a weight no band claims. Copies of
 the same workflow are compared for different quantities.</li>
-<li><b>Prove.</b> Each quote is a number (its bytes in base 256), and Lean's kernel checks it sits at that place in the
-page. Each band fact is computed by the kernel. No step is assumed.</li>
+<li><b>Prove.</b> Each quote is a number (its bytes in base 256), and Lean checks it sits at that place in the page. Each
+band fact is computed by Lean. No step is assumed.</li>
 <li><b>Try to break it.</b> Every proof is altered on purpose, by one byte, one place, or one band edge, and Lean must
 reject each altered one. A separate engine in JavaScript re-checks every fact.</li>
 </ol>
+</section>
 
+<section>
+<p class="kicker">Limits</p>
 <h2>What this does not show</h2>
 <ul>
 <li>Whether a dose is right. That is for doctors; no doctor has reviewed these findings.</li>
@@ -116,28 +205,19 @@ reject each altered one. A separate engine in JavaScript re-checks every fact.</
 table. A person checks each finding before it counts as checked.</li>
 <li>Scanned pages (no OCR), and pages whose fonts extract as the wrong symbols.</li>
 </ul>
+</section>
 
+<section>
+<p class="kicker">Numbers</p>
 <h2>The project in numbers</h2>
 __STATS__
 <p class="muted">Sources: ICMR standard treatment workflows and guidelines, NLEM 2022, the banned drug lists, the
 facility-wise essential drug list, and the TB, malaria and IMNCI programme guidelines.</p>
-<p><a href="https://github.com/hitl-systems/charak-check">Code, data and every proof</a> ·
-<a href="https://github.com/hitl-systems/charak-check/blob/main/docs/limits.md">Full limits</a></p>
-
-<h2>What the guidance says about a drug</h2>
-<input id="q" placeholder="Type a drug, for example amoxicillin" autocomplete="off">
-<p class="muted" id="n"></p>
-<table id="t"></table>
-
-<h2>Check a dosing table</h2>
-<p>Paste one weight band per line, such as <code>&lt;15 kg</code>, <code>16-34 kg</code>, <code>&gt;=75 kg</code>.
-The check finds weights two bands share and weights no band covers, the same way the Lean engine does.</p>
-<textarea id="bands" rows="6">25-34 kg
-35-49 kg
-50-64 kg
-65-75 kg
->=75 kg</textarea>
-<p id="out"></p>
+</section>
+</main>
+<footer><div class="wrap"><a href="https://github.com/hitl-systems/charak-check">Code, data and every proof</a> ·
+<a href="https://github.com/hitl-systems/charak-check/blob/main/docs/limits.md">Full limits</a> ·
+Not medical advice. The official texts are on the ICMR, MoHFW and NHM websites.</div></footer>
 
 <script src="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.min.js"></script>
 <script>
@@ -154,7 +234,7 @@ def main() -> int:
     reg = {d["sha256"]: d for d in json.loads((ROOT / "data/registry.json").read_text())}
     # PDF title fields are often junk ("Microsoft Word - ...", "...cdr"): those documents get titles read off their covers
     named = json.loads((ROOT / "data/titles.json").read_text())
-    title = lambda d: named.get(Path(d["path"]).name) or d["title"] or Path(d["urls"][0]).name
+    title = lambda d: named.get(Path(d["path"]).name) or unquote(d["title"] or Path(d["urls"][0]).name)
     findings = json.loads((ROOT / "data/findings.json").read_text())
     pre, person = load("data/precheck.json"), load("checks.json")
     listed = [f for f in findings if person.get(f["id"], {}).get("verdict") != "rejected"
@@ -195,7 +275,7 @@ def main() -> int:
         blocks.append(f'<div class="f"><h3>{html.escape(drug(f).capitalize())}: {html.escape(text)}</h3>'
                       f'<p class="doc">{where}</p>'
                       f'<div><div class="label">What the page says</div>{"".join(cite(q) for q in dict.fromkeys(c["quote"] for c in f["cites"]))}</div>'
-                      f'<div><div class="label">What Lean proves</div>{plain}<pre>{html.escape(chr(10).join(p for p in proofs if p))}</pre></div></div>')
+                      f'<div><div class="label">What Lean proves</div>{plain}<details><summary>Show the Lean proof</summary><pre>{html.escape(chr(10).join(p for p in proofs if p))}</pre></details></div></div>')
     small, rows = {}, []
     for f in listed:
         if f["kind"] == "band_gap_between_whole_kg":
@@ -206,8 +286,8 @@ def main() -> int:
         rows.append(f'<tr><td>{w / 1000:g} kg</td><td>{html.escape(", ".join(sorted(v["drugs"])))}</td>'
                     f'<td>"{html.escape(a_)}" then "{html.escape(b_)}"</td>'
                     f'<td><a href="{html.escape(reg[sha]["urls"][0])}">{html.escape(title(reg[sha]))}</a>, p{n}</td></tr>')
-    small_html = ("<table><tr><th>Weight left out</th><th>Drug</th><th>Bands, as written</th><th>Source</th></tr>"
-                  + "".join(rows) + "</table>") if rows else "<p>None.</p>"
+    small_html = ('<div class="tablewrap"><table><tr><th>Weight left out</th><th>Drug</th><th>Bands, as written</th><th>Source</th></tr>'
+                  + "".join(rows) + "</table></div>") if rows else "<p>None.</p>"
     recs = [json.loads(l) for l in (ROOT / "data/records.jsonl").open()]
     keep = ("sha256", "page", "ingredients", "dose", "frequency", "weight_band", "age", "condition", "quote")
     records = [{k: r.get(k) for k in keep} for r in recs]
